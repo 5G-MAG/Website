@@ -1,24 +1,11 @@
 {
-  "updated_at": "2026-11-28 05:05 UTC",
+  "updated_at": "2026-11-29 04:03 UTC",
   "projects": [
     {
       "name": "5G Media Streaming (5GMS)",
       "doc_url": "/reference-tools/5gms/",
       "tagline": "Driving collaboration between mobile networks and media applications",
       "pulls": [
-        {
-          "repo": "rt-5gc-service-consumers",
-          "branch": null,
-          "number": 38,
-          "title": "subprojects: pin the open5gs wrap to 5mbs-development",
-          "url": "https://github.com/5G-MAG/rt-5gc-service-consumers/pull/38",
-          "draft": false,
-          "author_login": "jordijoangimenez",
-          "author_avatar": "https://avatars.githubusercontent.com/u/87380947?v=4",
-          "created_at": "2026-11-23",
-          "last_comment_by": null,
-          "last_comment_date": null
-        },
         {
           "repo": "rt-5gms-application",
           "branch": null,
@@ -373,6 +360,19 @@
       "tagline": "Multicast and Broadcast delivery for 5G-NR-based terrestrial and non-terrestrial networks",
       "pulls": [
         {
+          "repo": "rt-mbs-examples",
+          "branch": null,
+          "number": 47,
+          "title": "tests: the chain test waits for the announced service before it activates it after the gNB restart",
+          "url": "https://github.com/5G-MAG/rt-mbs-examples/pull/47",
+          "draft": false,
+          "author_login": "jordijoangimenez",
+          "author_avatar": "https://avatars.githubusercontent.com/u/87380947?v=4",
+          "created_at": "2026-11-28",
+          "last_comment_by": null,
+          "last_comment_date": null
+        },
+        {
           "repo": "rt-mbs-function",
           "branch": null,
           "number": 82,
@@ -382,45 +382,6 @@
           "author_login": "jordijoangimenez",
           "author_avatar": "https://avatars.githubusercontent.com/u/87380947?v=4",
           "created_at": "2026-11-25",
-          "last_comment_by": null,
-          "last_comment_date": null
-        },
-        {
-          "repo": "rt-5gc-service-consumers",
-          "branch": null,
-          "number": 38,
-          "title": "subprojects: pin the open5gs wrap to 5mbs-development",
-          "url": "https://github.com/5G-MAG/rt-5gc-service-consumers/pull/38",
-          "draft": false,
-          "author_login": "jordijoangimenez",
-          "author_avatar": "https://avatars.githubusercontent.com/u/87380947?v=4",
-          "created_at": "2026-11-23",
-          "last_comment_by": null,
-          "last_comment_date": null
-        },
-        {
-          "repo": "rt-mbs-function",
-          "branch": null,
-          "number": 80,
-          "title": "subprojects: build against the development branches of open5gs and rt-5gc-service-consumers",
-          "url": "https://github.com/5G-MAG/rt-mbs-function/pull/80",
-          "draft": false,
-          "author_login": "jordijoangimenez",
-          "author_avatar": "https://avatars.githubusercontent.com/u/87380947?v=4",
-          "created_at": "2026-11-20",
-          "last_comment_by": null,
-          "last_comment_date": null
-        },
-        {
-          "repo": "rt-mbs-transport-function",
-          "branch": null,
-          "number": 86,
-          "title": "subprojects: build against the development branch of rt-libflute",
-          "url": "https://github.com/5G-MAG/rt-mbs-transport-function/pull/86",
-          "draft": false,
-          "author_login": "jordijoangimenez",
-          "author_avatar": "https://avatars.githubusercontent.com/u/87380947?v=4",
-          "created_at": "2026-11-20",
           "last_comment_by": null,
           "last_comment_date": null
         },
@@ -1103,19 +1064,6 @@
       "doc_url": "/reference-tools/3gpp-platforms/",
       "tagline": "Lab-ready 5G RAN and Core built on Open-Source platforms",
       "pulls": [
-        {
-          "repo": "rt-5gc-service-consumers",
-          "branch": null,
-          "number": 38,
-          "title": "subprojects: pin the open5gs wrap to 5mbs-development",
-          "url": "https://github.com/5G-MAG/rt-5gc-service-consumers/pull/38",
-          "draft": false,
-          "author_login": "jordijoangimenez",
-          "author_avatar": "https://avatars.githubusercontent.com/u/87380947?v=4",
-          "created_at": "2026-11-23",
-          "last_comment_by": null,
-          "last_comment_date": null
-        },
         {
           "repo": "srsRAN_4G",
           "branch": null,
