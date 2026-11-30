@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "repos": {
     "6G-Testbed": {
       "description": "6G AI Traffic Characterization Testbed",
@@ -658,7 +658,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-29",
       "url": "https://github.com/5G-MAG/rt-mbs-examples"
     },
     "rt-mbs-function": {
@@ -726,7 +726,7 @@
       "private": true,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-11-27",
+      "pushed_at": "2026-11-29",
       "url": "https://github.com/5G-MAG/rt-media-origin"
     },
     "rt-pws-cbc": {
@@ -962,7 +962,7 @@
       "private": true,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-11-29",
       "url": "https://github.com/5G-MAG/srsRAN_Project_mbs"
     },
     "vops-conformance-validator": {

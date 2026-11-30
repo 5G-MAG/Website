@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 04:03 UTC",
+  "updated_at": "2026-11-30 04:38 UTC",
   "projects": [
     {
       "name": "5G Media Streaming (5GMS)",
@@ -4642,7 +4642,7 @@
               "draft": false,
               "author": "jordijoangimenez",
               "created_at": "2026-11-25",
-              "updated_at": "2026-11-28",
+              "updated_at": "2026-11-29",
               "base": "development"
             }
           ],
@@ -5068,31 +5068,10 @@
           "description": "MBS Tools and Examples",
           "auxiliary": true,
           "private": false,
-          "pushed_at": "2026-11-28",
+          "pushed_at": "2026-11-29",
           "latest_release": "2026-10-02",
-          "pulls": [
-            {
-              "number": 47,
-              "title": "tests: the chain test waits for the announced service before it activates it after the gNB restart",
-              "url": "https://github.com/5G-MAG/rt-mbs-examples/pull/47",
-              "draft": false,
-              "author": "jordijoangimenez",
-              "created_at": "2026-11-28",
-              "updated_at": "2026-11-28",
-              "base": "development"
-            }
-          ],
+          "pulls": [],
           "issues": [
-            {
-              "number": 46,
-              "title": "tests/test-e2e-chain.sh: wait for the announced service before activating it after the gNB restart",
-              "url": "https://github.com/5G-MAG/rt-mbs-examples/issues/46",
-              "author": "jordijoangimenez",
-              "created_at": "2026-11-28",
-              "labels": [
-                "bug"
-              ]
-            },
             {
               "number": 38,
               "title": "mbs-broadcast-demo: the tested combination of the branches (table of commits)",
@@ -5126,16 +5105,16 @@
               "last_work_commit": "2026-09-20"
             },
             {
+              "name": "development",
+              "default": false,
+              "last_commit": "2026-11-29",
+              "last_work_commit": "2026-11-29"
+            },
+            {
               "name": "fix/chain-test-wait-for-announcement",
               "default": false,
               "last_commit": "2026-11-28",
               "last_work_commit": "2026-11-28"
-            },
-            {
-              "name": "development",
-              "default": false,
-              "last_commit": "2026-11-27",
-              "last_work_commit": "2026-11-27"
             },
             {
               "name": "feature/mbs-broadcast-rel19",
