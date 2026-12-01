@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 04:38 UTC",
+  "updated_at": "2026-12-01 12:28 UTC",
   "projects": [
     {
       "name": "5G Media Streaming (5GMS)",
@@ -41,7 +41,7 @@
           "description": "5GMS-Aware Application",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-11-24",
+          "pushed_at": "2026-12-01",
           "latest_release": "2026-05-26",
           "pulls": [
             {
@@ -132,6 +132,12 @@
               "default": true,
               "last_commit": "2026-10-24",
               "last_work_commit": "2026-10-24"
+            },
+            {
+              "name": "feature/release-19-uplift-library",
+              "default": false,
+              "last_commit": "2026-12-01",
+              "last_work_commit": "2026-12-01"
             },
             {
               "name": "development",
@@ -804,7 +810,7 @@
           "description": "5GMS Media Session Handler",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-11-24",
+          "pushed_at": "2026-12-01",
           "latest_release": "2026-05-26",
           "pulls": [],
           "issues": [
@@ -926,13 +932,13 @@
               "last_work_commit": "2026-05-26"
             },
             {
-              "name": "development",
+              "name": "feature/release-19-uplift-library",
               "default": false,
-              "last_commit": "2026-11-24",
-              "last_work_commit": "2026-11-24"
+              "last_commit": "2026-12-01",
+              "last_work_commit": "2026-12-01"
             },
             {
-              "name": "feature/Rel-18-media-delivery-session-identification",
+              "name": "development",
               "default": false,
               "last_commit": "2026-11-24",
               "last_work_commit": "2026-11-24"
@@ -951,7 +957,7 @@
           "description": "5GMS Media Stream Handler",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-11-24",
+          "pushed_at": "2026-12-01",
           "latest_release": "2026-05-26",
           "pulls": [],
           "issues": [
@@ -1193,6 +1199,12 @@
               "last_work_commit": "2026-05-26"
             },
             {
+              "name": "feature/release-19-uplift-library",
+              "default": false,
+              "last_commit": "2026-12-01",
+              "last_work_commit": "2026-12-01"
+            },
+            {
               "name": "development",
               "default": false,
               "last_commit": "2026-11-24",
@@ -1267,7 +1279,7 @@
           "description": "5G Core Service Consumers",
           "auxiliary": true,
           "private": false,
-          "pushed_at": "2026-11-23",
+          "pushed_at": "2026-12-01",
           "latest_release": "2026-06-05",
           "pulls": [],
           "issues": [
@@ -1298,6 +1310,18 @@
               "last_work_commit": "2026-05-27"
             },
             {
+              "name": "feature/release-19-uplift",
+              "default": false,
+              "last_commit": "2026-12-01",
+              "last_work_commit": "2026-12-01"
+            },
+            {
+              "name": "feature/mbs-multicast",
+              "default": false,
+              "last_commit": "2026-11-30",
+              "last_work_commit": "2026-11-30"
+            },
+            {
               "name": "feature/mbs-compliance-fixes",
               "default": false,
               "last_commit": "2026-11-23",
@@ -1308,12 +1332,6 @@
               "default": false,
               "last_commit": "2026-11-20",
               "last_work_commit": "2026-11-20"
-            },
-            {
-              "name": "feature/release-19-uplift",
-              "default": false,
-              "last_commit": "2026-11-19",
-              "last_work_commit": "2026-11-19"
             },
             {
               "name": "feature/mbs-broadcast-rel19",
@@ -1408,7 +1426,7 @@
           "description": "5GMS Tools and Examples",
           "auxiliary": true,
           "private": false,
-          "pushed_at": "2026-10-19",
+          "pushed_at": "2026-12-01",
           "latest_release": "2026-08-03",
           "pulls": [
             {
@@ -1462,6 +1480,12 @@
               "default": true,
               "last_commit": "2026-08-03",
               "last_work_commit": "2026-08-03"
+            },
+            {
+              "name": "feature/release-19-uplift",
+              "default": false,
+              "last_commit": "2026-12-01",
+              "last_work_commit": "2026-12-01"
             },
             {
               "name": "development",
@@ -3318,7 +3342,7 @@
           "description": "glTF Extensions",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-11-20",
+          "pushed_at": "2026-11-30",
           "latest_release": null,
           "pulls": [],
           "issues": [],
@@ -3328,6 +3352,12 @@
               "default": true,
               "last_commit": "2026-11-20",
               "last_work_commit": "2026-11-20"
+            },
+            {
+              "name": "rt-xr/audio-rolloff-curve",
+              "default": false,
+              "last_commit": "2026-11-30",
+              "last_work_commit": "2026-11-30"
             },
             {
               "name": "feature/xrtest-diagnostics",
@@ -3664,80 +3694,21 @@
           "description": "XR Unity Player",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-11-20",
+          "pushed_at": "2026-12-01",
           "latest_release": "2025-02-27",
-          "pulls": [],
+          "pulls": [
+            {
+              "number": 129,
+              "title": "development → main (v1.2.0)",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/pull/129",
+              "draft": false,
+              "author": "nlsdvl",
+              "created_at": "2026-12-01",
+              "updated_at": "2026-12-01",
+              "base": "main"
+            }
+          ],
           "issues": [
-            {
-              "number": 125,
-              "title": "XR Scene Player: a smartphone app with a scene library, AR placement and an extension lab",
-              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/125",
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-12",
-              "labels": [
-                "enhancement"
-              ]
-            },
-            {
-              "number": 124,
-              "title": "MPEG_texture_video: the declared format is ignored and the actual picture size is not used",
-              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/124",
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-12",
-              "labels": [
-                "bug"
-              ]
-            },
-            {
-              "number": 123,
-              "title": "Frame availability is decided from a frame count, not from read_idx and write_idx",
-              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/123",
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-12",
-              "labels": [
-                "bug"
-              ]
-            },
-            {
-              "number": 122,
-              "title": "The Presentation Engine passes every media alternative to the MAF instead of selecting one",
-              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/122",
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-12",
-              "labels": [
-                "bug"
-              ]
-            },
-            {
-              "number": 121,
-              "title": "Objects with timed media are rendered before T0 + Tinit",
-              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/121",
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-12",
-              "labels": [
-                "enhancement"
-              ]
-            },
-            {
-              "number": 120,
-              "title": "[rt-xr-gITFast] Core scene capabilities of TS 26.119: KHR_materials_specular and EXT_lights_image_based are not supported",
-              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/120",
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-12",
-              "labels": [
-                "enhancement"
-              ]
-            },
-            {
-              "number": 114,
-              "title": "[rt-xr-gITFast] MPEG_accessor_timed: header presence, immutable, header configuration and update rate are not honoured",
-              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/114",
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-12",
-              "labels": [
-                "bug"
-              ]
-            },
             {
               "number": 113,
               "title": "[rt-xr-gITFast] Controller trackable is a stub and the aligned property is never applied",
@@ -3746,16 +3717,6 @@
               "created_at": "2026-10-12",
               "labels": [
                 "enhancement"
-              ]
-            },
-            {
-              "number": 112,
-              "title": "[rt-xr-gITFast] Anchored scenes: placement, actions and node TRS are not applied relative to the trackable space",
-              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/112",
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-12",
-              "labels": [
-                "bug"
               ]
             },
             {
@@ -3925,16 +3886,6 @@
               ]
             },
             {
-              "number": 19,
-              "title": "Implement `ACTION_MEDIA` controls on `MPEG_scene_interactivity` triggers in the unity player",
-              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/19",
-              "author": "nlsdvl",
-              "created_at": "2024-02-15",
-              "labels": [
-                "enhancement"
-              ]
-            },
-            {
               "number": 12,
               "title": "improve support for MPEG_media properties  (autoplay, loop)",
               "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/12",
@@ -3963,8 +3914,8 @@
             {
               "name": "development",
               "default": false,
-              "last_commit": "2026-11-20",
-              "last_work_commit": "2026-11-20"
+              "last_commit": "2026-12-01",
+              "last_work_commit": "2026-12-01"
             },
             {
               "name": "feature/xr_smartphone_app",
@@ -4147,7 +4098,7 @@
           "description": "5G-MAG's fork of Open5GS",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-11-25",
+          "pushed_at": "2026-12-01",
           "latest_release": "2026-07-14",
           "pulls": [],
           "issues": [
@@ -4404,16 +4355,22 @@
               "last_work_commit": "2025-08-13"
             },
             {
+              "name": "feature/release-19-uplift",
+              "default": false,
+              "last_commit": "2026-12-01",
+              "last_work_commit": "2026-12-01"
+            },
+            {
+              "name": "feature/mbs-multicast",
+              "default": false,
+              "last_commit": "2026-11-30",
+              "last_work_commit": "2026-11-30"
+            },
+            {
               "name": "5mbs-development",
               "default": false,
               "last_commit": "2026-11-25",
               "last_work_commit": "2026-11-25"
-            },
-            {
-              "name": "feature/release-19-uplift",
-              "default": false,
-              "last_commit": "2026-11-24",
-              "last_work_commit": "2026-11-24"
             },
             {
               "name": "feature/mbs-broadcast-rel19",
@@ -4632,7 +4589,7 @@
           "description": "MBS Function (MBSF)",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-11-25",
+          "pushed_at": "2026-11-30",
           "latest_release": "2026-07-03",
           "pulls": [
             {
@@ -4642,7 +4599,7 @@
               "draft": false,
               "author": "jordijoangimenez",
               "created_at": "2026-11-25",
-              "updated_at": "2026-11-29",
+              "updated_at": "2026-12-01",
               "base": "development"
             }
           ],
@@ -4822,6 +4779,12 @@
               "last_work_commit": "2026-07-03"
             },
             {
+              "name": "feature/mbs-multicast",
+              "default": false,
+              "last_commit": "2026-11-25",
+              "last_work_commit": "2026-11-25"
+            },
+            {
               "name": "fix/serv-ann-modes-per-path",
               "default": false,
               "last_commit": "2026-11-25",
@@ -4853,7 +4816,7 @@
           "description": "MBS Transport Function (MBSTF)",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-11-25",
+          "pushed_at": "2026-11-30",
           "latest_release": "2026-07-03",
           "pulls": [
             {
@@ -4951,6 +4914,12 @@
               "last_work_commit": "2026-11-20"
             },
             {
+              "name": "feature/mbs-multicast",
+              "default": false,
+              "last_commit": "2026-11-20",
+              "last_work_commit": "2026-11-20"
+            },
+            {
               "name": "fix/wraps-development-branches",
               "default": false,
               "last_commit": "2026-11-20",
@@ -4988,7 +4957,7 @@
           "description": "5G Core Service Consumers",
           "auxiliary": true,
           "private": false,
-          "pushed_at": "2026-11-23",
+          "pushed_at": "2026-12-01",
           "latest_release": "2026-06-05",
           "pulls": [],
           "issues": [
@@ -5019,6 +4988,18 @@
               "last_work_commit": "2026-05-27"
             },
             {
+              "name": "feature/release-19-uplift",
+              "default": false,
+              "last_commit": "2026-12-01",
+              "last_work_commit": "2026-12-01"
+            },
+            {
+              "name": "feature/mbs-multicast",
+              "default": false,
+              "last_commit": "2026-11-30",
+              "last_work_commit": "2026-11-30"
+            },
+            {
               "name": "feature/mbs-compliance-fixes",
               "default": false,
               "last_commit": "2026-11-23",
@@ -5029,12 +5010,6 @@
               "default": false,
               "last_commit": "2026-11-20",
               "last_work_commit": "2026-11-20"
-            },
-            {
-              "name": "feature/release-19-uplift",
-              "default": false,
-              "last_commit": "2026-11-19",
-              "last_work_commit": "2026-11-19"
             },
             {
               "name": "feature/mbs-broadcast-rel19",
@@ -5068,7 +5043,7 @@
           "description": "MBS Tools and Examples",
           "auxiliary": true,
           "private": false,
-          "pushed_at": "2026-11-29",
+          "pushed_at": "2026-11-30",
           "latest_release": "2026-10-02",
           "pulls": [],
           "issues": [
@@ -5107,20 +5082,26 @@
             {
               "name": "development",
               "default": false,
-              "last_commit": "2026-11-29",
-              "last_work_commit": "2026-11-29"
+              "last_commit": "2026-11-30",
+              "last_work_commit": "2026-11-30"
+            },
+            {
+              "name": "feature/mbs-broadcast-rel19",
+              "default": false,
+              "last_commit": "2026-11-30",
+              "last_work_commit": "2026-11-30"
+            },
+            {
+              "name": "feature/mbs-multicast",
+              "default": false,
+              "last_commit": "2026-11-30",
+              "last_work_commit": "2026-11-30"
             },
             {
               "name": "fix/chain-test-wait-for-announcement",
               "default": false,
               "last_commit": "2026-11-28",
               "last_work_commit": "2026-11-28"
-            },
-            {
-              "name": "feature/mbs-broadcast-rel19",
-              "default": false,
-              "last_commit": "2026-11-23",
-              "last_work_commit": "2026-11-23"
             },
             {
               "name": "fix/pre-rel19-demo",
@@ -6174,7 +6155,7 @@
           "description": "5GMS-Aware Application",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-11-24",
+          "pushed_at": "2026-12-01",
           "latest_release": "2026-05-26",
           "pulls": [
             {
@@ -6265,6 +6246,12 @@
               "default": true,
               "last_commit": "2026-10-24",
               "last_work_commit": "2026-10-24"
+            },
+            {
+              "name": "feature/release-19-uplift-library",
+              "default": false,
+              "last_commit": "2026-12-01",
+              "last_work_commit": "2026-12-01"
             },
             {
               "name": "development",
@@ -6698,7 +6685,7 @@
           "description": "5G-MAG's fork of Open5GS",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-11-25",
+          "pushed_at": "2026-12-01",
           "latest_release": "2026-07-14",
           "pulls": [],
           "issues": [
@@ -6955,16 +6942,22 @@
               "last_work_commit": "2025-08-13"
             },
             {
+              "name": "feature/release-19-uplift",
+              "default": false,
+              "last_commit": "2026-12-01",
+              "last_work_commit": "2026-12-01"
+            },
+            {
+              "name": "feature/mbs-multicast",
+              "default": false,
+              "last_commit": "2026-11-30",
+              "last_work_commit": "2026-11-30"
+            },
+            {
               "name": "5mbs-development",
               "default": false,
               "last_commit": "2026-11-25",
               "last_work_commit": "2026-11-25"
-            },
-            {
-              "name": "feature/release-19-uplift",
-              "default": false,
-              "last_commit": "2026-11-24",
-              "last_work_commit": "2026-11-24"
             },
             {
               "name": "feature/mbs-broadcast-rel19",
@@ -7255,7 +7248,7 @@
           "description": "5G Core Service Consumers",
           "auxiliary": true,
           "private": false,
-          "pushed_at": "2026-11-23",
+          "pushed_at": "2026-12-01",
           "latest_release": "2026-06-05",
           "pulls": [],
           "issues": [
@@ -7286,6 +7279,18 @@
               "last_work_commit": "2026-05-27"
             },
             {
+              "name": "feature/release-19-uplift",
+              "default": false,
+              "last_commit": "2026-12-01",
+              "last_work_commit": "2026-12-01"
+            },
+            {
+              "name": "feature/mbs-multicast",
+              "default": false,
+              "last_commit": "2026-11-30",
+              "last_work_commit": "2026-11-30"
+            },
+            {
               "name": "feature/mbs-compliance-fixes",
               "default": false,
               "last_commit": "2026-11-23",
@@ -7296,12 +7301,6 @@
               "default": false,
               "last_commit": "2026-11-20",
               "last_work_commit": "2026-11-20"
-            },
-            {
-              "name": "feature/release-19-uplift",
-              "default": false,
-              "last_commit": "2026-11-19",
-              "last_work_commit": "2026-11-19"
             },
             {
               "name": "feature/mbs-broadcast-rel19",

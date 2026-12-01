@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-01",
   "rule": "No release: Under Development. A release, and a non-housekeeping commit on development, a release, or an open pull request updated in the last 365 days: Actively Maintained. Otherwise Stable.",
   "repos": {
     "6G-Testbed": {
@@ -287,7 +287,7 @@
     "rt-mbs-examples": {
       "status": "Actively Maintained",
       "latest_release": "2026-10-02",
-      "last_work_commit": "2026-11-29",
+      "last_work_commit": "2026-11-30",
       "open_pulls_last_year": 0
     },
     "rt-mbs-function": {
@@ -395,8 +395,8 @@
     "rt-xr-unity-player": {
       "status": "Actively Maintained",
       "latest_release": "2025-02-27",
-      "last_work_commit": "2026-11-20",
-      "open_pulls_last_year": 0
+      "last_work_commit": "2026-12-01",
+      "open_pulls_last_year": 1
     },
     "srsRAN": {
       "status": "Under Development",
