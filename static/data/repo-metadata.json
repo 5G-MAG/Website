@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-02",
   "repos": {
     "6G-Testbed": {
       "description": "6G AI Traffic Characterization Testbed",
@@ -12,7 +12,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-11-25",
+      "pushed_at": "2026-12-02",
       "url": "https://github.com/5G-MAG/6G-Testbed"
     },
     "Standards2Deployments": {
@@ -90,7 +90,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-01",
+      "pushed_at": "2026-12-02",
       "url": "https://github.com/5G-MAG/open5gs"
     },
     "rt-3gpp-swap": {
@@ -133,7 +133,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-01",
+      "pushed_at": "2026-12-02",
       "url": "https://github.com/5G-MAG/rt-5gms-application"
     },
     "rt-5gms-application-function": {
@@ -203,7 +203,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-01",
+      "pushed_at": "2026-12-02",
       "url": "https://github.com/5G-MAG/rt-5gms-examples"
     },
     "rt-5gms-media-session-handler": {
@@ -217,7 +217,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-01",
+      "pushed_at": "2026-12-02",
       "url": "https://github.com/5G-MAG/rt-5gms-media-session-handler"
     },
     "rt-5gms-media-stream-handler": {
@@ -231,7 +231,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-01",
+      "pushed_at": "2026-12-02",
       "url": "https://github.com/5G-MAG/rt-5gms-media-stream-handler"
     },
     "rt-ai-ml-evaluation-framework": {
@@ -355,7 +355,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-11-25",
+      "pushed_at": "2026-12-01",
       "url": "https://github.com/5G-MAG/rt-common-shared"
     },
     "rt-data-collection-application-function": {
@@ -445,7 +445,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-12-01",
       "url": "https://github.com/5G-MAG/rt-libflute"
     },
     "rt-mbms-application": {
@@ -644,7 +644,7 @@
       "private": true,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-11-30",
+      "pushed_at": "2026-12-02",
       "url": "https://github.com/5G-MAG/rt-mbs-client"
     },
     "rt-mbs-examples": {
@@ -658,7 +658,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-11-30",
+      "pushed_at": "2026-12-01",
       "url": "https://github.com/5G-MAG/rt-mbs-examples"
     },
     "rt-mbs-function": {
@@ -672,7 +672,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-11-30",
+      "pushed_at": "2026-12-01",
       "url": "https://github.com/5G-MAG/rt-mbs-function"
     },
     "rt-mbs-transport-function": {
@@ -686,7 +686,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-11-30",
+      "pushed_at": "2026-12-01",
       "url": "https://github.com/5G-MAG/rt-mbs-transport-function"
     },
     "rt-media-android-application": {
@@ -712,7 +712,7 @@
       "private": true,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-01",
+      "pushed_at": "2026-12-02",
       "url": "https://github.com/5G-MAG/rt-media-application-function"
     },
     "rt-media-origin": {
@@ -822,7 +822,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-11-17",
+      "pushed_at": "2026-12-02",
       "url": "https://github.com/5G-MAG/rt-vdmc-web-decoder-player"
     },
     "rt-wui": {
@@ -948,7 +948,7 @@
       "private": true,
       "archived": false,
       "default_branch": "5mbs",
-      "pushed_at": "2026-11-30",
+      "pushed_at": "2026-12-02",
       "url": "https://github.com/5G-MAG/srsRAN_4G_mbs"
     },
     "srsRAN_Project_mbs": {
@@ -1037,7 +1037,7 @@
     },
     {
       "name": "ProjectBoards",
-      "description": "Implementation boards of the 5G-MAG projects: features and component tasks derived from the 3GPP specifications, moved forward by agents and people. Roadmaps stay in 5G-MAG/Roadmaps.",
+      "description": "Implementation boards of the 5G-MAG projects: features and component tasks derived from the 3GPP specifications, moved forward by agents and people.",
       "private": false
     },
     {
