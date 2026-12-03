@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 18:41 UTC",
+  "updated_at": "2026-12-03 22:25 UTC",
   "projects": [
     {
       "name": "5G Media Streaming (5GMS)",
@@ -198,7 +198,225 @@
           "pushed_at": "2026-10-22",
           "latest_release": "2026-08-03",
           "pulls": [],
-          "issues": [],
+          "issues": [
+            {
+              "number": 205,
+              "title": "Update development to Open5GS v2.8.0 (improvements) for the new release line",
+              "url": "https://github.com/5G-MAG/rt-5gms-application-function/issues/205",
+              "author": "jordijoangimenez",
+              "created_at": "2026-10-17",
+              "labels": [
+                "enhancement",
+                "planning",
+                "technical debt"
+              ]
+            },
+            {
+              "number": 204,
+              "title": "Add DCAF handler for Consumption Reporting",
+              "url": "https://github.com/5G-MAG/rt-5gms-application-function/issues/204",
+              "author": "ErikGaida",
+              "created_at": "2026-10-06",
+              "labels": [
+                "feature"
+              ]
+            },
+            {
+              "number": 176,
+              "title": "Advanced Media Delivery (AMD) - In-band reporting of CMCD information - CMCD configuration on 5GMSd AS",
+              "url": "https://github.com/5G-MAG/rt-5gms-application-function/issues/176",
+              "author": "dsilhavy",
+              "created_at": "2025-04-10",
+              "labels": []
+            },
+            {
+              "number": 175,
+              "title": "Advanced Media Delivery (AMD) - In-band reporting of CMCD information - CMCD in Service Access Information",
+              "url": "https://github.com/5G-MAG/rt-5gms-application-function/issues/175",
+              "author": "dsilhavy",
+              "created_at": "2025-04-10",
+              "labels": [
+                "enhancement"
+              ]
+            },
+            {
+              "number": 174,
+              "title": "Advanced Media Delivery (AMD) - In-band reporting of CMCD information - CMCD Provisioning",
+              "url": "https://github.com/5G-MAG/rt-5gms-application-function/issues/174",
+              "author": "dsilhavy",
+              "created_at": "2025-04-10",
+              "labels": [
+                "enhancement"
+              ]
+            },
+            {
+              "number": 173,
+              "title": "Advanced Media Delivery (AMD) - In-band reporting of CMCD information",
+              "url": "https://github.com/5G-MAG/rt-5gms-application-function/issues/173",
+              "author": "dsilhavy",
+              "created_at": "2025-04-10",
+              "labels": [
+                "enhancement"
+              ]
+            },
+            {
+              "number": 166,
+              "title": "Add array size validation to OpenAPI templates",
+              "url": "https://github.com/5G-MAG/rt-5gms-application-function/issues/166",
+              "author": "davidjwbbc",
+              "created_at": "2024-09-26",
+              "labels": [
+                "enhancement"
+              ]
+            },
+            {
+              "number": 153,
+              "title": "new-provisioning-session",
+              "url": "https://github.com/5G-MAG/rt-5gms-application-function/issues/153",
+              "author": "AstaNaruto",
+              "created_at": "2024-04-02",
+              "labels": []
+            },
+            {
+              "number": 131,
+              "title": "Enhancement: surface parse errors more comprehensively throughout the AF",
+              "url": "https://github.com/5G-MAG/rt-5gms-application-function/issues/131",
+              "author": "davidjwbbc",
+              "created_at": "2024-01-23",
+              "labels": [
+                "enhancement"
+              ]
+            },
+            {
+              "number": 129,
+              "title": "Add `anyOf`, `allOf` and `oneOf` handling to the OpenAPI code templates.",
+              "url": "https://github.com/5G-MAG/rt-5gms-application-function/issues/129",
+              "author": "davidjwbbc",
+              "created_at": "2024-01-22",
+              "labels": [
+                "enhancement"
+              ]
+            },
+            {
+              "number": 110,
+              "title": "5GMS AF: Integrate and initialise Data Collection AF library",
+              "url": "https://github.com/5G-MAG/rt-5gms-application-function/issues/110",
+              "author": "rjb1000",
+              "created_at": "2023-12-20",
+              "labels": []
+            },
+            {
+              "number": 109,
+              "title": "Configuration of Streams - Adding a concrete example",
+              "url": "https://github.com/5G-MAG/rt-5gms-application-function/issues/109",
+              "author": "dsilhavy",
+              "created_at": "2023-12-15",
+              "labels": [
+                "enhancement"
+              ]
+            },
+            {
+              "number": 73,
+              "title": "Segfault in msaf_context_server_name_set when open5gsIntegration = true",
+              "url": "https://github.com/5G-MAG/rt-5gms-application-function/issues/73",
+              "author": "swthorn",
+              "created_at": "2023-05-17",
+              "labels": []
+            },
+            {
+              "number": 65,
+              "title": "Policy Templates life-cycle management API",
+              "url": "https://github.com/5G-MAG/rt-5gms-application-function/issues/65",
+              "author": "davidjwbbc",
+              "created_at": "2023-04-12",
+              "labels": [
+                "enhancement",
+                "feature"
+              ]
+            },
+            {
+              "number": 55,
+              "title": "M1 Client tool certificate housekeeping",
+              "url": "https://github.com/5G-MAG/rt-5gms-application-function/issues/55",
+              "author": "davidjwbbc",
+              "created_at": "2023-03-23",
+              "labels": [
+                "enhancement"
+              ]
+            },
+            {
+              "number": 48,
+              "title": "CI/CD - Automated deployment of 5GMS AF to Linode instance",
+              "url": "https://github.com/5G-MAG/rt-5gms-application-function/issues/48",
+              "author": "dsilhavy",
+              "created_at": "2023-02-16",
+              "labels": [
+                "enhancement",
+                "CI/CD"
+              ]
+            },
+            {
+              "number": 45,
+              "title": "Expose the OpenAPI description of the implemented APIs ",
+              "url": "https://github.com/5G-MAG/rt-5gms-application-function/issues/45",
+              "author": "davidjwbbc",
+              "created_at": "2023-02-14",
+              "labels": [
+                "enhancement",
+                "feature"
+              ]
+            },
+            {
+              "number": 39,
+              "title": "M1 test client: Display API endpoint support summary",
+              "url": "https://github.com/5G-MAG/rt-5gms-application-function/issues/39",
+              "author": "rjb1000",
+              "created_at": "2023-02-02",
+              "labels": [
+                "enhancement"
+              ]
+            },
+            {
+              "number": 38,
+              "title": "Implement `OPTIONS` method for M1 API endpoints",
+              "url": "https://github.com/5G-MAG/rt-5gms-application-function/issues/38",
+              "author": "rjb1000",
+              "created_at": "2023-02-02",
+              "labels": [
+                "enhancement"
+              ]
+            },
+            {
+              "number": 12,
+              "title": "Dual HTTP/1.1 and HTTP/2 support at M5",
+              "url": "https://github.com/5G-MAG/rt-5gms-application-function/issues/12",
+              "author": "rjb1000",
+              "created_at": "2022-10-28",
+              "labels": [
+                "enhancement"
+              ]
+            },
+            {
+              "number": 8,
+              "title": "Graceful resynchronisation between 5GMS AF and 5GMS AS at M3",
+              "url": "https://github.com/5G-MAG/rt-5gms-application-function/issues/8",
+              "author": "rjb1000",
+              "created_at": "2022-10-12",
+              "labels": [
+                "enhancement"
+              ]
+            },
+            {
+              "number": 1,
+              "title": "Relevant specifications for 5GMS AF",
+              "url": "https://github.com/5G-MAG/rt-5gms-application-function/issues/1",
+              "author": "dsilhavy",
+              "created_at": "2022-09-01",
+              "labels": [
+                "documentation"
+              ]
+            }
+          ],
           "branches": [
             {
               "name": "main",
@@ -1030,7 +1248,7 @@
           "description": "CMMF Encoder",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-10-19",
+          "pushed_at": "2026-12-03",
           "latest_release": null,
           "pulls": [],
           "issues": [],
@@ -1044,8 +1262,8 @@
             {
               "name": "development",
               "default": false,
-              "last_commit": "2026-10-19",
-              "last_work_commit": "2026-09-21"
+              "last_commit": "2026-12-03",
+              "last_work_commit": "2026-12-03"
             },
             {
               "name": "fix/apply-new-format",
@@ -2943,20 +3161,9 @@
           "description": "XR/3D Scenes and Test Content",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-11-19",
+          "pushed_at": "2026-12-03",
           "latest_release": null,
-          "pulls": [
-            {
-              "number": 46,
-              "title": "content: bring the work of three old branches into development",
-              "url": "https://github.com/5G-MAG/rt-xr-content/pull/46",
-              "draft": false,
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-27",
-              "updated_at": "2026-11-19",
-              "base": "development"
-            }
-          ],
+          "pulls": [],
           "issues": [
             {
               "number": 44,
@@ -3089,20 +3296,26 @@
             {
               "name": "main",
               "default": true,
-              "last_commit": "2025-07-08",
-              "last_work_commit": "2025-07-08"
+              "last_commit": "2026-12-03",
+              "last_work_commit": "2026-12-03"
             },
             {
               "name": "development",
               "default": false,
-              "last_commit": "2026-11-19",
-              "last_work_commit": "2026-11-19"
+              "last_commit": "2026-12-03",
+              "last_work_commit": "2026-12-03"
+            },
+            {
+              "name": "feature/hello-xr-and-media-fixes",
+              "default": false,
+              "last_commit": "2026-12-03",
+              "last_work_commit": "2026-12-03"
             },
             {
               "name": "feature/port-old-branches",
               "default": false,
-              "last_commit": "2026-11-19",
-              "last_work_commit": "2026-11-19"
+              "last_commit": "2026-12-03",
+              "last_work_commit": "2026-12-03"
             },
             {
               "name": "feature/xr_smartphone_app",
@@ -3124,16 +3337,33 @@
           "description": "glTF Extensions",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-11-30",
+          "pushed_at": "2026-12-03",
           "latest_release": null,
-          "pulls": [],
+          "pulls": [
+            {
+              "number": 22,
+              "title": "rt-xr-development → rt-xr-main (v1.2.0-rc1)",
+              "url": "https://github.com/5G-MAG/rt-xr-gITFast/pull/22",
+              "draft": false,
+              "author": "nlsdvl",
+              "created_at": "2026-12-03",
+              "updated_at": "2026-12-03",
+              "base": "rt-xr/main"
+            }
+          ],
           "issues": [],
           "branches": [
             {
               "name": "rt-xr/development",
               "default": true,
-              "last_commit": "2026-11-20",
-              "last_work_commit": "2026-11-20"
+              "last_commit": "2026-12-03",
+              "last_work_commit": "2026-12-03"
+            },
+            {
+              "name": "rt-xr/feature/quest3-headset",
+              "default": false,
+              "last_commit": "2026-12-03",
+              "last_work_commit": "2026-12-03"
             },
             {
               "name": "rt-xr/audio-rolloff-curve",
@@ -3287,7 +3517,7 @@
           "description": "XR Media Pipelines",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-11-20",
+          "pushed_at": "2026-12-03",
           "latest_release": null,
           "pulls": [
             {
@@ -3441,8 +3671,8 @@
             {
               "name": "feature/hw-video-decoding",
               "default": false,
-              "last_commit": "2026-11-18",
-              "last_work_commit": "2026-11-18"
+              "last_commit": "2026-11-20",
+              "last_work_commit": "2026-11-20"
             },
             {
               "name": "development",
@@ -3476,17 +3706,17 @@
           "description": "XR Unity Player",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-01",
+          "pushed_at": "2026-12-03",
           "latest_release": "2025-02-27",
           "pulls": [
             {
               "number": 129,
-              "title": "development → main (v1.2.0)",
+              "title": "development → main (v1.2.0-rc1)",
               "url": "https://github.com/5G-MAG/rt-xr-unity-player/pull/129",
               "draft": false,
               "author": "nlsdvl",
               "created_at": "2026-12-01",
-              "updated_at": "2026-12-01",
+              "updated_at": "2026-12-03",
               "base": "main"
             }
           ],
@@ -3696,8 +3926,14 @@
             {
               "name": "development",
               "default": false,
-              "last_commit": "2026-12-01",
-              "last_work_commit": "2026-12-01"
+              "last_commit": "2026-12-03",
+              "last_work_commit": "2026-12-03"
+            },
+            {
+              "name": "feature/quest3-headset",
+              "default": false,
+              "last_commit": "2026-12-03",
+              "last_work_commit": "2026-12-03"
             },
             {
               "name": "feature/xr_smartphone_app",
@@ -3880,17 +4116,17 @@
           "description": "5G-MAG's fork of Open5GS",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-02",
+          "pushed_at": "2026-12-03",
           "latest_release": "2026-07-14",
           "pulls": [
             {
               "number": 65,
-              "title": "Release the shared delivery at the MB-SMF; keep the PDU session on a rejected join",
+              "title": "MB-SMF: release of the shared delivery, multicast handover, deactivation by the AF; keep the PDU session on a rejected join",
               "url": "https://github.com/5G-MAG/open5gs/pull/65",
               "draft": false,
               "author": "phine-lukas",
               "created_at": "2026-12-01",
-              "updated_at": "2026-12-02",
+              "updated_at": "2026-12-03",
               "base": "feature/mbs-multicast"
             }
           ],
@@ -4148,19 +4384,19 @@
               "last_work_commit": "2025-08-13"
             },
             {
+              "name": "feature/mbs-multicast",
+              "default": false,
+              "last_commit": "2026-12-03",
+              "last_work_commit": "2026-12-03"
+            },
+            {
               "name": "feature/mbs-multicast-distribution-release",
               "default": false,
-              "last_commit": "2026-12-02",
-              "last_work_commit": "2026-12-02"
+              "last_commit": "2026-12-03",
+              "last_work_commit": "2026-12-03"
             },
             {
               "name": "feature/mbs-broadcast-rel19",
-              "default": false,
-              "last_commit": "2026-12-01",
-              "last_work_commit": "2026-12-01"
-            },
-            {
-              "name": "feature/mbs-multicast",
               "default": false,
               "last_commit": "2026-12-01",
               "last_work_commit": "2026-12-01"
@@ -4388,20 +4624,9 @@
           "description": "MBS Function (MBSF)",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-01",
+          "pushed_at": "2026-12-03",
           "latest_release": "2026-07-03",
-          "pulls": [
-            {
-              "number": 82,
-              "title": "mbsf: advertise a service only on the paths its servAnnModes select",
-              "url": "https://github.com/5G-MAG/rt-mbs-function/pull/82",
-              "draft": false,
-              "author": "jordijoangimenez",
-              "created_at": "2026-11-25",
-              "updated_at": "2026-12-02",
-              "base": "development"
-            }
-          ],
+          "pulls": [],
           "issues": [
             {
               "number": 81,
@@ -4578,16 +4803,16 @@
               "last_work_commit": "2026-07-03"
             },
             {
-              "name": "feature/mbs-broadcast-rel19",
+              "name": "development",
               "default": false,
-              "last_commit": "2026-12-01",
-              "last_work_commit": "2026-12-01"
+              "last_commit": "2026-12-03",
+              "last_work_commit": "2026-12-03"
             },
             {
-              "name": "fix/serv-ann-modes-per-path",
+              "name": "feature/mbs-broadcast-rel19",
               "default": false,
-              "last_commit": "2026-12-01",
-              "last_work_commit": "2026-12-01"
+              "last_commit": "2026-12-03",
+              "last_work_commit": "2026-12-03"
             },
             {
               "name": "feature/mbs-multicast",
@@ -4600,12 +4825,6 @@
               "default": false,
               "last_commit": "2026-11-20",
               "last_work_commit": "2026-11-20"
-            },
-            {
-              "name": "development",
-              "default": false,
-              "last_commit": "2026-10-30",
-              "last_work_commit": "2026-10-30"
             }
           ]
         },
@@ -4615,7 +4834,7 @@
           "description": "MBS Transport Function (MBSTF)",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-01",
+          "pushed_at": "2026-12-03",
           "latest_release": "2026-07-03",
           "pulls": [
             {
@@ -4703,8 +4922,8 @@
             {
               "name": "feature/mbs-broadcast-rel19",
               "default": false,
-              "last_commit": "2026-12-01",
-              "last_work_commit": "2026-12-01"
+              "last_commit": "2026-12-03",
+              "last_work_commit": "2026-12-03"
             },
             {
               "name": "development",
@@ -6246,7 +6465,7 @@
           "description": "CMMF Encoder",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-10-19",
+          "pushed_at": "2026-12-03",
           "latest_release": null,
           "pulls": [],
           "issues": [],
@@ -6260,8 +6479,8 @@
             {
               "name": "development",
               "default": false,
-              "last_commit": "2026-10-19",
-              "last_work_commit": "2026-09-21"
+              "last_commit": "2026-12-03",
+              "last_work_commit": "2026-12-03"
             },
             {
               "name": "fix/apply-new-format",
@@ -6473,17 +6692,17 @@
           "description": "5G-MAG's fork of Open5GS",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-02",
+          "pushed_at": "2026-12-03",
           "latest_release": "2026-07-14",
           "pulls": [
             {
               "number": 65,
-              "title": "Release the shared delivery at the MB-SMF; keep the PDU session on a rejected join",
+              "title": "MB-SMF: release of the shared delivery, multicast handover, deactivation by the AF; keep the PDU session on a rejected join",
               "url": "https://github.com/5G-MAG/open5gs/pull/65",
               "draft": false,
               "author": "phine-lukas",
               "created_at": "2026-12-01",
-              "updated_at": "2026-12-02",
+              "updated_at": "2026-12-03",
               "base": "feature/mbs-multicast"
             }
           ],
@@ -6741,19 +6960,19 @@
               "last_work_commit": "2025-08-13"
             },
             {
+              "name": "feature/mbs-multicast",
+              "default": false,
+              "last_commit": "2026-12-03",
+              "last_work_commit": "2026-12-03"
+            },
+            {
               "name": "feature/mbs-multicast-distribution-release",
               "default": false,
-              "last_commit": "2026-12-02",
-              "last_work_commit": "2026-12-02"
+              "last_commit": "2026-12-03",
+              "last_work_commit": "2026-12-03"
             },
             {
               "name": "feature/mbs-broadcast-rel19",
-              "default": false,
-              "last_commit": "2026-12-01",
-              "last_work_commit": "2026-12-01"
-            },
-            {
-              "name": "feature/mbs-multicast",
               "default": false,
               "last_commit": "2026-12-01",
               "last_work_commit": "2026-12-01"

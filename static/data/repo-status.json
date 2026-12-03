@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "rule": "No release: Under Development. A release, and a non-housekeeping commit on development, a release, or an open pull request updated in the last 365 days: Actively Maintained. Otherwise Stable.",
   "repos": {
     "6G-Testbed": {
@@ -149,7 +149,7 @@
     "rt-cmmf-encoder": {
       "status": "Under Development",
       "latest_release": null,
-      "last_work_commit": "2026-09-21",
+      "last_work_commit": "2026-12-03",
       "open_pulls_last_year": 0
     },
     "rt-common-shared": {
@@ -293,8 +293,8 @@
     "rt-mbs-function": {
       "status": "Actively Maintained",
       "latest_release": "2026-07-03",
-      "last_work_commit": "2026-11-20",
-      "open_pulls_last_year": 1
+      "last_work_commit": "2026-12-03",
+      "open_pulls_last_year": 0
     },
     "rt-mbs-transport-function": {
       "status": "Actively Maintained",
@@ -377,14 +377,14 @@
     "rt-xr-content": {
       "status": "Under Development",
       "latest_release": null,
-      "last_work_commit": "2026-11-19",
-      "open_pulls_last_year": 1
+      "last_work_commit": "2026-12-03",
+      "open_pulls_last_year": 0
     },
     "rt-xr-gITFast": {
       "status": "Under Development",
       "latest_release": null,
-      "last_work_commit": "2026-11-20",
-      "open_pulls_last_year": 0
+      "last_work_commit": "2026-12-03",
+      "open_pulls_last_year": 1
     },
     "rt-xr-maf-native": {
       "status": "Under Development",
@@ -395,7 +395,7 @@
     "rt-xr-unity-player": {
       "status": "Actively Maintained",
       "latest_release": "2025-02-27",
-      "last_work_commit": "2026-12-01",
+      "last_work_commit": "2026-12-03",
       "open_pulls_last_year": 1
     },
     "srsRAN": {

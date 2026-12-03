@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 18:40 UTC",
+  "updated_at": "2026-12-03 22:24 UTC",
   "projects": [
     {
       "name": "5G Media Streaming (5GMS)",
@@ -301,10 +301,23 @@
       "tagline": "Composing, positioning, and temporally synchronising dynamic 3D visual and audio objects for XR",
       "pulls": [
         {
+          "repo": "rt-xr-gITFast",
+          "branch": null,
+          "number": 22,
+          "title": "rt-xr-development → rt-xr-main (v1.2.0-rc1)",
+          "url": "https://github.com/5G-MAG/rt-xr-gITFast/pull/22",
+          "draft": false,
+          "author_login": "nlsdvl",
+          "author_avatar": "https://avatars.githubusercontent.com/u/2748737?v=4",
+          "created_at": "2026-12-03",
+          "last_comment_by": null,
+          "last_comment_date": null
+        },
+        {
           "repo": "rt-xr-unity-player",
           "branch": null,
           "number": 129,
-          "title": "development → main (v1.2.0)",
+          "title": "development → main (v1.2.0-rc1)",
           "url": "https://github.com/5G-MAG/rt-xr-unity-player/pull/129",
           "draft": false,
           "author_login": "nlsdvl",
@@ -323,19 +336,6 @@
           "author_login": "nlsdvl",
           "author_avatar": "https://avatars.githubusercontent.com/u/2748737?v=4",
           "created_at": "2026-11-13",
-          "last_comment_by": null,
-          "last_comment_date": null
-        },
-        {
-          "repo": "rt-xr-content",
-          "branch": null,
-          "number": 46,
-          "title": "content: bring the work of three old branches into development",
-          "url": "https://github.com/5G-MAG/rt-xr-content/pull/46",
-          "draft": false,
-          "author_login": "jordijoangimenez",
-          "author_avatar": "https://avatars.githubusercontent.com/u/87380947?v=4",
-          "created_at": "2026-10-27",
           "last_comment_by": null,
           "last_comment_date": null
         },
@@ -372,19 +372,6 @@
       "doc_url": "/reference-tools/5g-mbs/",
       "tagline": "Multicast and Broadcast delivery for 5G-NR-based terrestrial and non-terrestrial networks",
       "pulls": [
-        {
-          "repo": "rt-mbs-function",
-          "branch": null,
-          "number": 82,
-          "title": "mbsf: advertise a service only on the paths its servAnnModes select",
-          "url": "https://github.com/5G-MAG/rt-mbs-function/pull/82",
-          "draft": false,
-          "author_login": "jordijoangimenez",
-          "author_avatar": "https://avatars.githubusercontent.com/u/87380947?v=4",
-          "created_at": "2026-11-25",
-          "last_comment_by": null,
-          "last_comment_date": null
-        },
         {
           "repo": "rt-mbs-transport-function",
           "branch": null,
