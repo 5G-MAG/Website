@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 22:25 UTC",
+  "updated_at": "2026-12-04 11:45 UTC",
   "projects": [
     {
       "name": "5G Media Streaming (5GMS)",
@@ -1555,7 +1555,7 @@
           "description": "FLUTE Protocol and Profiles",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-01",
+          "pushed_at": "2026-12-04",
           "latest_release": "2026-09-01",
           "pulls": [
             {
@@ -1705,8 +1705,8 @@
             {
               "name": "feature/mbs-broadcast-rel19",
               "default": false,
-              "last_commit": "2026-12-01",
-              "last_work_commit": "2026-12-01"
+              "last_commit": "2026-12-04",
+              "last_work_commit": "2026-12-04"
             },
             {
               "name": "development",
@@ -3161,7 +3161,7 @@
           "description": "XR/3D Scenes and Test Content",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-03",
+          "pushed_at": "2026-12-04",
           "latest_release": null,
           "pulls": [],
           "issues": [
@@ -3337,20 +3337,9 @@
           "description": "glTF Extensions",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-03",
+          "pushed_at": "2026-12-04",
           "latest_release": null,
-          "pulls": [
-            {
-              "number": 22,
-              "title": "rt-xr-development → rt-xr-main (v1.2.0-rc1)",
-              "url": "https://github.com/5G-MAG/rt-xr-gITFast/pull/22",
-              "draft": false,
-              "author": "nlsdvl",
-              "created_at": "2026-12-03",
-              "updated_at": "2026-12-03",
-              "base": "rt-xr/main"
-            }
-          ],
+          "pulls": [],
           "issues": [],
           "branches": [
             {
@@ -3358,6 +3347,18 @@
               "default": true,
               "last_commit": "2026-12-03",
               "last_work_commit": "2026-12-03"
+            },
+            {
+              "name": "rt-xr/fix-anchor-placement-all-platforms",
+              "default": false,
+              "last_commit": "2026-12-04",
+              "last_work_commit": "2026-12-04"
+            },
+            {
+              "name": "rt-xr/main",
+              "default": false,
+              "last_commit": "2026-12-04",
+              "last_work_commit": "2026-12-04"
             },
             {
               "name": "rt-xr/feature/quest3-headset",
@@ -3418,12 +3419,6 @@
               "default": false,
               "last_commit": "2025-05-19",
               "last_work_commit": "2025-05-19"
-            },
-            {
-              "name": "rt-xr/main",
-              "default": false,
-              "last_commit": "2025-05-15",
-              "last_work_commit": "2025-05-15"
             },
             {
               "name": "development_tools",
@@ -3517,20 +3512,9 @@
           "description": "XR Media Pipelines",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-03",
-          "latest_release": null,
-          "pulls": [
-            {
-              "number": 35,
-              "title": "Support for timed metadata tracks, YCbCr buffers, MAF API conformance, TimeInfo support, OSX build scripts",
-              "url": "https://github.com/5G-MAG/rt-xr-maf-native/pull/35",
-              "draft": false,
-              "author": "nlsdvl",
-              "created_at": "2026-11-13",
-              "updated_at": "2026-11-20",
-              "base": "main"
-            }
-          ],
+          "pushed_at": "2026-12-04",
+          "latest_release": "2026-12-04",
+          "pulls": [],
           "issues": [
             {
               "number": 32,
@@ -3665,8 +3649,8 @@
             {
               "name": "main",
               "default": true,
-              "last_commit": "2026-10-23",
-              "last_work_commit": "2026-10-23"
+              "last_commit": "2026-12-04",
+              "last_work_commit": "2026-12-04"
             },
             {
               "name": "feature/hw-video-decoding",
@@ -3706,21 +3690,20 @@
           "description": "XR Unity Player",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-03",
+          "pushed_at": "2026-12-04",
           "latest_release": "2025-02-27",
-          "pulls": [
-            {
-              "number": 129,
-              "title": "development → main (v1.2.0-rc1)",
-              "url": "https://github.com/5G-MAG/rt-xr-unity-player/pull/129",
-              "draft": false,
-              "author": "nlsdvl",
-              "created_at": "2026-12-01",
-              "updated_at": "2026-12-03",
-              "base": "main"
-            }
-          ],
+          "pulls": [],
           "issues": [
+            {
+              "number": 131,
+              "title": "Run the OpenXR build on Linux for split rendering",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/131",
+              "author": "nlsdvl",
+              "created_at": "2026-12-04",
+              "labels": [
+                "Project: XR/3D Scenes with MPEG-I SD"
+              ]
+            },
             {
               "number": 113,
               "title": "[rt-xr-gITFast] Controller trackable is a stub and the aligned property is never applied",
@@ -3920,8 +3903,14 @@
             {
               "name": "main",
               "default": true,
-              "last_commit": "2025-06-03",
-              "last_work_commit": "2025-06-03"
+              "last_commit": "2026-12-04",
+              "last_work_commit": "2026-12-04"
+            },
+            {
+              "name": "feature/linux-split-rendering",
+              "default": false,
+              "last_commit": "2026-12-04",
+              "last_work_commit": "2026-12-04"
             },
             {
               "name": "development",
@@ -4116,7 +4105,7 @@
           "description": "5G-MAG's fork of Open5GS",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-03",
+          "pushed_at": "2026-12-04",
           "latest_release": "2026-07-14",
           "pulls": [
             {
@@ -4386,8 +4375,8 @@
             {
               "name": "feature/mbs-multicast",
               "default": false,
-              "last_commit": "2026-12-03",
-              "last_work_commit": "2026-12-03"
+              "last_commit": "2026-12-04",
+              "last_work_commit": "2026-12-04"
             },
             {
               "name": "feature/mbs-multicast-distribution-release",
@@ -4439,7 +4428,7 @@
           "description": "FLUTE Protocol and Profiles",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-01",
+          "pushed_at": "2026-12-04",
           "latest_release": "2026-09-01",
           "pulls": [
             {
@@ -4589,8 +4578,8 @@
             {
               "name": "feature/mbs-broadcast-rel19",
               "default": false,
-              "last_commit": "2026-12-01",
-              "last_work_commit": "2026-12-01"
+              "last_commit": "2026-12-04",
+              "last_work_commit": "2026-12-04"
             },
             {
               "name": "development",
@@ -4834,7 +4823,7 @@
           "description": "MBS Transport Function (MBSTF)",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-03",
+          "pushed_at": "2026-12-04",
           "latest_release": "2026-07-03",
           "pulls": [
             {
@@ -4922,8 +4911,8 @@
             {
               "name": "feature/mbs-broadcast-rel19",
               "default": false,
-              "last_commit": "2026-12-03",
-              "last_work_commit": "2026-12-03"
+              "last_commit": "2026-12-04",
+              "last_work_commit": "2026-12-04"
             },
             {
               "name": "development",
@@ -5061,9 +5050,20 @@
           "description": "MBS Tools and Examples",
           "auxiliary": true,
           "private": false,
-          "pushed_at": "2026-12-01",
+          "pushed_at": "2026-12-04",
           "latest_release": "2026-10-02",
-          "pulls": [],
+          "pulls": [
+            {
+              "number": 49,
+              "title": "demo: fixes from the pre-Rel.19 review (discussion #48)",
+              "url": "https://github.com/5G-MAG/rt-mbs-examples/pull/49",
+              "draft": false,
+              "author": "dsilhavy",
+              "created_at": "2026-12-04",
+              "updated_at": "2026-12-04",
+              "base": "development"
+            }
+          ],
           "issues": [
             {
               "number": 38,
@@ -5096,6 +5096,12 @@
               "default": true,
               "last_commit": "2026-09-20",
               "last_work_commit": "2026-09-20"
+            },
+            {
+              "name": "pre-rel19-review-fixes",
+              "default": false,
+              "last_commit": "2026-12-04",
+              "last_work_commit": "2026-12-04"
             },
             {
               "name": "feature/mbs-multicast",
@@ -6496,7 +6502,7 @@
           "description": "FLUTE Protocol and Profiles",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-01",
+          "pushed_at": "2026-12-04",
           "latest_release": "2026-09-01",
           "pulls": [
             {
@@ -6646,8 +6652,8 @@
             {
               "name": "feature/mbs-broadcast-rel19",
               "default": false,
-              "last_commit": "2026-12-01",
-              "last_work_commit": "2026-12-01"
+              "last_commit": "2026-12-04",
+              "last_work_commit": "2026-12-04"
             },
             {
               "name": "development",
@@ -6692,7 +6698,7 @@
           "description": "5G-MAG's fork of Open5GS",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-03",
+          "pushed_at": "2026-12-04",
           "latest_release": "2026-07-14",
           "pulls": [
             {
@@ -6962,8 +6968,8 @@
             {
               "name": "feature/mbs-multicast",
               "default": false,
-              "last_commit": "2026-12-03",
-              "last_work_commit": "2026-12-03"
+              "last_commit": "2026-12-04",
+              "last_work_commit": "2026-12-04"
             },
             {
               "name": "feature/mbs-multicast-distribution-release",
