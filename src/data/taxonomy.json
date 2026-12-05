@@ -65,6 +65,7 @@
         "rt-5gms-media-stream-handler",
         "rt-5gms-common-android-library",
         "rt-5gms-application-provider",
+        "rt-media-application-provider",
         "rt-5gms-examples",
         "cmcd-toolkit",
         "rt-media-origin",
@@ -1450,6 +1451,26 @@
           "Linux"
         ],
         "public": true,
+        "is_auxiliary": false
+      },
+      {
+        "repo_slug": "rt-media-application-provider",
+        "display_name": "Media Application Provider",
+        "description": "The Media Application Provider is the Application Provider of the 5G Media Streaming framework, as defined in 3GPP TS 26.510 and TS 26.512. It is the 5GMS Application Provider of earlier releases.",
+        "repo_url": "https://github.com/5G-MAG/rt-media-application-provider",
+        "branch": "main",
+        "license": "5G-MAG PL v1.0",
+        "standards": [
+          "3GPP"
+        ],
+        "dependencies": [],
+        "software": [
+          "API",
+          "Web",
+          "Cloud",
+          "Linux"
+        ],
+        "public": false,
         "is_auxiliary": false
       },
       {
