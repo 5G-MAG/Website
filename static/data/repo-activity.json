@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 11:45 UTC",
+  "updated_at": "2026-12-05 04:50 UTC",
   "projects": [
     {
       "name": "5G Media Streaming (5GMS)",
@@ -1426,7 +1426,7 @@
           "description": "5GMS Tools and Examples",
           "auxiliary": true,
           "private": false,
-          "pushed_at": "2026-12-02",
+          "pushed_at": "2026-12-04",
           "latest_release": "2026-08-03",
           "pulls": [
             {
@@ -1436,7 +1436,7 @@
               "draft": false,
               "author": "sygupt",
               "created_at": "2026-10-08",
-              "updated_at": "2026-12-02",
+              "updated_at": "2026-12-04",
               "base": "feature/cmmf-dev/docker-example"
             }
           ],
@@ -1484,8 +1484,8 @@
             {
               "name": "feature/release-19-uplift",
               "default": false,
-              "last_commit": "2026-12-02",
-              "last_work_commit": "2026-12-02"
+              "last_commit": "2026-12-04",
+              "last_work_commit": "2026-12-04"
             },
             {
               "name": "development",
@@ -3695,6 +3695,25 @@
           "pulls": [],
           "issues": [
             {
+              "number": 133,
+              "title": "[glTFast] move MpegPrimitiveV3C to its own file",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/133",
+              "author": "nlsdvl",
+              "created_at": "2026-12-04",
+              "labels": []
+            },
+            {
+              "number": 132,
+              "title": "Add support for hardware video decoded video textures",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/132",
+              "author": "nlsdvl",
+              "created_at": "2026-12-04",
+              "labels": [
+                "enhancement",
+                "Project: XR/3D Scenes with MPEG-I SD"
+              ]
+            },
+            {
               "number": 131,
               "title": "Run the OpenXR build on Linux for split rendering",
               "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/131",
@@ -3711,7 +3730,8 @@
               "author": "jordijoangimenez",
               "created_at": "2026-10-12",
               "labels": [
-                "enhancement"
+                "enhancement",
+                "Project: XR/3D Scenes with MPEG-I SD"
               ]
             },
             {
@@ -3760,9 +3780,7 @@
               "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/102",
               "author": "jordijoangimenez",
               "created_at": "2026-10-12",
-              "labels": [
-                "bug"
-              ]
+              "labels": []
             },
             {
               "number": 93,
@@ -3823,20 +3841,14 @@
               "labels": []
             },
             {
-              "number": 84,
-              "title": "Unity project fails to compile for Android due to UnityEditor.iOS.Extensions.Xcode being required by `com.google.ar.core.arfoundation.extensions`",
-              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/84",
-              "author": "nlsdvl",
-              "created_at": "2025-06-13",
-              "labels": []
-            },
-            {
               "number": 76,
               "title": "Add support for MPEG_node_avatar",
               "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/76",
               "author": "nlsdvl",
               "created_at": "2025-04-30",
-              "labels": []
+              "labels": [
+                "Project: XR/3D Scenes with MPEG-I SD"
+              ]
             },
             {
               "number": 74,
@@ -3889,14 +3901,6 @@
               "labels": [
                 "enhancement"
               ]
-            },
-            {
-              "number": 10,
-              "title": "Video Controls",
-              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/10",
-              "author": "dsilhavy",
-              "created_at": "2023-09-07",
-              "labels": []
             }
           ],
           "branches": [
@@ -4613,7 +4617,7 @@
           "description": "MBS Function (MBSF)",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-03",
+          "pushed_at": "2026-12-04",
           "latest_release": "2026-07-03",
           "pulls": [],
           "issues": [
@@ -4792,13 +4796,13 @@
               "last_work_commit": "2026-07-03"
             },
             {
-              "name": "development",
+              "name": "feature/mbs-broadcast-rel19",
               "default": false,
-              "last_commit": "2026-12-03",
-              "last_work_commit": "2026-12-03"
+              "last_commit": "2026-12-04",
+              "last_work_commit": "2026-12-04"
             },
             {
-              "name": "feature/mbs-broadcast-rel19",
+              "name": "development",
               "default": false,
               "last_commit": "2026-12-03",
               "last_work_commit": "2026-12-03"
