@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "repos": {
     "6G-Testbed": {
       "description": "6G AI Traffic Characterization Testbed",
@@ -24,7 +24,7 @@
       "private": true,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-04",
+      "pushed_at": "2026-12-05",
       "url": "https://github.com/5G-MAG/Standards2Deployments"
     },
     "cmcd-toolkit": {
@@ -715,6 +715,18 @@
       "pushed_at": "2026-12-04",
       "url": "https://github.com/5G-MAG/rt-media-application-function"
     },
+    "rt-media-application-provider": {
+      "description": null,
+      "license": null,
+      "language": "Python",
+      "topics": [],
+      "homepage": null,
+      "private": true,
+      "archived": false,
+      "default_branch": "main",
+      "pushed_at": "2026-12-04",
+      "url": "https://github.com/5G-MAG/rt-media-application-provider"
+    },
     "rt-media-origin": {
       "description": "Media Origin Server and Packager",
       "license": null,
@@ -1062,11 +1074,6 @@
     },
     {
       "name": "rt-cmmf-decoder",
-      "description": null,
-      "private": true
-    },
-    {
-      "name": "rt-media-application-provider",
       "description": null,
       "private": true
     },

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 04:50 UTC",
+  "updated_at": "2026-12-06 04:24 UTC",
   "projects": [
     {
       "name": "5G Media Streaming (5GMS)",
@@ -3773,14 +3773,6 @@
               "labels": [
                 "bug"
               ]
-            },
-            {
-              "number": 102,
-              "title": "[rt-xr-gITFast] A node with only a node-level collision trigger is not used for detection; usePhysics does not gate the rigid body",
-              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/102",
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-12",
-              "labels": []
             },
             {
               "number": 93,
