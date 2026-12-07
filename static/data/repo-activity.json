@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 04:24 UTC",
+  "updated_at": "2026-12-07 04:47 UTC",
   "projects": [
     {
       "name": "5G Media Streaming (5GMS)",
@@ -3690,9 +3690,20 @@
           "description": "XR Unity Player",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-04",
+          "pushed_at": "2026-12-06",
           "latest_release": "2025-02-27",
-          "pulls": [],
+          "pulls": [
+            {
+              "number": 134,
+              "title": "documentation updates for v1.2.0",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/pull/134",
+              "draft": false,
+              "author": "nlsdvl",
+              "created_at": "2026-12-06",
+              "updated_at": "2026-12-06",
+              "base": "development"
+            }
+          ],
           "issues": [
             {
               "number": 133,
@@ -3901,6 +3912,12 @@
               "default": true,
               "last_commit": "2026-12-04",
               "last_work_commit": "2026-12-04"
+            },
+            {
+              "name": "fix/documentation",
+              "default": false,
+              "last_commit": "2026-12-06",
+              "last_work_commit": "2026-12-06"
             },
             {
               "name": "feature/linux-split-rendering",
