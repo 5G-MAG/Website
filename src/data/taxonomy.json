@@ -70,7 +70,8 @@
         "cmcd-toolkit",
         "rt-media-origin",
         "rt-5gc-service-consumers",
-        "rt-cmmf-encoder"
+        "rt-cmmf-encoder",
+        "rt-cmmf-decoder"
       ],
       "contributors": [
         "BBC - British Broadcasting Corporation",
@@ -251,6 +252,7 @@
         "rt-mbs-application",
         "srsRAN_4G_mbs",
         "srsRAN_Project_mbs",
+        "ocudu",
         "rt-5gc-service-consumers"
       ],
       "releases_slug": "#repositories--releases",
@@ -728,7 +730,8 @@
         "rt-libflute",
         "rt-media-origin",
         "rt-media-android-application",
-        "rt-cmmf-encoder"
+        "rt-cmmf-encoder",
+        "rt-cmmf-decoder"
       ],
       "releases_slug": "#repositories--releases",
       "contributors": [
@@ -1456,7 +1459,7 @@
       {
         "repo_slug": "rt-media-application-provider",
         "display_name": "Media Application Provider",
-        "description": "The Media Application Provider is the Application Provider of the 5G Media Streaming framework, as defined in 3GPP TS 26.510 and TS 26.512. It is the 5GMS Application Provider of earlier releases.",
+        "description": "The Application Service Provider side of the 3GPP Release 19 media architecture (TS 26.531, TS 26.510, TS 26.512): provisions the Media Application Function at M1 and shows the events, reports and metrics it stores. It is the Release 19 successor of the 5GMS Application Provider.",
         "repo_url": "https://github.com/5G-MAG/rt-media-application-provider",
         "branch": "main",
         "license": "5G-MAG PL v1.0",
@@ -1544,7 +1547,9 @@
         "standards": [
           "3GPP"
         ],
-        "dependencies": [],
+        "dependencies": [
+          "rt-5gc-service-consumers"
+        ],
         "software": [
           "Cloud",
           "Linux"
@@ -1562,7 +1567,9 @@
         "standards": [
           "3GPP"
         ],
-        "dependencies": [],
+        "dependencies": [
+          "rt-libflute"
+        ],
         "software": [
           "Cloud",
           "Linux"
@@ -1616,7 +1623,9 @@
         "standards": [
           "3GPP"
         ],
-        "dependencies": [],
+        "dependencies": [
+          "rt-libflute"
+        ],
         "software": [
           "Linux"
         ],
@@ -1694,6 +1703,23 @@
         "software": [
           "Linux",
           "Docker"
+        ],
+        "public": false,
+        "is_auxiliary": false
+      },
+      {
+        "repo_slug": "ocudu",
+        "display_name": "OCUDU (open source 5G CU and DU)",
+        "description": "The 5G-MAG copy of OCUDU, the Linux Foundation's open source 5G CU/DU (a complete RAN stack, seeded from srsRAN), with the 5G MBS work on branches such as 5mbs-development and feature/mbs-multicast.",
+        "repo_url": "https://github.com/5G-MAG/ocudu/tree/5mbs-development",
+        "branch": "5mbs-development",
+        "license": "BSD-3-Clause-Open-MPI",
+        "standards": [
+          "3GPP"
+        ],
+        "dependencies": [],
+        "software": [
+          "Linux"
         ],
         "public": false,
         "is_auxiliary": false
@@ -2059,6 +2085,21 @@
         "dependencies": [],
         "software": [],
         "public": true,
+        "is_auxiliary": false
+      },
+      {
+        "repo_slug": "rt-cmmf-decoder",
+        "display_name": "CMMF Decoder",
+        "description": "Reference implementation of a CMMF Decoder according to ETSI TS 103 973 (the repository is still empty).",
+        "repo_url": "https://github.com/5G-MAG/rt-cmmf-decoder",
+        "branch": "main",
+        "license": "5G-MAG PL v1.0",
+        "standards": [
+          "ETSI"
+        ],
+        "dependencies": [],
+        "software": [],
+        "public": false,
         "is_auxiliary": false
       }
     ],
