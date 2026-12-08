@@ -312,6 +312,7 @@ const SHARED_REPO_OWNERS = {
   'rt-5gc-service-consumers': ['3GPP RAN and Core Platforms'],
   'rt-media-origin': ['Content Delivery Protocols and Tools', 'MPEG V3C Immersive Platform', '5G Multicast Broadcast Services (MBS)'],
   'rt-cmmf-encoder': ['Content Delivery Protocols and Tools'],
+  'rt-cmmf-decoder': ['Content Delivery Protocols and Tools'],
   'rt-libflute': ['Content Delivery Protocols and Tools', '5G Broadcast - TV and Radio Services', '5G Multicast Broadcast Services (MBS)'],
   'rt-3gpp-swap': ['Conversational Avatar Communication with MPEG ARF', 'Real-time Media Communication (RTC) Architecture'],
   'cmcd-toolkit': ['5G Media Streaming (5GMS)'],
