@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 04:46 UTC",
+  "updated_at": "2026-12-08 08:44 UTC",
   "projects": [
     {
       "name": "5G Media Streaming (5GMS)",
@@ -301,19 +301,6 @@
       "tagline": "Composing, positioning, and temporally synchronising dynamic 3D visual and audio objects for XR",
       "pulls": [
         {
-          "repo": "rt-xr-unity-player",
-          "branch": null,
-          "number": 134,
-          "title": "documentation updates for v1.2.0",
-          "url": "https://github.com/5G-MAG/rt-xr-unity-player/pull/134",
-          "draft": false,
-          "author_login": "nlsdvl",
-          "author_avatar": "https://avatars.githubusercontent.com/u/2748737?v=4",
-          "created_at": "2026-12-06",
-          "last_comment_by": null,
-          "last_comment_date": null
-        },
-        {
           "repo": "glTF-Validator",
           "branch": null,
           "number": 9,
@@ -346,19 +333,6 @@
       "doc_url": "/reference-tools/5g-mbs/",
       "tagline": "Multicast and Broadcast delivery for 5G-NR-based terrestrial and non-terrestrial networks",
       "pulls": [
-        {
-          "repo": "rt-mbs-examples",
-          "branch": null,
-          "number": 49,
-          "title": "demo: fixes from the pre-Rel.19 review (discussion #48)",
-          "url": "https://github.com/5G-MAG/rt-mbs-examples/pull/49",
-          "draft": false,
-          "author_login": "dsilhavy",
-          "author_avatar": "https://avatars.githubusercontent.com/u/2427039?v=4",
-          "created_at": "2026-12-04",
-          "last_comment_by": null,
-          "last_comment_date": null
-        },
         {
           "repo": "rt-mbs-transport-function",
           "branch": null,
@@ -870,26 +844,26 @@
         {
           "repo": "Standards2Deployments",
           "branch": null,
-          "number": 16,
-          "title": "Reorganise: baseline becomes conformance, READMEs describe three independent pieces, brief card summaries",
-          "url": "https://github.com/5G-MAG/Standards2Deployments/pull/16",
-          "draft": false,
+          "number": 17,
+          "title": "Status updates of the cards without a person moving them: audit reports, 3gpp-review findings and specification defects (issue 6)",
+          "url": "https://github.com/5G-MAG/Standards2Deployments/pull/17",
+          "draft": true,
           "author_login": "jordijoangimenez",
           "author_avatar": "https://avatars.githubusercontent.com/u/87380947?v=4",
-          "created_at": "2026-12-05",
+          "created_at": "2026-12-07",
           "last_comment_by": null,
           "last_comment_date": null
         },
         {
           "repo": "Standards2Deployments",
           "branch": null,
-          "number": 15,
-          "title": "3gpp-toolkit: no more global rules, RULES.md comes with the skills",
-          "url": "https://github.com/5G-MAG/Standards2Deployments/pull/15",
+          "number": 16,
+          "title": "The baseline: card generator, ProjectTrackers rules source, part A readers, and READMEs for three independent pieces",
+          "url": "https://github.com/5G-MAG/Standards2Deployments/pull/16",
           "draft": false,
-          "author_login": "ErikGaida",
-          "author_avatar": "https://avatars.githubusercontent.com/u/144566652?v=4",
-          "created_at": "2026-12-04",
+          "author_login": "jordijoangimenez",
+          "author_avatar": "https://avatars.githubusercontent.com/u/87380947?v=4",
+          "created_at": "2026-12-05",
           "last_comment_by": null,
           "last_comment_date": null
         }

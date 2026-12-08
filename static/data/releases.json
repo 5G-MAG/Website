@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 04:45 UTC",
+  "updated_at": "2026-12-08 08:43 UTC",
   "projects": [
     {
       "name": "5G Media Streaming (5GMS)",
@@ -7,8 +7,26 @@
       "tagline": "Driving collaboration between mobile networks and media applications",
       "releases_slug": "#repositories--releases",
       "image": "/assets/images/projects/5gms.png",
-      "latest_date": "2026-08-03",
+      "latest_date": "2026-12-07",
       "releases": [
+        {
+          "repo": "rt-media-origin",
+          "branch": null,
+          "tag": "rt-media-origin-1.0.0",
+          "date": "2026-12-07",
+          "url": "https://github.com/5G-MAG/rt-media-origin/releases/tag/rt-media-origin-1.0.0",
+          "author_login": "dsilhavy",
+          "author_avatar": "https://avatars.githubusercontent.com/u/2427039?v=4"
+        },
+        {
+          "repo": "rt-5gc-service-consumers",
+          "branch": null,
+          "tag": "rt-5gc-service-consumers-2.1.2",
+          "date": "2026-12-07",
+          "url": "https://github.com/5G-MAG/rt-5gc-service-consumers/releases/tag/rt-5gc-service-consumers-2.1.2",
+          "author_login": "dsilhavy",
+          "author_avatar": "https://avatars.githubusercontent.com/u/2427039?v=4"
+        },
         {
           "repo": "rt-5gms-application-function",
           "branch": null,
@@ -44,15 +62,6 @@
           "url": "https://github.com/5G-MAG/rt-5gms-examples/releases/tag/rt-5gms-examples-v1.3.0",
           "author_login": "dsilhavy",
           "author_avatar": "https://avatars.githubusercontent.com/u/2427039?v=4"
-        },
-        {
-          "repo": "rt-5gc-service-consumers",
-          "branch": null,
-          "tag": "rt-5gc-service-consumers-2.1.1",
-          "date": "2026-06-05",
-          "url": "https://github.com/5G-MAG/rt-5gc-service-consumers/releases/tag/rt-5gc-service-consumers-2.1.1",
-          "author_login": "davidjwbbc",
-          "author_avatar": "https://avatars.githubusercontent.com/u/9946409?v=4"
         },
         {
           "repo": "rt-5gms-application",
@@ -98,14 +107,14 @@
       "tagline": "The 3GPP-based broadcast delivery system bridging OTT streaming and broadcasting",
       "releases_slug": "#repositories--releases",
       "image": "/assets/images/projects/5g-broadcast.png",
-      "latest_date": "2026-09-01",
+      "latest_date": "2026-12-07",
       "releases": [
         {
           "repo": "rt-libflute",
           "branch": null,
-          "tag": "rt-libflute-0.12.4",
-          "date": "2026-09-01",
-          "url": "https://github.com/5G-MAG/rt-libflute/releases/tag/rt-libflute-0.12.4",
+          "tag": "rt-libflute-1.0.0",
+          "date": "2026-12-07",
+          "url": "https://github.com/5G-MAG/rt-libflute/releases/tag/rt-libflute-1.0.0",
           "author_login": "dsilhavy",
           "author_avatar": "https://avatars.githubusercontent.com/u/2427039?v=4"
         },
@@ -227,23 +236,104 @@
       "tagline": "Multicast and Broadcast delivery for 5G-NR-based terrestrial and non-terrestrial networks",
       "releases_slug": "#repositories--releases",
       "image": "/assets/images/projects/5g-mbs.png",
-      "latest_date": "2026-10-02",
+      "latest_date": "2026-12-07",
       "releases": [
+        {
+          "repo": "rt-mbs-function",
+          "branch": null,
+          "tag": "rt-mbs-function-1.2.0",
+          "date": "2026-12-07",
+          "url": "https://github.com/5G-MAG/rt-mbs-function/releases/tag/rt-mbs-function-1.2.0",
+          "author_login": "dsilhavy",
+          "author_avatar": "https://avatars.githubusercontent.com/u/2427039?v=4"
+        },
+        {
+          "repo": "rt-mbs-transport-function",
+          "branch": null,
+          "tag": "rt-mbs-transport-function-1.5.0",
+          "date": "2026-12-07",
+          "url": "https://github.com/5G-MAG/rt-mbs-transport-function/releases/tag/rt-mbs-transport-function-1.5.0",
+          "author_login": "dsilhavy",
+          "author_avatar": "https://avatars.githubusercontent.com/u/2427039?v=4"
+        },
         {
           "repo": "rt-mbs-examples",
           "branch": null,
-          "tag": "rt-mbs-examples-v0.4.0",
-          "date": "2026-10-02",
-          "url": "https://github.com/5G-MAG/rt-mbs-examples/releases/tag/rt-mbs-examples-v0.4.0",
+          "tag": "rt-mbs-examples-1.0.0",
+          "date": "2026-12-07",
+          "url": "https://github.com/5G-MAG/rt-mbs-examples/releases/tag/rt-mbs-examples-1.0.0",
           "author_login": "dsilhavy",
           "author_avatar": "https://avatars.githubusercontent.com/u/2427039?v=4"
         },
         {
           "repo": "rt-libflute",
           "branch": null,
-          "tag": "rt-libflute-0.12.4",
-          "date": "2026-09-01",
-          "url": "https://github.com/5G-MAG/rt-libflute/releases/tag/rt-libflute-0.12.4",
+          "tag": "rt-libflute-1.0.0",
+          "date": "2026-12-07",
+          "url": "https://github.com/5G-MAG/rt-libflute/releases/tag/rt-libflute-1.0.0",
+          "author_login": "dsilhavy",
+          "author_avatar": "https://avatars.githubusercontent.com/u/2427039?v=4"
+        },
+        {
+          "repo": "rt-media-origin",
+          "branch": null,
+          "tag": "rt-media-origin-1.0.0",
+          "date": "2026-12-07",
+          "url": "https://github.com/5G-MAG/rt-media-origin/releases/tag/rt-media-origin-1.0.0",
+          "author_login": "dsilhavy",
+          "author_avatar": "https://avatars.githubusercontent.com/u/2427039?v=4"
+        },
+        {
+          "repo": "rt-mbs-application-provider",
+          "branch": null,
+          "tag": "rt-mbs-application-provider-1.0.0",
+          "date": "2026-12-07",
+          "url": "https://github.com/5G-MAG/rt-mbs-application-provider/releases/tag/rt-mbs-application-provider-1.0.0",
+          "author_login": "dsilhavy",
+          "author_avatar": "https://avatars.githubusercontent.com/u/2427039?v=4"
+        },
+        {
+          "repo": "rt-mbs-client",
+          "branch": null,
+          "tag": "rt-mbs-client-1.0.0",
+          "date": "2026-12-07",
+          "url": "https://github.com/5G-MAG/rt-mbs-client/releases/tag/rt-mbs-client-1.0.0",
+          "author_login": "dsilhavy",
+          "author_avatar": "https://avatars.githubusercontent.com/u/2427039?v=4"
+        },
+        {
+          "repo": "rt-mbs-application",
+          "branch": null,
+          "tag": "rt-mbs-application-1.0.0",
+          "date": "2026-12-07",
+          "url": "https://github.com/5G-MAG/rt-mbs-application/releases/tag/rt-mbs-application-1.0.0",
+          "author_login": "dsilhavy",
+          "author_avatar": "https://avatars.githubusercontent.com/u/2427039?v=4"
+        },
+        {
+          "repo": "srsRAN_4G_mbs",
+          "branch": null,
+          "tag": "v0.1.5-5mbs-srsRAN_4G",
+          "date": "2026-12-07",
+          "url": "https://github.com/5G-MAG/srsRAN_4G_mbs/releases/tag/v0.1.5-5mbs-srsRAN_4G",
+          "author_login": "dsilhavy",
+          "author_avatar": "https://avatars.githubusercontent.com/u/2427039?v=4"
+        },
+        {
+          "repo": "srsRAN_Project_mbs",
+          "branch": null,
+          "tag": "v0.1.5-5mbs-srsRAN_Project",
+          "date": "2026-12-07",
+          "url": "https://github.com/5G-MAG/srsRAN_Project_mbs/releases/tag/v0.1.5-5mbs-srsRAN_Project",
+          "author_login": "dsilhavy",
+          "author_avatar": "https://avatars.githubusercontent.com/u/2427039?v=4"
+        },
+        {
+          "repo": "rt-5gc-service-consumers",
+          "branch": null,
+          "tag": "rt-5gc-service-consumers-2.1.2",
+          "date": "2026-12-07",
+          "url": "https://github.com/5G-MAG/rt-5gc-service-consumers/releases/tag/rt-5gc-service-consumers-2.1.2",
           "author_login": "dsilhavy",
           "author_avatar": "https://avatars.githubusercontent.com/u/2427039?v=4"
         },
@@ -255,51 +345,6 @@
           "url": "https://github.com/5G-MAG/open5gs/releases/tag/v0.1.4-5mbs-v2.7.2-o5gs",
           "author_login": "jordijoangimenez",
           "author_avatar": "https://avatars.githubusercontent.com/u/87380947?v=4"
-        },
-        {
-          "repo": "srsRAN_4G_mbs",
-          "branch": null,
-          "tag": "v0.1.4-5mbs-srsRAN_4G",
-          "date": "2026-07-14",
-          "url": "https://github.com/5G-MAG/srsRAN_4G_mbs/releases/tag/v0.1.4-5mbs-srsRAN_4G",
-          "author_login": "jordijoangimenez",
-          "author_avatar": "https://avatars.githubusercontent.com/u/87380947?v=4"
-        },
-        {
-          "repo": "srsRAN_Project_mbs",
-          "branch": null,
-          "tag": "v0.1.4-5mbs-srsRAN_Project",
-          "date": "2026-07-14",
-          "url": "https://github.com/5G-MAG/srsRAN_Project_mbs/releases/tag/v0.1.4-5mbs-srsRAN_Project",
-          "author_login": "jordijoangimenez",
-          "author_avatar": "https://avatars.githubusercontent.com/u/87380947?v=4"
-        },
-        {
-          "repo": "rt-mbs-function",
-          "branch": null,
-          "tag": "rt-mbs-function-1.1.0",
-          "date": "2026-07-03",
-          "url": "https://github.com/5G-MAG/rt-mbs-function/releases/tag/rt-mbs-function-1.1.0",
-          "author_login": "davidjwbbc",
-          "author_avatar": "https://avatars.githubusercontent.com/u/9946409?v=4"
-        },
-        {
-          "repo": "rt-mbs-transport-function",
-          "branch": null,
-          "tag": "rt-mbs-transport-function-1.4.0",
-          "date": "2026-07-03",
-          "url": "https://github.com/5G-MAG/rt-mbs-transport-function/releases/tag/rt-mbs-transport-function-1.4.0",
-          "author_login": "davidjwbbc",
-          "author_avatar": "https://avatars.githubusercontent.com/u/9946409?v=4"
-        },
-        {
-          "repo": "rt-5gc-service-consumers",
-          "branch": null,
-          "tag": "rt-5gc-service-consumers-2.1.1",
-          "date": "2026-06-05",
-          "url": "https://github.com/5G-MAG/rt-5gc-service-consumers/releases/tag/rt-5gc-service-consumers-2.1.1",
-          "author_login": "davidjwbbc",
-          "author_avatar": "https://avatars.githubusercontent.com/u/9946409?v=4"
         }
       ]
     },
@@ -328,8 +373,17 @@
       "tagline": "Volumetric video platform for immersive experiences",
       "releases_slug": "#repositories--releases",
       "image": "/assets/images/projects/v3c.png",
-      "latest_date": "2025-10-09",
+      "latest_date": "2026-12-07",
       "releases": [
+        {
+          "repo": "rt-media-origin",
+          "branch": null,
+          "tag": "rt-media-origin-1.0.0",
+          "date": "2026-12-07",
+          "url": "https://github.com/5G-MAG/rt-media-origin/releases/tag/rt-media-origin-1.0.0",
+          "author_login": "dsilhavy",
+          "author_avatar": "https://avatars.githubusercontent.com/u/2427039?v=4"
+        },
         {
           "repo": "rt-v3c-content",
           "branch": null,
@@ -431,14 +485,14 @@
       "tagline": "Shared helper repositories supporting 5G-MAG Reference Tools",
       "releases_slug": "#repositories--releases",
       "image": "/assets/images/projects/common-tools.png",
-      "latest_date": "2026-08-03",
+      "latest_date": "2026-12-07",
       "releases": [
         {
           "repo": "rt-common-shared",
           "branch": null,
-          "tag": "rt-common-shared-v1.0.0",
-          "date": "2026-08-03",
-          "url": "https://github.com/5G-MAG/rt-common-shared/releases/tag/rt-common-shared-v1.0.0",
+          "tag": "rt-common-shared-v1.0.1",
+          "date": "2026-12-07",
+          "url": "https://github.com/5G-MAG/rt-common-shared/releases/tag/rt-common-shared-v1.0.1",
           "author_login": "dsilhavy",
           "author_avatar": "https://avatars.githubusercontent.com/u/2427039?v=4"
         }
@@ -469,14 +523,23 @@
       "tagline": "Content delivery origin, packaging, protocols and related tools",
       "releases_slug": "#repositories--releases",
       "image": "/assets/images/projects/content-delivery.png",
-      "latest_date": "2026-09-01",
+      "latest_date": "2026-12-07",
       "releases": [
         {
           "repo": "rt-libflute",
           "branch": null,
-          "tag": "rt-libflute-0.12.4",
-          "date": "2026-09-01",
-          "url": "https://github.com/5G-MAG/rt-libflute/releases/tag/rt-libflute-0.12.4",
+          "tag": "rt-libflute-1.0.0",
+          "date": "2026-12-07",
+          "url": "https://github.com/5G-MAG/rt-libflute/releases/tag/rt-libflute-1.0.0",
+          "author_login": "dsilhavy",
+          "author_avatar": "https://avatars.githubusercontent.com/u/2427039?v=4"
+        },
+        {
+          "repo": "rt-media-origin",
+          "branch": null,
+          "tag": "rt-media-origin-1.0.0",
+          "date": "2026-12-07",
+          "url": "https://github.com/5G-MAG/rt-media-origin/releases/tag/rt-media-origin-1.0.0",
           "author_login": "dsilhavy",
           "author_avatar": "https://avatars.githubusercontent.com/u/2427039?v=4"
         }
@@ -488,16 +551,25 @@
       "tagline": "Lab-ready 5G RAN and Core built on Open-Source platforms",
       "releases_slug": "#repositories--releases",
       "image": "/assets/images/projects/3gpp-platforms.png",
-      "latest_date": "2026-06-05",
+      "latest_date": "2026-12-07",
       "releases": [
         {
           "repo": "rt-5gc-service-consumers",
           "branch": null,
-          "tag": "rt-5gc-service-consumers-2.1.1",
-          "date": "2026-06-05",
-          "url": "https://github.com/5G-MAG/rt-5gc-service-consumers/releases/tag/rt-5gc-service-consumers-2.1.1",
-          "author_login": "davidjwbbc",
-          "author_avatar": "https://avatars.githubusercontent.com/u/9946409?v=4"
+          "tag": "rt-5gc-service-consumers-2.1.2",
+          "date": "2026-12-07",
+          "url": "https://github.com/5G-MAG/rt-5gc-service-consumers/releases/tag/rt-5gc-service-consumers-2.1.2",
+          "author_login": "dsilhavy",
+          "author_avatar": "https://avatars.githubusercontent.com/u/2427039?v=4"
+        },
+        {
+          "repo": "open5gs",
+          "branch": "main",
+          "tag": "v0.1.5-5mbs-v2.7.2-o5gs",
+          "date": "2026-12-07",
+          "url": "https://github.com/5G-MAG/open5gs/releases/tag/v0.1.5-5mbs-v2.7.2-o5gs",
+          "author_login": "dsilhavy",
+          "author_avatar": "https://avatars.githubusercontent.com/u/2427039?v=4"
         }
       ]
     }
