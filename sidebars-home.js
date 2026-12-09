@@ -2,6 +2,7 @@ import { ALL_TOPICS } from './techTopics.js';
 import taxonomyData from './src/data/taxonomy.json';
 import { deriveLinkItems } from './sidebarDerive.js';
 import { TECH_OVERVIEW } from './src/data/techOverviews.js';
+import { PROJECT_DECKS } from './src/data/projectDecks.js';
 
 // One small sidebar per project (2026-09-27, direct instruction: "each
 // project and all the pages related to such project have exactly the same
@@ -85,6 +86,9 @@ ALL_TOPICS.forEach((topic) => {
       items: topic.standards.map((s, i) => ({ type: 'doc', id: s.doc, label: i === 0 ? 'Specification list' : s.sidebarLabel || s.label.replace(/^Standards: /, '') })),
     });
   }
+
+  // The project's slide deck, a PDF in static/docs (pathname:// keeps the router from handling the link)
+  if (PROJECT_DECKS[slug]) items.push({ type: 'link', label: 'Slides', href: `pathname:///docs/${slug}.pdf` });
 
   projectSidebars[`sidebar_${slug.replace(/-/g, '_')}`] = items;
 });

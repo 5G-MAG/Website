@@ -1,5 +1,6 @@
 import { ALL_TOPICS } from './techTopics.js';
 import { deriveLinkItems, resolveDocHref } from './sidebarDerive.js';
+import { PROJECT_DECKS } from './src/data/projectDecks.js';
 
 // One small sidebar per project (2026-09-27, direct instruction: "each
 // project and all the pages related to such project have exactly the same
@@ -112,6 +113,9 @@ ALL_TOPICS.forEach((topic) => {
       })),
     });
   }
+
+  // The project's slide deck, a PDF in static/docs (pathname:// keeps the router from handling the link)
+  if (PROJECT_DECKS[slug]) items.push({ type: 'link', label: 'Slides', href: `pathname:///docs/${slug}.pdf` });
 
   sidebars[`sidebar_${slug.replace(/-/g, '_')}`] = items;
 });

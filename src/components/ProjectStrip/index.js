@@ -1,7 +1,9 @@
 import Link from '@docusaurus/Link';
 import { useLocation } from '@docusaurus/router';
 import { familyForPath } from '@site/src/utils/projectFamily';
+import useBaseUrl from '@docusaurus/useBaseUrl';
 import { TECH_OVERVIEW } from '@site/src/data/techOverviews';
+import { PROJECT_DECKS } from '@site/src/data/projectDecks';
 import { displayNameOf, projectTitleOf, typeOf, isTestbed } from '@site/src/data/baskets';
 import styles from './styles.module.css';
 
@@ -15,9 +17,10 @@ function softwareLabel(p) {
 export default function ProjectStrip({ contained = false }) {
   const { pathname } = useLocation();
   const family = familyForPath(pathname);
-  if (family.length === 0) return null;
   const lead = family.find((p) => p.type === 'project') || family[0];
   const tech = family.find((p) => p.tech_url)?.tech_url;
+  const slug = (tech || '').replace(/\/$/, '').split('/').pop();
+  const deckUrl = useBaseUrl(`/docs/${slug}.pdf`);      // the project's slide deck, a PDF in static/docs
   const spec = family.find((p) => p.standards_url)?.standards_url;
   const software = family.filter((p) => p.doc_url);
   const items = [
@@ -28,7 +31,7 @@ export default function ProjectStrip({ contained = false }) {
       to: p.doc_url,
     })),
   ].filter(Boolean);
-  if (items.length < 2) return null;
+  if (family.length === 0 || items.length < 2) return null;
   const active = items.reduce((best, it) => {
     const base = (it.base || it.to).replace(/\/$/, '');
     const hit = pathname === base || pathname.startsWith(base + '/');
@@ -46,6 +49,13 @@ export default function ProjectStrip({ contained = false }) {
             </Link>
           </li>
         ))}
+        {PROJECT_DECKS[slug] && (
+          <li>
+            <a href={deckUrl} target="_blank" rel="noopener noreferrer" className={styles.item}>
+              Slides
+            </a>
+          </li>
+        )}
       </ul>
     </nav>
   );
