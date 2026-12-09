@@ -26,7 +26,7 @@ export const NEWS_ITEM = { to: '/news', label: 'News', position: 'left' };
 // and replaces the former separate Technology item; /tech stays reachable from the menu.
 // Navbar/Content and the mobile drawer render it themselves; it is never passed to NavbarItem.
 export const SOLUTIONS_ITEM = {
-  label: 'Solutions',
+  label: 'Use it',
   position: 'left',
   solutionsMenu: true,
   className: styles.primaryNavItem,
@@ -34,14 +34,14 @@ export const SOLUTIONS_ITEM = {
 
 export const FEEDBACK_ITEM = {
   to: '/standards',
-  label: 'Standardisation',
+  label: 'Shape it',
   position: 'left',
   className: styles.primaryNavItem,
 };
 
 export const DEV_ITEM = {
   to: '/developer',
-  label: 'Software Accelerator',
+  label: 'Build it',
   position: 'left',
   className: styles.primaryNavItem,
 };
@@ -57,10 +57,10 @@ export function useNavbarItems() {
   return [
     ABOUT_ITEM,
     MEMBERSHIP_ITEM,
-    // What 5G-MAG covers, then the process that takes it into use: Standardisation, Software Accelerator, Deploy.
+    // Use it (Solutions), Build it (Software Accelerator), Shape it (Standardisation), then Deployments.
     SOLUTIONS_ITEM,
-    FEEDBACK_ITEM,
     DEV_ITEM,
+    FEEDBACK_ITEM,
     INTEROP_ITEM,
     EVENTS_ITEM,
     NEWS_ITEM,
