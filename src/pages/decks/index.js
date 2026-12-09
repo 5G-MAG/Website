@@ -3,7 +3,7 @@ import Layout from '@theme/Layout';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import Link from '@docusaurus/Link';
 import JoinTheEffort from '@site/src/components/JoinTheEffort';
-import { BASKETS, ALL_PROJECTS, projectTitleOf } from '@site/src/data/baskets';
+import { BASKETS, ALL_PROJECTS } from '@site/src/data/baskets';
 import { PROJECT_DECKS } from '@site/src/data/projectDecks';
 import { GENERAL_DECKS } from '@site/src/data/generalDecks';
 import deckStyles from './styles.module.css';
@@ -99,7 +99,7 @@ export default function Decks() {
                     <DeckTile
                       key={slug}
                       cover={`/assets/images/projects/${slug}-deck-cover.jpg`}
-                      title={projectTitleOf(project) || d.title}
+                      title={d.title}
                       pages={d.pages}
                       file={`/docs/${slug}.pdf`}
                       page={project.tech_url}
@@ -116,7 +116,7 @@ export default function Decks() {
                     <DeckTile
                       key={slug}
                       cover={`/assets/images/projects/${slug}-deck-cover.jpg`}
-                      title={(projectOf(slug) && projectTitleOf(projectOf(slug))) || d.title}
+                      title={d.title}
                       pages={d.pages}
                       file={`/docs/${slug}.pdf`}
                       page={projectOf(slug)?.tech_url || projectOf(slug)?.doc_url}
