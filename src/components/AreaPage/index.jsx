@@ -258,6 +258,11 @@ const AREA_HERO = {
 
 const PLACEHOLDER_LEAD = 'The application showcases for this area are in preparation. The projects below show where the work stands today.';
 
+// The introduction of an area that has no showcase content yet: what the area is, and what 5G-MAG does in it.
+const AREA_LEADS = {
+  rtc: 'Live media in both directions: calls, collaboration and interactive services that need low delay over 5G. 5G-MAG members work on the architecture for real-time media communication and on its signalling, with a reference implementation of SWAP.\n\nThe project below shows where the work stands today.',
+};
+
 export default function AreaPage({ basketKey }) {
   const basket = BASKETS.find((b) => b.key === basketKey);
   const content = Object.values(SHOWCASE_BASKETS).find((c) => c.basket === basketKey);
@@ -273,7 +278,7 @@ export default function AreaPage({ basketKey }) {
   const topics = content?.topics || [];
   const groups = areaTopics(basketKey);
   const heroDiagram = content?.heroDiagram || AREA_HERO[basketKey];
-  const lead = content?.lead || PLACEHOLDER_LEAD;
+  const lead = content?.lead || AREA_LEADS[basketKey] || PLACEHOLDER_LEAD;
   const renderTopic = (t, i) => (
     <section key={t.id} className={`${styles.topic} ${i % 2 ? styles.topicAlt : ''}`}>
       <div className="container">
@@ -446,30 +451,6 @@ export default function AreaPage({ basketKey }) {
                   <Link to="/membership#request-membership" className={boxStyles.inviteLink}>Join 5G-MAG &rarr;</Link>
                   <Link to="/contributing" className={boxStyles.inviteLink}>Contribute to the Reference Tools &rarr;</Link>
                 </div>
-              </div>
-            </div>
-          </section>
-        )}
-        {topics.length === 0 && (
-          // The same place this part takes on a finished area page, marked as in preparation.
-          <section className={styles.topic}>
-            <div className="container">
-              <div className={styles.topicHead}>
-                <span className={styles.topicIcon}>
-                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor"
-                    strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                    {ROCKET.map((d) => <path key={d} d={d} />)}
-                  </svg>
-                </span>
-                <Heading as="h2" id="application-showcases" className={styles.topicTitle}>Application showcases</Heading>
-              </div>
-              <div className={styles.placeholderGrid}>
-                {[1, 2, 3].map((n) => (
-                  <div key={n} className={styles.placeholderCard}>
-                    <span className={styles.prep}>Placeholder</span>
-                    <b>In preparation</b>
-                  </div>
-                ))}
               </div>
             </div>
           </section>
