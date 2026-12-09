@@ -37,7 +37,10 @@ export function qualifiedTitle(title, permalink) {
   if (!project) return null;
   // A tool, testbed or validator page is named after the tool; a technology or specifications page after the project.
   const toolPage = ['reference-tools', 'testbeds', 'validation'].includes(segments[0]);
-  const name = toolPage ? displayNameOf(project) : projectTitleOf(project);
+  // The Reference Tools pages carry their project's slide title (projectTitleOf), as the page heading, the menus and the decks do;
+  // a testbed or a validator keeps the name of the tool.
+  const slideTitled = segments[0] === 'reference-tools';
+  const name = toolPage && !slideTitled ? displayNameOf(project) : projectTitleOf(project);
   if (GENERIC_TITLES.has(title)) {
     const area = segments[0] === 'tech' && segments.length > 3 ? `${words(segments[2])}, ` : '';
     return `${title}: ${area}${name}`;
@@ -45,7 +48,7 @@ export function qualifiedTitle(title, permalink) {
   // A project's own page and its overview share one name; the overview says so.
   if (segments[0] === 'tech' && segments[segments.length - 1] === 'overview' && title === name) return `${title}: Overview`;
   // The page of a tool, testbed or validator and the page of its project share one name; the tool's page says so.
-  if (toolPage && segments.length === 2 && title === name) return `${title}: ${TOOL_LABEL[segments[0]]}`;
+  if (toolPage && segments.length === 2 && (title === name || (slideTitled && title === displayNameOf(project)))) return `${name}: ${TOOL_LABEL[segments[0]]}`;
   // The specifications page of a project carries the project's own name; say so, so it differs from its technology page.
   if (segments[0] === 'standards' && segments.length === 2 && !/specification/i.test(title)) return `${title}: Specifications`;
   return null;
