@@ -1,7 +1,6 @@
 import Layout from '@theme/Layout';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import Link from '@docusaurus/Link';
-import HubHero from '@site/src/components/HubHero';
 import JoinTheEffort from '@site/src/components/JoinTheEffort';
 import { BASKETS, ALL_PROJECTS, projectTitleOf } from '@site/src/data/baskets';
 import { PROJECT_DECKS } from '@site/src/data/projectDecks';
@@ -21,7 +20,7 @@ const ICON = (
 
 // A deck: the cover of its first slide, its title, its length, and where to get it. The page is built from the deck data
 // (src/data/projectDecks.js, src/data/generalDecks.js) and the taxonomy, so a deck added there appears here.
-function DeckTile({ cover, title, pages, file, page, pageLabel, description }) {
+function DeckTile({ cover, title, pages, file, page, pageLabel }) {
   const pdf = useBaseUrl(file);
   const img = useBaseUrl(cover);
   return (
@@ -30,7 +29,6 @@ function DeckTile({ cover, title, pages, file, page, pageLabel, description }) {
         <img src={img} alt={`Cover slide of the deck ${title}`} width="1280" height="720" loading="lazy" className={deckStyles.cover} />
       </a>
       <h3 className={deckStyles.title}>{title}</h3>
-      {description && <p className={deckStyles.desc}>{description}</p>}
       <div className={deckStyles.meta}>
         <span>{pages} slides</span>
         <span className={deckStyles.actions}>
@@ -63,20 +61,30 @@ export default function Decks() {
   return (
     <Layout
       title="Slide Decks"
-      description="The 5G-MAG slide decks: the general decks about the programme, and one overview deck for every project, to download and present."
+      description="Learn more about our work with the following slides."
     >
-      <HubHero title="Slide Decks" icon={ICON} />
       <main>
+        <div className={`container ${deckStyles.bannerWrap}`}>
+          <div className="topic-banner">
+            <div className="topic-banner__icon-wrap">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                {ICON}
+              </svg>
+            </div>
+            <div className="topic-banner__text">
+              <span className="topic-banner__kicker">About Us</span>
+              <h1>Slide Decks</h1>
+            </div>
+          </div>
+          <p className={deckStyles.intro}>Learn more about our work with the following slides.</p>
+        </div>
         <section className={styles.section}>
           <div className="container">
-            <p className={styles.sectionSubtitle} style={{ maxWidth: '46rem', margin: '0 auto 2rem', textAlign: 'center' }}>
-              The decks 5G-MAG uses to present its work. Each one is a PDF you can download and share. The project decks are rebuilt
-              from this website, so their names, repositories and releases are the ones on the pages.
-            </p>
-            <h2 className={styles.sectionTitle}>The programme</h2>
+            <h2 className={styles.sectionTitle}>The details</h2>
             <div className={deckStyles.grid}>
               {GENERAL_DECKS.map((d) => (
-                <DeckTile key={d.id} cover={d.cover} title={d.title} pages={d.pages} file={d.file} description={d.description} />
+                <DeckTile key={d.id} cover={d.cover} title={d.title} pages={d.pages} file={d.file} />
               ))}
             </div>
           </div>

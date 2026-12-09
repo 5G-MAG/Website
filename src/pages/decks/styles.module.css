@@ -86,3 +86,15 @@
     transition: none;
   }
 }
+
+/* The content-tier banner of the sister pages (Structure, Partnerships, Contact) sits under the sub-navigation with the same space above it. */
+.bannerWrap {
+  padding-top: 1.875rem;
+}
+
+.intro {
+  margin: 0 0 1.5rem;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: var(--ifm-color-emphasis-800);
+}
