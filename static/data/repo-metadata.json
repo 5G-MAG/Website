@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "repos": {
     "6G-Testbed": {
       "description": "6G AI Traffic Characterization Testbed",
@@ -24,7 +24,7 @@
       "private": true,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-08",
       "url": "https://github.com/5G-MAG/Standards2Deployments"
     },
     "cmcd-toolkit": {
@@ -78,6 +78,18 @@
       "pushed_at": "2026-10-19",
       "url": "https://github.com/5G-MAG/netemu-dashboard"
     },
+    "ocudu": {
+      "description": null,
+      "license": null,
+      "language": "C++",
+      "topics": [],
+      "homepage": null,
+      "private": true,
+      "archived": false,
+      "default_branch": "main",
+      "pushed_at": "2026-12-08",
+      "url": "https://github.com/5G-MAG/ocudu"
+    },
     "open5gs": {
       "description": "5G-MAG's fork of Open5GS",
       "license": "AGPL-3.0",
@@ -90,7 +102,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-08",
       "url": "https://github.com/5G-MAG/open5gs"
     },
     "rt-3gpp-swap": {
@@ -330,6 +342,18 @@
       "pushed_at": "2026-11-17",
       "url": "https://github.com/5G-MAG/rt-camara-examples"
     },
+    "rt-cmmf-decoder": {
+      "description": null,
+      "license": null,
+      "language": null,
+      "topics": [],
+      "homepage": null,
+      "private": true,
+      "archived": false,
+      "default_branch": "main",
+      "pushed_at": "2026-11-24",
+      "url": "https://github.com/5G-MAG/rt-cmmf-decoder"
+    },
     "rt-cmmf-encoder": {
       "description": "CMMF Encoder",
       "license": null,
@@ -355,7 +379,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-08",
       "url": "https://github.com/5G-MAG/rt-common-shared"
     },
     "rt-data-collection-application-function": {
@@ -658,7 +682,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-08",
       "url": "https://github.com/5G-MAG/rt-mbs-examples"
     },
     "rt-mbs-function": {
@@ -712,7 +736,7 @@
       "private": true,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-04",
+      "pushed_at": "2026-12-08",
       "url": "https://github.com/5G-MAG/rt-media-application-function"
     },
     "rt-media-application-provider": {
@@ -738,7 +762,7 @@
       "private": true,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-08",
       "url": "https://github.com/5G-MAG/rt-media-origin"
     },
     "rt-pws-cbc": {
@@ -834,7 +858,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-02",
+      "pushed_at": "2026-12-08",
       "url": "https://github.com/5G-MAG/rt-vdmc-web-decoder-player"
     },
     "rt-wui": {
@@ -876,7 +900,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-04",
+      "pushed_at": "2026-12-08",
       "url": "https://github.com/5G-MAG/rt-xr-content"
     },
     "rt-xr-gITFast": {
@@ -890,7 +914,7 @@
       "private": false,
       "archived": false,
       "default_branch": "rt-xr/development",
-      "pushed_at": "2026-12-04",
+      "pushed_at": "2026-12-08",
       "url": "https://github.com/5G-MAG/rt-xr-gITFast"
     },
     "rt-xr-maf-native": {
@@ -904,7 +928,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-04",
+      "pushed_at": "2026-12-08",
       "url": "https://github.com/5G-MAG/rt-xr-maf-native"
     },
     "rt-xr-unity-player": {
@@ -918,7 +942,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-08",
       "url": "https://github.com/5G-MAG/rt-xr-unity-player"
     },
     "srsRAN": {
@@ -960,7 +984,7 @@
       "private": true,
       "archived": false,
       "default_branch": "5mbs",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-08",
       "url": "https://github.com/5G-MAG/srsRAN_4G_mbs"
     },
     "srsRAN_Project_mbs": {
@@ -1038,11 +1062,6 @@
       "private": true
     },
     {
-      "name": "ocudu",
-      "description": null,
-      "private": true
-    },
-    {
       "name": "Project-Records",
       "description": "Private working records of 5G-MAG standards-to-deployment project status",
       "private": true
@@ -1071,11 +1090,6 @@
       "name": "Roadmaps",
       "description": "Roadmap entries of the 5G-MAG projects, shown on the project pages of the 5G-MAG website.",
       "private": false
-    },
-    {
-      "name": "rt-cmmf-decoder",
-      "description": null,
-      "private": true
     },
     {
       "name": "Standards",

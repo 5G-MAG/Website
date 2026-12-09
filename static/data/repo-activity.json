@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 08:45 UTC",
+  "updated_at": "2026-12-09 08:05 UTC",
   "projects": [
     {
       "name": "5G Media Streaming (5GMS)",
@@ -3153,10 +3153,37 @@
           "description": "XR/3D Scenes and Test Content",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-04",
+          "pushed_at": "2026-12-08",
           "latest_release": null,
-          "pulls": [],
+          "pulls": [
+            {
+              "number": 51,
+              "title": "Media scenes show playback controls",
+              "url": "https://github.com/5G-MAG/rt-xr-content/pull/51",
+              "draft": true,
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-08",
+              "updated_at": "2026-12-08",
+              "base": "main"
+            }
+          ],
           "issues": [
+            {
+              "number": 53,
+              "title": "Nine announced extensions have no test scene",
+              "url": "https://github.com/5G-MAG/rt-xr-content/issues/53",
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-08",
+              "labels": []
+            },
+            {
+              "number": 52,
+              "title": "Media scenes show no playback controls",
+              "url": "https://github.com/5G-MAG/rt-xr-content/issues/52",
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-08",
+              "labels": []
+            },
             {
               "number": 44,
               "title": "Add a validator for the scenes against ISO/IEC 23090-14",
@@ -3292,6 +3319,12 @@
               "last_work_commit": "2026-12-03"
             },
             {
+              "name": "feature/media-controls",
+              "default": false,
+              "last_commit": "2026-12-08",
+              "last_work_commit": "2026-12-08"
+            },
+            {
               "name": "development",
               "default": false,
               "last_commit": "2026-12-03",
@@ -3329,9 +3362,20 @@
           "description": "glTF Extensions",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-04",
+          "pushed_at": "2026-12-08",
           "latest_release": null,
-          "pulls": [],
+          "pulls": [
+            {
+              "number": 23,
+              "title": "RC fixes (phone): touch triggers, late video frames, AR media start, non-Android compile",
+              "url": "https://github.com/5G-MAG/rt-xr-gITFast/pull/23",
+              "draft": true,
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-08",
+              "updated_at": "2026-12-08",
+              "base": "rt-xr/development"
+            }
+          ],
           "issues": [],
           "branches": [
             {
@@ -3339,6 +3383,12 @@
               "default": true,
               "last_commit": "2026-12-03",
               "last_work_commit": "2026-12-03"
+            },
+            {
+              "name": "fix/rc1-phone",
+              "default": false,
+              "last_commit": "2026-12-08",
+              "last_work_commit": "2026-12-08"
             },
             {
               "name": "rt-xr/fix-anchor-placement-all-platforms",
@@ -3504,10 +3554,29 @@
           "description": "XR Media Pipelines",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-04",
+          "pushed_at": "2026-12-08",
           "latest_release": "2026-12-04",
-          "pulls": [],
+          "pulls": [
+            {
+              "number": 37,
+              "title": "avpipeline decodes video with one thread per core; Android build scripts and README",
+              "url": "https://github.com/5G-MAG/rt-xr-maf-native/pull/37",
+              "draft": true,
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-08",
+              "updated_at": "2026-12-08",
+              "base": "development"
+            }
+          ],
           "issues": [
+            {
+              "number": 38,
+              "title": "README and Android scripts do not work together",
+              "url": "https://github.com/5G-MAG/rt-xr-maf-native/issues/38",
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-08",
+              "labels": []
+            },
             {
               "number": 32,
               "title": "Timed metadata tracks (mett) are not decoded",
@@ -3645,6 +3714,12 @@
               "last_work_commit": "2026-12-04"
             },
             {
+              "name": "fix/android-decoding-and-scripts",
+              "default": false,
+              "last_commit": "2026-12-08",
+              "last_work_commit": "2026-12-08"
+            },
+            {
               "name": "feature/hw-video-decoding",
               "default": false,
               "last_commit": "2026-11-20",
@@ -3682,10 +3757,189 @@
           "description": "XR Unity Player",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-07",
+          "pushed_at": "2026-12-08",
           "latest_release": "2026-12-07",
-          "pulls": [],
+          "pulls": [
+            {
+              "number": 136,
+              "title": "RC fixes (phone): AR placement, preview, media controls, build and project",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/pull/136",
+              "draft": true,
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-08",
+              "updated_at": "2026-12-08",
+              "base": "development"
+            }
+          ],
           "issues": [
+            {
+              "number": 157,
+              "title": "v1.2.0-rc1 phone test: fixes and merge order",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/157",
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-08",
+              "labels": []
+            },
+            {
+              "number": 156,
+              "title": "Meta Quest 3 build of v1.2.0-rc1 not tested",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/156",
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-08",
+              "labels": []
+            },
+            {
+              "number": 155,
+              "title": "Player pins rt-xr-maf-native 47bedd9, five commits behind v7",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/155",
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-08",
+              "labels": []
+            },
+            {
+              "number": 154,
+              "title": "Test runs cannot select video/scene.gltf",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/154",
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-08",
+              "labels": []
+            },
+            {
+              "number": 153,
+              "title": "Play button icon and volume slider do not follow the media state",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/153",
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-08",
+              "labels": []
+            },
+            {
+              "number": 152,
+              "title": "Flat preview of an anchored scene is empty",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/152",
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-08",
+              "labels": []
+            },
+            {
+              "number": 151,
+              "title": "Anchor playground places at the screen centre with no aiming mark",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/151",
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-08",
+              "labels": []
+            },
+            {
+              "number": 150,
+              "title": "Taps never recognise detected AR planes; the feature-point fallback places scenes far away or under the floor",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/150",
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-08",
+              "labels": []
+            },
+            {
+              "number": 149,
+              "title": "Android docs: steps that fail as written",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/149",
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-08",
+              "labels": []
+            },
+            {
+              "number": 148,
+              "title": "build-android.sh does not say why a build or install fails",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/148",
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-08",
+              "labels": []
+            },
+            {
+              "number": 147,
+              "title": "build-android.sh leaves tracked project files changed",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/147",
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-08",
+              "labels": []
+            },
+            {
+              "number": 146,
+              "title": "TMP Importer window opens during a batch build",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/146",
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-08",
+              "labels": []
+            },
+            {
+              "number": 145,
+              "title": "Opening the project on Linux or Windows deletes tracked .meta files and mis-sets libc++_shared.so",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/145",
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-08",
+              "labels": []
+            },
+            {
+              "number": 144,
+              "title": "rt-xr-gITFast: MPEG_media warnings print a literal media[%d] and fire for scene update media",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/144",
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-08",
+              "labels": []
+            },
+            {
+              "number": 143,
+              "title": "rt-xr-gITFast: MPEG_lights_texture_based changes only the ambient light",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/143",
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-08",
+              "labels": []
+            },
+            {
+              "number": 142,
+              "title": "rt-xr-gITFast: Timed accessors of the scene extensions fail: media pipelines are set up before the extensions register them",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/142",
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-08",
+              "labels": []
+            },
+            {
+              "number": 141,
+              "title": "rt-xr-gITFast: MPEG_animation_timing never runs: the scene root is not given to the MPEG extensions",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/141",
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-08",
+              "labels": []
+            },
+            {
+              "number": 140,
+              "title": "rt-xr-gITFast: AR scene: media starts at load, audio only at placement, video out of step",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/140",
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-08",
+              "labels": []
+            },
+            {
+              "number": 139,
+              "title": "rt-xr-gITFast: 1080p video shows no picture in AR or over HTTP",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/139",
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-08",
+              "labels": []
+            },
+            {
+              "number": 138,
+              "title": "rt-xr-gITFast: TRIGGER_USER_INPUT: touching an object does nothing",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/138",
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-08",
+              "labels": []
+            },
+            {
+              "number": 137,
+              "title": "rt-xr-gITFast: Player does not compile unless Android is the active platform",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/137",
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-08",
+              "labels": []
+            },
             {
               "number": 133,
               "title": "[glTFast] move MpegPrimitiveV3C to its own file",
@@ -3895,6 +4149,12 @@
               "last_work_commit": "2026-12-04"
             },
             {
+              "name": "fix/rc1-phone",
+              "default": false,
+              "last_commit": "2026-12-08",
+              "last_work_commit": "2026-12-08"
+            },
+            {
               "name": "development",
               "default": false,
               "last_commit": "2026-12-07",
@@ -4099,7 +4359,7 @@
           "description": "5G-MAG's fork of Open5GS",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-07",
+          "pushed_at": "2026-12-08",
           "latest_release": "2026-12-07",
           "pulls": [
             {
@@ -4361,14 +4621,14 @@
             {
               "name": "feature/mbs-broadcast-rel19",
               "default": false,
-              "last_commit": "2026-12-07",
-              "last_work_commit": "2026-12-07"
+              "last_commit": "2026-12-08",
+              "last_work_commit": "2026-12-08"
             },
             {
               "name": "feature/mbs-multicast",
               "default": false,
-              "last_commit": "2026-12-07",
-              "last_work_commit": "2026-12-07"
+              "last_commit": "2026-12-08",
+              "last_work_commit": "2026-12-08"
             },
             {
               "name": "feature/mbs-multicast-distribution-release",
@@ -5012,7 +5272,7 @@
           "description": "MBS Tools and Examples",
           "auxiliary": true,
           "private": false,
-          "pushed_at": "2026-12-07",
+          "pushed_at": "2026-12-08",
           "latest_release": "2026-12-07",
           "pulls": [],
           "issues": [
@@ -5045,8 +5305,14 @@
             {
               "name": "main",
               "default": true,
-              "last_commit": "2026-12-07",
-              "last_work_commit": "2026-12-07"
+              "last_commit": "2026-12-08",
+              "last_work_commit": "2026-12-08"
+            },
+            {
+              "name": "feature/mbs-broadcast-rel19",
+              "default": false,
+              "last_commit": "2026-12-08",
+              "last_work_commit": "2026-12-08"
             },
             {
               "name": "development",
@@ -5059,12 +5325,6 @@
               "default": false,
               "last_commit": "2026-12-01",
               "last_work_commit": "2026-12-01"
-            },
-            {
-              "name": "feature/mbs-broadcast-rel19",
-              "default": false,
-              "last_commit": "2026-11-30",
-              "last_work_commit": "2026-11-30"
             },
             {
               "name": "fix/chain-test-wait-for-announcement",
@@ -5676,18 +5936,18 @@
           "description": "V-DMC Web Decoder/Player",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-02",
+          "pushed_at": "2026-12-08",
           "latest_release": null,
           "pulls": [
             {
-              "number": 3,
-              "title": "Attribution notice and robustness follow-ups to the initial V-DMC web decoder",
-              "url": "https://github.com/5G-MAG/rt-vdmc-web-decoder-player/pull/3",
+              "number": 7,
+              "title": "Release v1.0.0 changes from development to main branch",
+              "url": "https://github.com/5G-MAG/rt-vdmc-web-decoder-player/pull/7",
               "draft": false,
               "author": "jordijoangimenez",
-              "created_at": "2026-11-17",
-              "updated_at": "2026-12-02",
-              "base": "development"
+              "created_at": "2026-12-08",
+              "updated_at": "2026-12-08",
+              "base": "main"
             }
           ],
           "issues": [
@@ -5698,16 +5958,6 @@
               "author": "jordijoangimenez",
               "created_at": "2026-12-02",
               "labels": []
-            },
-            {
-              "number": 4,
-              "title": "ATTRIBUTION_NOTICE: source, licence and copyright holder of the football sequence and the sphere asset",
-              "url": "https://github.com/5G-MAG/rt-vdmc-web-decoder-player/issues/4",
-              "author": "jordijoangimenez",
-              "created_at": "2026-12-02",
-              "labels": [
-                "documentation"
-              ]
             }
           ],
           "branches": [
@@ -5718,16 +5968,10 @@
               "last_work_commit": "2026-09-21"
             },
             {
-              "name": "fix/attribution-notice-and-followups",
-              "default": false,
-              "last_commit": "2026-12-02",
-              "last_work_commit": "2026-12-02"
-            },
-            {
               "name": "development",
               "default": false,
-              "last_commit": "2026-11-17",
-              "last_work_commit": "2026-11-17"
+              "last_commit": "2026-12-08",
+              "last_work_commit": "2026-12-08"
             }
           ]
         }
@@ -5990,10 +6234,37 @@
           "description": "Common Shared Tools",
           "auxiliary": true,
           "private": false,
-          "pushed_at": "2026-12-07",
+          "pushed_at": "2026-12-08",
           "latest_release": "2026-12-07",
-          "pulls": [],
+          "pulls": [
+            {
+              "number": 82,
+              "title": "avcodec-build: FFmpeg with the DASH demuxer (libxml2)",
+              "url": "https://github.com/5G-MAG/rt-common-shared/pull/82",
+              "draft": true,
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-08",
+              "updated_at": "2026-12-08",
+              "base": "development"
+            }
+          ],
           "issues": [
+            {
+              "number": 84,
+              "title": "avcodec-build: build.sh is not executable and the README unpack step fails",
+              "url": "https://github.com/5G-MAG/rt-common-shared/issues/84",
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-08",
+              "labels": []
+            },
+            {
+              "number": 83,
+              "title": "avcodec-build: FFmpeg has no DASH demuxer, so DASH sources in MPEG_media do not play",
+              "url": "https://github.com/5G-MAG/rt-common-shared/issues/83",
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-08",
+              "labels": []
+            },
             {
               "number": 77,
               "title": "avcodec-build README sends the FFmpeg libraries to rt-v3c-unity-player instead of rt-v3c-decoder-plugin",
@@ -6045,6 +6316,12 @@
               "default": true,
               "last_commit": "2026-12-07",
               "last_work_commit": "2026-12-07"
+            },
+            {
+              "name": "feature/avcodec-dash",
+              "default": false,
+              "last_commit": "2026-12-08",
+              "last_work_commit": "2026-12-08"
             },
             {
               "name": "development",
@@ -6643,7 +6920,7 @@
           "description": "5G-MAG's fork of Open5GS",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-07",
+          "pushed_at": "2026-12-08",
           "latest_release": "2026-12-07",
           "pulls": [
             {
@@ -6905,14 +7182,14 @@
             {
               "name": "feature/mbs-broadcast-rel19",
               "default": false,
-              "last_commit": "2026-12-07",
-              "last_work_commit": "2026-12-07"
+              "last_commit": "2026-12-08",
+              "last_work_commit": "2026-12-08"
             },
             {
               "name": "feature/mbs-multicast",
               "default": false,
-              "last_commit": "2026-12-07",
-              "last_work_commit": "2026-12-07"
+              "last_commit": "2026-12-08",
+              "last_work_commit": "2026-12-08"
             },
             {
               "name": "feature/mbs-multicast-distribution-release",
