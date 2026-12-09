@@ -81,7 +81,7 @@ export default function Decks() {
         </div>
         <section className={styles.section}>
           <div className="container">
-            <h2 className={styles.sectionTitle}>The details</h2>
+            <h2 className={styles.sectionTitle}>About us and the Software Accelerator</h2>
             <div className={deckStyles.grid}>
               {GENERAL_DECKS.map((d) => (
                 <DeckTile key={d.id} cover={d.cover} title={d.title} pages={d.pages} file={d.file} />
