@@ -260,7 +260,7 @@ const PLACEHOLDER_LEAD = 'The application showcases for this area are in prepara
 
 // The introduction of an area that has no showcase content yet: what the area is, and what 5G-MAG does in it.
 const AREA_LEADS = {
-  rtc: 'Live media in both directions: calls, collaboration and interactive services that need low delay over 5G. 5G-MAG members work on the architecture for real-time media communication and on its signalling, with a reference implementation of SWAP.\n\nThe project below shows where the work stands today.',
+  rtc: 'Live media in both directions: calls, collaboration and interactive services that need low-latency connectivity. 5G-MAG members work on the architecture for real-time media communication and on its signalling, with a reference implementation of SWAP.\n\nThe project below shows where the work stands today.',
 };
 
 export default function AreaPage({ basketKey }) {
