@@ -1,3 +1,4 @@
+import { Fragment } from 'react';
 import Layout from '@theme/Layout';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import Link from '@docusaurus/Link';
@@ -5,7 +6,6 @@ import JoinTheEffort from '@site/src/components/JoinTheEffort';
 import { BASKETS, ALL_PROJECTS, projectTitleOf } from '@site/src/data/baskets';
 import { PROJECT_DECKS } from '@site/src/data/projectDecks';
 import { GENERAL_DECKS } from '@site/src/data/generalDecks';
-import styles from '../tech/index.module.css';
 import deckStyles from './styles.module.css';
 
 const ICON = (
@@ -64,38 +64,36 @@ export default function Decks() {
       description="Learn more about our work with the following slides."
     >
       <main>
-        <div className={`container ${deckStyles.bannerWrap}`}>
-          <div className="topic-banner">
-            <div className="topic-banner__icon-wrap">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-                {ICON}
-              </svg>
+        {/* The format of the pages beside it under About Us (Structure, Partnerships, Contact): the banner, a lead line, then the sections as
+            plain headings in the documentation typography and spacing. */}
+        <div className="container margin-vert--lg">
+          <div className="theme-doc-markdown markdown">
+            <div className="topic-banner">
+              <div className="topic-banner__icon-wrap">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                  {ICON}
+                </svg>
+              </div>
+              <div className="topic-banner__text">
+                <span className="topic-banner__kicker">About Us</span>
+                <h1>Slide Decks</h1>
+              </div>
             </div>
-            <div className="topic-banner__text">
-              <span className="topic-banner__kicker">About Us</span>
-              <h1>Slide Decks</h1>
-            </div>
-          </div>
-          <p className={deckStyles.intro}>Learn more about our work with the following slides.</p>
-        </div>
-        <section className={styles.section}>
-          <div className="container">
-            <h2 className={styles.sectionTitle}>About us and the Software Accelerator</h2>
+
+            <p>Learn more about our work with the following slides.</p>
+
+            <h2>About us and the Software Accelerator</h2>
             <div className={deckStyles.grid}>
               {GENERAL_DECKS.map((d) => (
                 <DeckTile key={d.id} cover={d.cover} title={d.title} pages={d.pages} file={d.file} />
               ))}
             </div>
-          </div>
-        </section>
 
-        <section className={`${styles.section} ${styles.sectionAlt}`}>
-          <div className="container">
-            <h2 className={styles.sectionTitle}>The projects</h2>
+            <h2>The projects</h2>
             {groups.map((g) => (
-              <div key={g.basket.key} className={deckStyles.group}>
-                <h3 className={deckStyles.groupTitle}>{g.basket.title}</h3>
+              <Fragment key={g.basket.key}>
+                <h3>{g.basket.title}</h3>
                 <div className={deckStyles.grid}>
                   {g.decks.map(({ slug, d, project }) => (
                     <DeckTile
@@ -108,11 +106,11 @@ export default function Decks() {
                     />
                   ))}
                 </div>
-              </div>
+              </Fragment>
             ))}
             {others.length > 0 && (
-              <div className={deckStyles.group}>
-                <h3 className={deckStyles.groupTitle}>Other projects</h3>
+              <>
+                <h3>Other projects</h3>
                 <div className={deckStyles.grid}>
                   {others.map(([slug, d]) => (
                     <DeckTile
@@ -125,10 +123,10 @@ export default function Decks() {
                     />
                   ))}
                 </div>
-              </div>
+              </>
             )}
           </div>
-        </section>
+        </div>
 
         <JoinTheEffort alt variant="tool" />
       </main>
