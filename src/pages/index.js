@@ -385,7 +385,7 @@ export default function Home() {
                   with open specifications and <span className={styles.noWrap}>open-source</span> software.
                 </p>
                 <p className={styles.introLine}>
-                  We are a neutral, non-profit association enabling organisations to collaborate, share development efforts, scale software projects, and bring open technologies to market faster.
+                  We are a neutral, not-for-profit platform enabling organisations to collaborate, share development efforts, scale software projects, and bring open technologies to market faster.
                 </p>
                 <div className={styles.introLinks}>
                   <Link to="/about">Learn more about us &rarr;</Link>
