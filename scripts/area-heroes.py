@@ -47,7 +47,7 @@ def rtc():
     b_dn = 'M400 176 C 330 208, 150 208, 80 176'
     sig_l = 'M52 110 C 62 52, 150 36, 214 36'
     sig_r = 'M266 36 C 330 36, 418 52, 428 110'
-    body = (zone(124, 92, 232, 130, '5G network', 240, 112)
+    body = (zone(124, 92, 232, 130, 'network', 240, 112)
             + route(a_up) + route(b_dn) + route(sig_l, A, '3 6') + route(sig_r, A, '3 6')
             + packets(a_up, 4, 1.8) + packets(b_dn, 4, 1.8) + packets(sig_l, 2, 3.2, A, 3) + packets(sig_r, 2, 3.2, A, 3)
             + phone(30, 104, .85, play=False) + phone(404, 104, .85, play=False)
