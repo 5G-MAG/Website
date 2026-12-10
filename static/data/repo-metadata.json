@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "repos": {
     "6G-Testbed": {
       "description": "6G AI Traffic Characterization Testbed",
@@ -24,7 +24,7 @@
       "private": true,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08",
+      "pushed_at": "2026-12-10",
       "url": "https://github.com/5G-MAG/Standards2Deployments"
     },
     "cmcd-toolkit": {
@@ -87,7 +87,7 @@
       "private": true,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08",
+      "pushed_at": "2026-12-09",
       "url": "https://github.com/5G-MAG/ocudu"
     },
     "open5gs": {
@@ -736,7 +736,7 @@
       "private": true,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08",
+      "pushed_at": "2026-12-09",
       "url": "https://github.com/5G-MAG/rt-media-application-function"
     },
     "rt-media-application-provider": {
@@ -748,7 +748,7 @@
       "private": true,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-04",
+      "pushed_at": "2026-12-09",
       "url": "https://github.com/5G-MAG/rt-media-application-provider"
     },
     "rt-media-origin": {

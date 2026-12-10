@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 08:05 UTC",
+  "updated_at": "2026-12-10 11:40 UTC",
   "projects": [
     {
       "name": "5G Media Streaming (5GMS)",
@@ -1428,7 +1428,7 @@
               "draft": false,
               "author": "sygupt",
               "created_at": "2026-10-08",
-              "updated_at": "2026-12-07",
+              "updated_at": "2026-12-09",
               "base": "feature/cmmf-dev/docker-example"
             }
           ],
@@ -3764,10 +3764,10 @@
               "number": 136,
               "title": "RC fixes (phone): AR placement, preview, media controls, build and project",
               "url": "https://github.com/5G-MAG/rt-xr-unity-player/pull/136",
-              "draft": true,
+              "draft": false,
               "author": "jordijoangimenez",
               "created_at": "2026-12-08",
-              "updated_at": "2026-12-08",
+              "updated_at": "2026-12-10",
               "base": "development"
             }
           ],
@@ -3778,7 +3778,9 @@
               "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/157",
               "author": "jordijoangimenez",
               "created_at": "2026-12-08",
-              "labels": []
+              "labels": [
+                "Project: XR/3D Scenes with MPEG-I SD"
+              ]
             },
             {
               "number": 156,
