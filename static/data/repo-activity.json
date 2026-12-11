@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 11:40 UTC",
+  "updated_at": "2026-12-11 12:25 UTC",
   "projects": [
     {
       "name": "5G Media Streaming (5GMS)",
@@ -1279,7 +1279,7 @@
           "description": "5G Core Service Consumers",
           "auxiliary": true,
           "private": false,
-          "pushed_at": "2026-12-07",
+          "pushed_at": "2026-12-11",
           "latest_release": "2026-12-07",
           "pulls": [],
           "issues": [
@@ -1326,7 +1326,7 @@
               "last_work_commit": "2026-11-30"
             },
             {
-              "name": "feature/mbs-compliance-fixes",
+              "name": "delete_feature_mbs-compliance-fixes",
               "default": false,
               "last_commit": "2026-11-23",
               "last_work_commit": "2026-11-23"
@@ -3153,33 +3153,22 @@
           "description": "XR/3D Scenes and Test Content",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-08",
+          "pushed_at": "2026-12-11",
           "latest_release": null,
-          "pulls": [
-            {
-              "number": 51,
-              "title": "Media scenes show playback controls",
-              "url": "https://github.com/5G-MAG/rt-xr-content/pull/51",
-              "draft": true,
-              "author": "jordijoangimenez",
-              "created_at": "2026-12-08",
-              "updated_at": "2026-12-08",
-              "base": "main"
-            }
-          ],
+          "pulls": [],
           "issues": [
+            {
+              "number": 54,
+              "title": "two scenes are embeding media without making any use for it",
+              "url": "https://github.com/5G-MAG/rt-xr-content/issues/54",
+              "author": "nlsdvl",
+              "created_at": "2026-12-11",
+              "labels": []
+            },
             {
               "number": 53,
               "title": "Nine announced extensions have no test scene",
               "url": "https://github.com/5G-MAG/rt-xr-content/issues/53",
-              "author": "jordijoangimenez",
-              "created_at": "2026-12-08",
-              "labels": []
-            },
-            {
-              "number": 52,
-              "title": "Media scenes show no playback controls",
-              "url": "https://github.com/5G-MAG/rt-xr-content/issues/52",
               "author": "jordijoangimenez",
               "created_at": "2026-12-08",
               "labels": []
@@ -3315,20 +3304,20 @@
             {
               "name": "main",
               "default": true,
-              "last_commit": "2026-12-03",
-              "last_work_commit": "2026-12-03"
-            },
-            {
-              "name": "feature/media-controls",
-              "default": false,
-              "last_commit": "2026-12-08",
-              "last_work_commit": "2026-12-08"
+              "last_commit": "2026-12-11",
+              "last_work_commit": "2026-12-11"
             },
             {
               "name": "development",
               "default": false,
-              "last_commit": "2026-12-03",
-              "last_work_commit": "2026-12-03"
+              "last_commit": "2026-12-11",
+              "last_work_commit": "2026-12-11"
+            },
+            {
+              "name": "feature/media-controls",
+              "default": false,
+              "last_commit": "2026-12-11",
+              "last_work_commit": "2026-12-11"
             },
             {
               "name": "feature/hello-xr-and-media-fixes",
@@ -3362,27 +3351,16 @@
           "description": "glTF Extensions",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-08",
+          "pushed_at": "2026-12-11",
           "latest_release": null,
-          "pulls": [
-            {
-              "number": 23,
-              "title": "RC fixes (phone): touch triggers, late video frames, AR media start, non-Android compile",
-              "url": "https://github.com/5G-MAG/rt-xr-gITFast/pull/23",
-              "draft": true,
-              "author": "jordijoangimenez",
-              "created_at": "2026-12-08",
-              "updated_at": "2026-12-08",
-              "base": "rt-xr/development"
-            }
-          ],
+          "pulls": [],
           "issues": [],
           "branches": [
             {
               "name": "rt-xr/development",
               "default": true,
-              "last_commit": "2026-12-03",
-              "last_work_commit": "2026-12-03"
+              "last_commit": "2026-12-11",
+              "last_work_commit": "2026-12-11"
             },
             {
               "name": "fix/rc1-phone",
@@ -3554,20 +3532,9 @@
           "description": "XR Media Pipelines",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-08",
+          "pushed_at": "2026-12-11",
           "latest_release": "2026-12-04",
-          "pulls": [
-            {
-              "number": 37,
-              "title": "avpipeline decodes video with one thread per core; Android build scripts and README",
-              "url": "https://github.com/5G-MAG/rt-xr-maf-native/pull/37",
-              "draft": true,
-              "author": "jordijoangimenez",
-              "created_at": "2026-12-08",
-              "updated_at": "2026-12-08",
-              "base": "development"
-            }
-          ],
+          "pulls": [],
           "issues": [
             {
               "number": 38,
@@ -3714,6 +3681,12 @@
               "last_work_commit": "2026-12-04"
             },
             {
+              "name": "development",
+              "default": false,
+              "last_commit": "2026-12-11",
+              "last_work_commit": "2026-12-11"
+            },
+            {
               "name": "fix/android-decoding-and-scripts",
               "default": false,
               "last_commit": "2026-12-08",
@@ -3724,12 +3697,6 @@
               "default": false,
               "last_commit": "2026-11-20",
               "last_work_commit": "2026-11-20"
-            },
-            {
-              "name": "development",
-              "default": false,
-              "last_commit": "2026-11-13",
-              "last_work_commit": "2026-11-13"
             },
             {
               "name": "feature/xr_smartphone_app",
@@ -3757,31 +3724,10 @@
           "description": "XR Unity Player",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-08",
+          "pushed_at": "2026-12-11",
           "latest_release": "2026-12-07",
-          "pulls": [
-            {
-              "number": 136,
-              "title": "RC fixes (phone): AR placement, preview, media controls, build and project",
-              "url": "https://github.com/5G-MAG/rt-xr-unity-player/pull/136",
-              "draft": false,
-              "author": "jordijoangimenez",
-              "created_at": "2026-12-08",
-              "updated_at": "2026-12-10",
-              "base": "development"
-            }
-          ],
+          "pulls": [],
           "issues": [
-            {
-              "number": 157,
-              "title": "v1.2.0-rc1 phone test: fixes and merge order",
-              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/157",
-              "author": "jordijoangimenez",
-              "created_at": "2026-12-08",
-              "labels": [
-                "Project: XR/3D Scenes with MPEG-I SD"
-              ]
-            },
             {
               "number": 156,
               "title": "Meta Quest 3 build of v1.2.0-rc1 not tested",
@@ -3906,38 +3852,6 @@
               "number": 141,
               "title": "rt-xr-gITFast: MPEG_animation_timing never runs: the scene root is not given to the MPEG extensions",
               "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/141",
-              "author": "jordijoangimenez",
-              "created_at": "2026-12-08",
-              "labels": []
-            },
-            {
-              "number": 140,
-              "title": "rt-xr-gITFast: AR scene: media starts at load, audio only at placement, video out of step",
-              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/140",
-              "author": "jordijoangimenez",
-              "created_at": "2026-12-08",
-              "labels": []
-            },
-            {
-              "number": 139,
-              "title": "rt-xr-gITFast: 1080p video shows no picture in AR or over HTTP",
-              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/139",
-              "author": "jordijoangimenez",
-              "created_at": "2026-12-08",
-              "labels": []
-            },
-            {
-              "number": 138,
-              "title": "rt-xr-gITFast: TRIGGER_USER_INPUT: touching an object does nothing",
-              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/138",
-              "author": "jordijoangimenez",
-              "created_at": "2026-12-08",
-              "labels": []
-            },
-            {
-              "number": 137,
-              "title": "rt-xr-gITFast: Player does not compile unless Android is the active platform",
-              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/137",
               "author": "jordijoangimenez",
               "created_at": "2026-12-08",
               "labels": []
@@ -4151,16 +4065,16 @@
               "last_work_commit": "2026-12-04"
             },
             {
-              "name": "fix/rc1-phone",
-              "default": false,
-              "last_commit": "2026-12-08",
-              "last_work_commit": "2026-12-08"
-            },
-            {
               "name": "development",
               "default": false,
-              "last_commit": "2026-12-07",
-              "last_work_commit": "2026-12-07"
+              "last_commit": "2026-12-11",
+              "last_work_commit": "2026-12-11"
+            },
+            {
+              "name": "fix/rc1-phone",
+              "default": false,
+              "last_commit": "2026-12-11",
+              "last_work_commit": "2026-12-11"
             },
             {
               "name": "fix/documentation",
@@ -4371,7 +4285,7 @@
               "draft": false,
               "author": "phine-lukas",
               "created_at": "2026-12-01",
-              "updated_at": "2026-12-03",
+              "updated_at": "2026-12-11",
               "base": "feature/mbs-multicast"
             }
           ],
@@ -4861,7 +4775,7 @@
           "description": "MBS Function (MBSF)",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-07",
+          "pushed_at": "2026-12-11",
           "latest_release": "2026-12-07",
           "pulls": [],
           "issues": [
@@ -5050,7 +4964,7 @@
               "last_work_commit": "2026-11-25"
             },
             {
-              "name": "fix/wraps-development-branches",
+              "name": "delete_fix_wraps-development-branches",
               "default": false,
               "last_commit": "2026-11-20",
               "last_work_commit": "2026-11-20"
@@ -5063,7 +4977,7 @@
           "description": "MBS Transport Function (MBSTF)",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-07",
+          "pushed_at": "2026-12-11",
           "latest_release": "2026-12-07",
           "pulls": [
             {
@@ -5153,13 +5067,13 @@
               "last_work_commit": "2026-11-25"
             },
             {
-              "name": "feature/mbs-multicast",
+              "name": "delete_fix_wraps-development-branches",
               "default": false,
               "last_commit": "2026-11-20",
               "last_work_commit": "2026-11-20"
             },
             {
-              "name": "fix/wraps-development-branches",
+              "name": "feature/mbs-multicast",
               "default": false,
               "last_commit": "2026-11-20",
               "last_work_commit": "2026-11-20"
@@ -5196,7 +5110,7 @@
           "description": "5G Core Service Consumers",
           "auxiliary": true,
           "private": false,
-          "pushed_at": "2026-12-07",
+          "pushed_at": "2026-12-11",
           "latest_release": "2026-12-07",
           "pulls": [],
           "issues": [
@@ -5243,7 +5157,7 @@
               "last_work_commit": "2026-11-30"
             },
             {
-              "name": "feature/mbs-compliance-fixes",
+              "name": "delete_feature_mbs-compliance-fixes",
               "default": false,
               "last_commit": "2026-11-23",
               "last_work_commit": "2026-11-23"
@@ -5274,7 +5188,7 @@
           "description": "MBS Tools and Examples",
           "auxiliary": true,
           "private": false,
-          "pushed_at": "2026-12-08",
+          "pushed_at": "2026-12-11",
           "latest_release": "2026-12-07",
           "pulls": [],
           "issues": [
@@ -5335,7 +5249,7 @@
               "last_work_commit": "2026-11-28"
             },
             {
-              "name": "fix/pre-rel19-demo",
+              "name": "delete_fix_pre-rel19-demo",
               "default": false,
               "last_commit": "2026-11-20",
               "last_work_commit": "2026-11-20"
@@ -6236,20 +6150,9 @@
           "description": "Common Shared Tools",
           "auxiliary": true,
           "private": false,
-          "pushed_at": "2026-12-08",
+          "pushed_at": "2026-12-11",
           "latest_release": "2026-12-07",
-          "pulls": [
-            {
-              "number": 82,
-              "title": "avcodec-build: FFmpeg with the DASH demuxer (libxml2)",
-              "url": "https://github.com/5G-MAG/rt-common-shared/pull/82",
-              "draft": true,
-              "author": "jordijoangimenez",
-              "created_at": "2026-12-08",
-              "updated_at": "2026-12-08",
-              "base": "development"
-            }
-          ],
+          "pulls": [],
           "issues": [
             {
               "number": 84,
@@ -6320,16 +6223,16 @@
               "last_work_commit": "2026-12-07"
             },
             {
+              "name": "development",
+              "default": false,
+              "last_commit": "2026-12-11",
+              "last_work_commit": "2026-12-11"
+            },
+            {
               "name": "feature/avcodec-dash",
               "default": false,
               "last_commit": "2026-12-08",
               "last_work_commit": "2026-12-08"
-            },
-            {
-              "name": "development",
-              "default": false,
-              "last_commit": "2026-12-07",
-              "last_work_commit": "2026-12-07"
             },
             {
               "name": "feature/mbs-broadcast-rel19",
@@ -6932,7 +6835,7 @@
               "draft": false,
               "author": "phine-lukas",
               "created_at": "2026-12-01",
-              "updated_at": "2026-12-03",
+              "updated_at": "2026-12-11",
               "base": "feature/mbs-multicast"
             }
           ],
@@ -7494,7 +7397,7 @@
           "description": "5G Core Service Consumers",
           "auxiliary": true,
           "private": false,
-          "pushed_at": "2026-12-07",
+          "pushed_at": "2026-12-11",
           "latest_release": "2026-12-07",
           "pulls": [],
           "issues": [
@@ -7541,7 +7444,7 @@
               "last_work_commit": "2026-11-30"
             },
             {
-              "name": "feature/mbs-compliance-fixes",
+              "name": "delete_feature_mbs-compliance-fixes",
               "default": false,
               "last_commit": "2026-11-23",
               "last_work_commit": "2026-11-23"

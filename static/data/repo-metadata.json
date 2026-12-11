@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "repos": {
     "6G-Testbed": {
       "description": "6G AI Traffic Characterization Testbed",
@@ -24,7 +24,7 @@
       "private": true,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-10",
+      "pushed_at": "2026-12-11",
       "url": "https://github.com/5G-MAG/Standards2Deployments"
     },
     "cmcd-toolkit": {
@@ -131,7 +131,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-11",
       "url": "https://github.com/5G-MAG/rt-5gc-service-consumers"
     },
     "rt-5gms-application": {
@@ -379,7 +379,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08",
+      "pushed_at": "2026-12-11",
       "url": "https://github.com/5G-MAG/rt-common-shared"
     },
     "rt-data-collection-application-function": {
@@ -682,7 +682,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08",
+      "pushed_at": "2026-12-11",
       "url": "https://github.com/5G-MAG/rt-mbs-examples"
     },
     "rt-mbs-function": {
@@ -696,7 +696,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-11",
       "url": "https://github.com/5G-MAG/rt-mbs-function"
     },
     "rt-mbs-transport-function": {
@@ -710,7 +710,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-11",
       "url": "https://github.com/5G-MAG/rt-mbs-transport-function"
     },
     "rt-media-android-application": {
@@ -900,7 +900,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08",
+      "pushed_at": "2026-12-11",
       "url": "https://github.com/5G-MAG/rt-xr-content"
     },
     "rt-xr-gITFast": {
@@ -914,7 +914,7 @@
       "private": false,
       "archived": false,
       "default_branch": "rt-xr/development",
-      "pushed_at": "2026-12-08",
+      "pushed_at": "2026-12-11",
       "url": "https://github.com/5G-MAG/rt-xr-gITFast"
     },
     "rt-xr-maf-native": {
@@ -928,7 +928,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08",
+      "pushed_at": "2026-12-11",
       "url": "https://github.com/5G-MAG/rt-xr-maf-native"
     },
     "rt-xr-unity-player": {
@@ -942,7 +942,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08",
+      "pushed_at": "2026-12-11",
       "url": "https://github.com/5G-MAG/rt-xr-unity-player"
     },
     "srsRAN": {

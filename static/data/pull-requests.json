@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 11:39 UTC",
+  "updated_at": "2026-12-11 12:24 UTC",
   "projects": [
     {
       "name": "5G Media Streaming (5GMS)",
@@ -313,58 +313,6 @@
       "doc_url": "/reference-tools/xr/",
       "tagline": "Composing, positioning, and temporally synchronising dynamic 3D visual and audio objects for XR",
       "pulls": [
-        {
-          "repo": "rt-xr-unity-player",
-          "branch": null,
-          "number": 136,
-          "title": "RC fixes (phone): AR placement, preview, media controls, build and project",
-          "url": "https://github.com/5G-MAG/rt-xr-unity-player/pull/136",
-          "draft": false,
-          "author_login": "jordijoangimenez",
-          "author_avatar": "https://avatars.githubusercontent.com/u/87380947?v=4",
-          "created_at": "2026-12-08",
-          "last_comment_by": null,
-          "last_comment_date": null
-        },
-        {
-          "repo": "rt-xr-maf-native",
-          "branch": null,
-          "number": 37,
-          "title": "avpipeline decodes video with one thread per core; Android build scripts and README",
-          "url": "https://github.com/5G-MAG/rt-xr-maf-native/pull/37",
-          "draft": true,
-          "author_login": "jordijoangimenez",
-          "author_avatar": "https://avatars.githubusercontent.com/u/87380947?v=4",
-          "created_at": "2026-12-08",
-          "last_comment_by": null,
-          "last_comment_date": null
-        },
-        {
-          "repo": "rt-xr-content",
-          "branch": null,
-          "number": 51,
-          "title": "Media scenes show playback controls",
-          "url": "https://github.com/5G-MAG/rt-xr-content/pull/51",
-          "draft": true,
-          "author_login": "jordijoangimenez",
-          "author_avatar": "https://avatars.githubusercontent.com/u/87380947?v=4",
-          "created_at": "2026-12-08",
-          "last_comment_by": null,
-          "last_comment_date": null
-        },
-        {
-          "repo": "rt-xr-gITFast",
-          "branch": null,
-          "number": 23,
-          "title": "RC fixes (phone): touch triggers, late video frames, AR media start, non-Android compile",
-          "url": "https://github.com/5G-MAG/rt-xr-gITFast/pull/23",
-          "draft": true,
-          "author_login": "jordijoangimenez",
-          "author_avatar": "https://avatars.githubusercontent.com/u/87380947?v=4",
-          "created_at": "2026-12-08",
-          "last_comment_by": null,
-          "last_comment_date": null
-        },
         {
           "repo": "glTF-Validator",
           "branch": null,
@@ -925,21 +873,7 @@
       "name": "Common Tools",
       "doc_url": "/reference-tools/common-tools/",
       "tagline": "Shared helper repositories supporting 5G-MAG Reference Tools",
-      "pulls": [
-        {
-          "repo": "rt-common-shared",
-          "branch": null,
-          "number": 82,
-          "title": "avcodec-build: FFmpeg with the DASH demuxer (libxml2)",
-          "url": "https://github.com/5G-MAG/rt-common-shared/pull/82",
-          "draft": true,
-          "author_login": "jordijoangimenez",
-          "author_avatar": "https://avatars.githubusercontent.com/u/87380947?v=4",
-          "created_at": "2026-12-08",
-          "last_comment_by": null,
-          "last_comment_date": null
-        }
-      ]
+      "pulls": []
     },
     {
       "name": "Developer Tools",
