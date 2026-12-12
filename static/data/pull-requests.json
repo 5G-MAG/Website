@@ -1,24 +1,11 @@
 {
-  "updated_at": "2026-12-11 12:24 UTC",
+  "updated_at": "2026-12-12 12:33 UTC",
   "projects": [
     {
       "name": "5G Media Streaming (5GMS)",
       "doc_url": "/reference-tools/5gms/",
       "tagline": "Driving collaboration between mobile networks and media applications",
       "pulls": [
-        {
-          "repo": "rt-media-origin",
-          "branch": null,
-          "number": 4,
-          "title": "Lock file version, README test count, playback controls in /scene.gltf",
-          "url": "https://github.com/5G-MAG/rt-media-origin/pull/4",
-          "draft": true,
-          "author_login": "jordijoangimenez",
-          "author_avatar": "https://avatars.githubusercontent.com/u/87380947?v=4",
-          "created_at": "2026-12-08",
-          "last_comment_by": null,
-          "last_comment_date": null
-        },
         {
           "repo": "rt-5gms-application",
           "branch": null,
@@ -314,6 +301,97 @@
       "tagline": "Composing, positioning, and temporally synchronising dynamic 3D visual and audio objects for XR",
       "pulls": [
         {
+          "repo": "rt-xr-unity-player",
+          "branch": null,
+          "number": 162,
+          "title": "docs: extension status lists the new reference content and the animation timing gaps",
+          "url": "https://github.com/5G-MAG/rt-xr-unity-player/pull/162",
+          "draft": true,
+          "author_login": "nlsdvl",
+          "author_avatar": "https://avatars.githubusercontent.com/u/2748737?v=4",
+          "created_at": "2026-12-11",
+          "last_comment_by": null,
+          "last_comment_date": null
+        },
+        {
+          "repo": "rt-xr-maf-native",
+          "branch": null,
+          "number": 40,
+          "title": "avpipeline: 'tacc' carries the elements of a timed accessor",
+          "url": "https://github.com/5G-MAG/rt-xr-maf-native/pull/40",
+          "draft": true,
+          "author_login": "nlsdvl",
+          "author_avatar": "https://avatars.githubusercontent.com/u/2748737?v=4",
+          "created_at": "2026-12-11",
+          "last_comment_by": null,
+          "last_comment_date": null
+        },
+        {
+          "repo": "rt-xr-content",
+          "branch": null,
+          "number": 58,
+          "title": "viewport_recommended: MPEG_viewport_recommended reference scenes, and the viewportRecommended binding in gltf-mpeg-media",
+          "url": "https://github.com/5G-MAG/rt-xr-content/pull/58",
+          "draft": false,
+          "author_login": "nlsdvl",
+          "author_avatar": "https://avatars.githubusercontent.com/u/2748737?v=4",
+          "created_at": "2026-12-11",
+          "last_comment_by": null,
+          "last_comment_date": null
+        },
+        {
+          "repo": "rt-xr-content",
+          "branch": null,
+          "number": 57,
+          "title": "lights_punctual: MPEG_lights_punctual reference scenes, and 'tacc' tracks in gltf-mpeg-media",
+          "url": "https://github.com/5G-MAG/rt-xr-content/pull/57",
+          "draft": true,
+          "author_login": "nlsdvl",
+          "author_avatar": "https://avatars.githubusercontent.com/u/2748737?v=4",
+          "created_at": "2026-12-11",
+          "last_comment_by": null,
+          "last_comment_date": null
+        },
+        {
+          "repo": "rt-xr-content",
+          "branch": null,
+          "number": 56,
+          "title": "Feature/animation timing",
+          "url": "https://github.com/5G-MAG/rt-xr-content/pull/56",
+          "draft": false,
+          "author_login": "nlsdvl",
+          "author_avatar": "https://avatars.githubusercontent.com/u/2748737?v=4",
+          "created_at": "2026-12-11",
+          "last_comment_by": null,
+          "last_comment_date": null
+        },
+        {
+          "repo": "rt-xr-gITFast",
+          "branch": null,
+          "number": 25,
+          "title": "lighting: MPEG_lights_punctual is read in both of its shapes",
+          "url": "https://github.com/5G-MAG/rt-xr-gITFast/pull/25",
+          "draft": true,
+          "author_login": "nlsdvl",
+          "author_avatar": "https://avatars.githubusercontent.com/u/2748737?v=4",
+          "created_at": "2026-12-11",
+          "last_comment_by": null,
+          "last_comment_date": null
+        },
+        {
+          "repo": "rt-xr-gITFast",
+          "branch": null,
+          "number": 24,
+          "title": "media: timed metadata extensions receive their samples",
+          "url": "https://github.com/5G-MAG/rt-xr-gITFast/pull/24",
+          "draft": false,
+          "author_login": "nlsdvl",
+          "author_avatar": "https://avatars.githubusercontent.com/u/2748737?v=4",
+          "created_at": "2026-12-11",
+          "last_comment_by": null,
+          "last_comment_date": null
+        },
+        {
           "repo": "glTF-Validator",
           "branch": null,
           "number": 9,
@@ -346,19 +424,6 @@
       "doc_url": "/reference-tools/5g-mbs/",
       "tagline": "Multicast and Broadcast delivery for 5G-NR-based terrestrial and non-terrestrial networks",
       "pulls": [
-        {
-          "repo": "rt-media-origin",
-          "branch": null,
-          "number": 4,
-          "title": "Lock file version, README test count, playback controls in /scene.gltf",
-          "url": "https://github.com/5G-MAG/rt-media-origin/pull/4",
-          "draft": true,
-          "author_login": "jordijoangimenez",
-          "author_avatar": "https://avatars.githubusercontent.com/u/87380947?v=4",
-          "created_at": "2026-12-08",
-          "last_comment_by": null,
-          "last_comment_date": null
-        },
         {
           "repo": "rt-mbs-transport-function",
           "branch": null,
@@ -451,19 +516,6 @@
       "doc_url": "/reference-tools/v3c/",
       "tagline": "Volumetric video platform for immersive experiences",
       "pulls": [
-        {
-          "repo": "rt-media-origin",
-          "branch": null,
-          "number": 4,
-          "title": "Lock file version, README test count, playback controls in /scene.gltf",
-          "url": "https://github.com/5G-MAG/rt-media-origin/pull/4",
-          "draft": true,
-          "author_login": "jordijoangimenez",
-          "author_avatar": "https://avatars.githubusercontent.com/u/87380947?v=4",
-          "created_at": "2026-12-08",
-          "last_comment_by": null,
-          "last_comment_date": null
-        },
         {
           "repo": "rt-v3c-unity-player",
           "branch": null,
@@ -879,34 +931,7 @@
       "name": "Developer Tools",
       "doc_url": "/developer-tools",
       "tagline": "Tools for 5G-MAG members that support the transition of standards into deployments: tools, rules and working records for going from a specification to a working implementation.",
-      "pulls": [
-        {
-          "repo": "Standards2Deployments",
-          "branch": null,
-          "number": 17,
-          "title": "Status updates of the cards without a person moving them: audit reports, 3gpp-review findings and specification defects (issue 6)",
-          "url": "https://github.com/5G-MAG/Standards2Deployments/pull/17",
-          "draft": false,
-          "author_login": "jordijoangimenez",
-          "author_avatar": "https://avatars.githubusercontent.com/u/87380947?v=4",
-          "created_at": "2026-12-07",
-          "last_comment_by": null,
-          "last_comment_date": null
-        },
-        {
-          "repo": "Standards2Deployments",
-          "branch": null,
-          "number": 16,
-          "title": "The baseline: card generator, ProjectTrackers rules source, part A readers, and READMEs for three independent pieces",
-          "url": "https://github.com/5G-MAG/Standards2Deployments/pull/16",
-          "draft": false,
-          "author_login": "jordijoangimenez",
-          "author_avatar": "https://avatars.githubusercontent.com/u/87380947?v=4",
-          "created_at": "2026-12-05",
-          "last_comment_by": null,
-          "last_comment_date": null
-        }
-      ]
+      "pulls": []
     },
     {
       "name": "DVB-I Services over 5G Systems",
@@ -946,19 +971,6 @@
       "doc_url": "/reference-tools/content-delivery/",
       "tagline": "Content delivery origin, packaging, protocols and related tools",
       "pulls": [
-        {
-          "repo": "rt-media-origin",
-          "branch": null,
-          "number": 4,
-          "title": "Lock file version, README test count, playback controls in /scene.gltf",
-          "url": "https://github.com/5G-MAG/rt-media-origin/pull/4",
-          "draft": true,
-          "author_login": "jordijoangimenez",
-          "author_avatar": "https://avatars.githubusercontent.com/u/87380947?v=4",
-          "created_at": "2026-12-08",
-          "last_comment_by": null,
-          "last_comment_date": null
-        },
         {
           "repo": "rt-libflute",
           "branch": null,

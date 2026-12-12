@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "repos": {
     "6G-Testbed": {
       "description": "6G AI Traffic Characterization Testbed",
@@ -102,7 +102,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08",
+      "pushed_at": "2026-12-11",
       "url": "https://github.com/5G-MAG/open5gs"
     },
     "rt-3gpp-swap": {
@@ -762,7 +762,7 @@
       "private": true,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08",
+      "pushed_at": "2026-12-11",
       "url": "https://github.com/5G-MAG/rt-media-origin"
     },
     "rt-pws-cbc": {
@@ -1027,18 +1027,8 @@
       "private": false
     },
     {
-      "name": "3gpp-toolkit",
-      "description": "Moved to 5G-MAG/Standards2Deployments, folder 3gpp-toolkit/. To be archived.",
-      "private": true
-    },
-    {
       "name": "5g-mag.github.io",
       "description": "Main page",
-      "private": false
-    },
-    {
-      "name": "5GC_APIs",
-      "description": "RESTful APIs of main Network Functions in the 3GPP 5G Core Network",
       "private": false
     },
     {
@@ -1065,11 +1055,6 @@
       "name": "Project-Records",
       "description": "Private working records of 5G-MAG standards-to-deployment project status",
       "private": true
-    },
-    {
-      "name": "ProjectBoards",
-      "description": "Implementation boards of the 5G-MAG projects: features and component tasks derived from the 3GPP specifications, moved forward by agents and people.",
-      "private": false
     },
     {
       "name": "Projects",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 12:25 UTC",
+  "updated_at": "2026-12-12 12:34 UTC",
   "projects": [
     {
       "name": "5G Media Streaming (5GMS)",
@@ -3155,7 +3155,38 @@
           "private": false,
           "pushed_at": "2026-12-11",
           "latest_release": null,
-          "pulls": [],
+          "pulls": [
+            {
+              "number": 58,
+              "title": "viewport_recommended: MPEG_viewport_recommended reference scenes, and the viewportRecommended binding in gltf-mpeg-media",
+              "url": "https://github.com/5G-MAG/rt-xr-content/pull/58",
+              "draft": false,
+              "author": "nlsdvl",
+              "created_at": "2026-12-11",
+              "updated_at": "2026-12-11",
+              "base": "feature/lights-punctual"
+            },
+            {
+              "number": 57,
+              "title": "lights_punctual: MPEG_lights_punctual reference scenes, and 'tacc' tracks in gltf-mpeg-media",
+              "url": "https://github.com/5G-MAG/rt-xr-content/pull/57",
+              "draft": true,
+              "author": "nlsdvl",
+              "created_at": "2026-12-11",
+              "updated_at": "2026-12-11",
+              "base": "feature/animation-timing"
+            },
+            {
+              "number": 56,
+              "title": "Feature/animation timing",
+              "url": "https://github.com/5G-MAG/rt-xr-content/pull/56",
+              "draft": false,
+              "author": "nlsdvl",
+              "created_at": "2026-12-11",
+              "updated_at": "2026-12-11",
+              "base": "development"
+            }
+          ],
           "issues": [
             {
               "number": 54,
@@ -3314,7 +3345,25 @@
               "last_work_commit": "2026-12-11"
             },
             {
+              "name": "feature/animation-timing",
+              "default": false,
+              "last_commit": "2026-12-11",
+              "last_work_commit": "2026-12-11"
+            },
+            {
+              "name": "feature/lights-punctual",
+              "default": false,
+              "last_commit": "2026-12-11",
+              "last_work_commit": "2026-12-11"
+            },
+            {
               "name": "feature/media-controls",
+              "default": false,
+              "last_commit": "2026-12-11",
+              "last_work_commit": "2026-12-11"
+            },
+            {
+              "name": "feature/viewport-recommended",
               "default": false,
               "last_commit": "2026-12-11",
               "last_work_commit": "2026-12-11"
@@ -3353,12 +3402,45 @@
           "private": false,
           "pushed_at": "2026-12-11",
           "latest_release": null,
-          "pulls": [],
+          "pulls": [
+            {
+              "number": 25,
+              "title": "lighting: MPEG_lights_punctual is read in both of its shapes",
+              "url": "https://github.com/5G-MAG/rt-xr-gITFast/pull/25",
+              "draft": true,
+              "author": "nlsdvl",
+              "created_at": "2026-12-11",
+              "updated_at": "2026-12-11",
+              "base": "fix/timed-metadata-scene-transform"
+            },
+            {
+              "number": 24,
+              "title": "media: timed metadata extensions receive their samples",
+              "url": "https://github.com/5G-MAG/rt-xr-gITFast/pull/24",
+              "draft": false,
+              "author": "nlsdvl",
+              "created_at": "2026-12-11",
+              "updated_at": "2026-12-11",
+              "base": "rt-xr/development"
+            }
+          ],
           "issues": [],
           "branches": [
             {
               "name": "rt-xr/development",
               "default": true,
+              "last_commit": "2026-12-11",
+              "last_work_commit": "2026-12-11"
+            },
+            {
+              "name": "feature/lights-punctual-array",
+              "default": false,
+              "last_commit": "2026-12-11",
+              "last_work_commit": "2026-12-11"
+            },
+            {
+              "name": "fix/timed-metadata-scene-transform",
+              "default": false,
               "last_commit": "2026-12-11",
               "last_work_commit": "2026-12-11"
             },
@@ -3534,8 +3616,29 @@
           "private": false,
           "pushed_at": "2026-12-11",
           "latest_release": "2026-12-04",
-          "pulls": [],
+          "pulls": [
+            {
+              "number": 40,
+              "title": "avpipeline: 'tacc' carries the elements of a timed accessor",
+              "url": "https://github.com/5G-MAG/rt-xr-maf-native/pull/40",
+              "draft": true,
+              "author": "nlsdvl",
+              "created_at": "2026-12-11",
+              "updated_at": "2026-12-11",
+              "base": "development"
+            }
+          ],
           "issues": [
+            {
+              "number": 39,
+              "title": "Timed accessors of MPEG_viewport_recommended and MPEG_lights_* cannot be fed: no carriage, and other metadata tracks fail the pipeline",
+              "url": "https://github.com/5G-MAG/rt-xr-maf-native/issues/39",
+              "author": "nlsdvl",
+              "created_at": "2026-12-11",
+              "labels": [
+                "bug"
+              ]
+            },
             {
               "number": 38,
               "title": "README and Android scripts do not work together",
@@ -3687,6 +3790,12 @@
               "last_work_commit": "2026-12-11"
             },
             {
+              "name": "feature/timed-accessor-carriage",
+              "default": false,
+              "last_commit": "2026-12-11",
+              "last_work_commit": "2026-12-11"
+            },
+            {
               "name": "fix/android-decoding-and-scripts",
               "default": false,
               "last_commit": "2026-12-08",
@@ -3726,15 +3835,68 @@
           "private": false,
           "pushed_at": "2026-12-11",
           "latest_release": "2026-12-07",
-          "pulls": [],
+          "pulls": [
+            {
+              "number": 162,
+              "title": "docs: extension status lists the new reference content and the animation timing gaps",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/pull/162",
+              "draft": true,
+              "author": "nlsdvl",
+              "created_at": "2026-12-11",
+              "updated_at": "2026-12-11",
+              "base": "development"
+            }
+          ],
           "issues": [
+            {
+              "number": 161,
+              "title": "The Animation card's play/pause conflicts with MPEG_animation_timing",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/161",
+              "author": "nlsdvl",
+              "created_at": "2026-12-11",
+              "labels": [
+                "Project: XR/3D Scenes with MPEG-I SD"
+              ]
+            },
+            {
+              "number": 160,
+              "title": "MPEG_lights_punctual written as in its JSON schema (lights array) is ignored",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/160",
+              "author": "nlsdvl",
+              "created_at": "2026-12-11",
+              "labels": [
+                "Project: XR/3D Scenes with MPEG-I SD"
+              ]
+            },
+            {
+              "number": 159,
+              "title": "MPEG_animation_timing: loop_relative loops like loop, and channel weights have no visible effect",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/159",
+              "author": "nlsdvl",
+              "created_at": "2026-12-11",
+              "labels": [
+                "Project: XR/3D Scenes with MPEG-I SD"
+              ]
+            },
+            {
+              "number": 158,
+              "title": "Timed metadata extensions never receive samples: MPEG_animation_timing is ignored and the media pipeline fails",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/158",
+              "author": "nlsdvl",
+              "created_at": "2026-12-11",
+              "labels": [
+                "bug"
+              ]
+            },
             {
               "number": 156,
               "title": "Meta Quest 3 build of v1.2.0-rc1 not tested",
               "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/156",
               "author": "jordijoangimenez",
               "created_at": "2026-12-08",
-              "labels": []
+              "labels": [
+                "Project: XR/3D Scenes with MPEG-I SD"
+              ]
             },
             {
               "number": 155,
@@ -4071,6 +4233,12 @@
               "last_work_commit": "2026-12-11"
             },
             {
+              "name": "docs/reference-content-status",
+              "default": false,
+              "last_commit": "2026-12-11",
+              "last_work_commit": "2026-12-11"
+            },
+            {
               "name": "fix/rc1-phone",
               "default": false,
               "last_commit": "2026-12-11",
@@ -4275,12 +4443,12 @@
           "description": "5G-MAG's fork of Open5GS",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-08",
+          "pushed_at": "2026-12-11",
           "latest_release": "2026-12-07",
           "pulls": [
             {
               "number": 65,
-              "title": "MB-SMF: release of the shared delivery, multicast handover, deactivation by the AF; keep the PDU session on a rejected join",
+              "title": "MB-SMF: release of the shared delivery, multicast handover, MB-UPF forwarding on deactivation by the AF",
               "url": "https://github.com/5G-MAG/open5gs/pull/65",
               "draft": false,
               "author": "phine-lukas",
@@ -4535,6 +4703,12 @@
               "last_work_commit": "2025-08-13"
             },
             {
+              "name": "feature/mbs-multicast-distribution-release",
+              "default": false,
+              "last_commit": "2026-12-11",
+              "last_work_commit": "2026-12-11"
+            },
+            {
               "name": "feature/mbs-broadcast-rel19",
               "default": false,
               "last_commit": "2026-12-08",
@@ -4545,12 +4719,6 @@
               "default": false,
               "last_commit": "2026-12-08",
               "last_work_commit": "2026-12-08"
-            },
-            {
-              "name": "feature/mbs-multicast-distribution-release",
-              "default": false,
-              "last_commit": "2026-12-03",
-              "last_work_commit": "2026-12-03"
             },
             {
               "name": "feature/release-19-uplift",
@@ -6825,12 +6993,12 @@
           "description": "5G-MAG's fork of Open5GS",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-08",
+          "pushed_at": "2026-12-11",
           "latest_release": "2026-12-07",
           "pulls": [
             {
               "number": 65,
-              "title": "MB-SMF: release of the shared delivery, multicast handover, deactivation by the AF; keep the PDU session on a rejected join",
+              "title": "MB-SMF: release of the shared delivery, multicast handover, MB-UPF forwarding on deactivation by the AF",
               "url": "https://github.com/5G-MAG/open5gs/pull/65",
               "draft": false,
               "author": "phine-lukas",
@@ -7085,6 +7253,12 @@
               "last_work_commit": "2025-08-13"
             },
             {
+              "name": "feature/mbs-multicast-distribution-release",
+              "default": false,
+              "last_commit": "2026-12-11",
+              "last_work_commit": "2026-12-11"
+            },
+            {
               "name": "feature/mbs-broadcast-rel19",
               "default": false,
               "last_commit": "2026-12-08",
@@ -7095,12 +7269,6 @@
               "default": false,
               "last_commit": "2026-12-08",
               "last_work_commit": "2026-12-08"
-            },
-            {
-              "name": "feature/mbs-multicast-distribution-release",
-              "default": false,
-              "last_commit": "2026-12-03",
-              "last_work_commit": "2026-12-03"
             },
             {
               "name": "feature/release-19-uplift",
