@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 12:34 UTC",
+  "updated_at": "2026-12-13 10:24 UTC",
   "projects": [
     {
       "name": "5G Media Streaming (5GMS)",
@@ -3153,9 +3153,19 @@
           "description": "XR/3D Scenes and Test Content",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-11",
+          "pushed_at": "2026-12-12",
           "latest_release": null,
           "pulls": [
+            {
+              "number": 60,
+              "title": "rtxrcontent.py push: make the pushed folder readable by the app",
+              "url": "https://github.com/5G-MAG/rt-xr-content/pull/60",
+              "draft": false,
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-12",
+              "updated_at": "2026-12-12",
+              "base": "development"
+            },
             {
               "number": 58,
               "title": "viewport_recommended: MPEG_viewport_recommended reference scenes, and the viewportRecommended binding in gltf-mpeg-media",
@@ -3188,6 +3198,14 @@
             }
           ],
           "issues": [
+            {
+              "number": 59,
+              "title": "rtxrcontent.py push: pushed files are not readable by the app on a Meta Quest 3 (Android 14)",
+              "url": "https://github.com/5G-MAG/rt-xr-content/issues/59",
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-12",
+              "labels": []
+            },
             {
               "number": 54,
               "title": "two scenes are embeding media without making any use for it",
@@ -3339,6 +3357,12 @@
               "last_work_commit": "2026-12-11"
             },
             {
+              "name": "fix/push-readable-by-app",
+              "default": false,
+              "last_commit": "2026-12-12",
+              "last_work_commit": "2026-12-12"
+            },
+            {
               "name": "development",
               "default": false,
               "last_commit": "2026-12-11",
@@ -3400,9 +3424,19 @@
           "description": "glTF Extensions",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-11",
+          "pushed_at": "2026-12-12",
           "latest_release": null,
           "pulls": [
+            {
+              "number": 26,
+              "title": "anchoring: a headset places a floor or horizontal plane where the user points",
+              "url": "https://github.com/5G-MAG/rt-xr-gITFast/pull/26",
+              "draft": false,
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-12",
+              "updated_at": "2026-12-12",
+              "base": "rt-xr/development"
+            },
             {
               "number": 25,
               "title": "lighting: MPEG_lights_punctual is read in both of its shapes",
@@ -3431,6 +3465,12 @@
               "default": true,
               "last_commit": "2026-12-11",
               "last_work_commit": "2026-12-11"
+            },
+            {
+              "name": "fix/headset-floor-placement",
+              "default": false,
+              "last_commit": "2026-12-12",
+              "last_work_commit": "2026-12-12"
             },
             {
               "name": "feature/lights-punctual-array",
@@ -3833,9 +3873,39 @@
           "description": "XR Unity Player",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-11",
+          "pushed_at": "2026-12-12",
           "latest_release": "2026-12-07",
           "pulls": [
+            {
+              "number": 173,
+              "title": "Quest: say that hands are not supported when no controller is tracked; Quest docs",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/pull/173",
+              "draft": false,
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-12",
+              "updated_at": "2026-12-12",
+              "base": "development"
+            },
+            {
+              "number": 172,
+              "title": "Quest: floor scenes face the viewer and are placed with a controller; Restart and Stop fixed",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/pull/172",
+              "draft": false,
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-12",
+              "updated_at": "2026-12-12",
+              "base": "development"
+            },
+            {
+              "number": 164,
+              "title": "MEDIA_PLAY on a paused media continues it",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/pull/164",
+              "draft": false,
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-12",
+              "updated_at": "2026-12-12",
+              "base": "development"
+            },
             {
               "number": 162,
               "title": "docs: extension status lists the new reference content and the animation timing gaps",
@@ -3848,6 +3918,70 @@
             }
           ],
           "issues": [
+            {
+              "number": 171,
+              "title": "Quest: the Play button goes back to Pause after Stop on the scene panel",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/171",
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-12",
+              "labels": []
+            },
+            {
+              "number": 170,
+              "title": "Quest: choose where a floor or plane scene goes with a controller",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/170",
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-12",
+              "labels": []
+            },
+            {
+              "number": 169,
+              "title": "Quest docs: running without wearing the headset and updating over an older install fail as written",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/169",
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-12",
+              "labels": []
+            },
+            {
+              "number": 168,
+              "title": "Quest: bare hands cannot be used, only controllers",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/168",
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-12",
+              "labels": []
+            },
+            {
+              "number": 167,
+              "title": "Quest: TV/scene.gltf plays but the viewer stands inside a 700 m model and the video is 400 m away",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/167",
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-12",
+              "labels": []
+            },
+            {
+              "number": 166,
+              "title": "Quest: Restart on the scene panel reopens the scene as a flat preview",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/166",
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-12",
+              "labels": []
+            },
+            {
+              "number": 165,
+              "title": "Quest: floor-anchored content faces away from a user who is not at the tracking space origin",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/165",
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-12",
+              "labels": []
+            },
+            {
+              "number": 163,
+              "title": "MEDIA_PLAY after MEDIA_PAUSE: the video does not play again",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/163",
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-12",
+              "labels": []
+            },
             {
               "number": 161,
               "title": "The Animation card's play/pause conflicts with MPEG_animation_timing",
@@ -4225,6 +4359,24 @@
               "default": true,
               "last_commit": "2026-12-04",
               "last_work_commit": "2026-12-04"
+            },
+            {
+              "name": "fix/headset-floor-facing",
+              "default": false,
+              "last_commit": "2026-12-12",
+              "last_work_commit": "2026-12-12"
+            },
+            {
+              "name": "fix/media-play-after-pause",
+              "default": false,
+              "last_commit": "2026-12-12",
+              "last_work_commit": "2026-12-12"
+            },
+            {
+              "name": "fix/quest-hands-hint-and-docs",
+              "default": false,
+              "last_commit": "2026-12-12",
+              "last_work_commit": "2026-12-12"
             },
             {
               "name": "development",

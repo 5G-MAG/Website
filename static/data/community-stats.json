@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 12:36 UTC",
+  "updated_at": "2026-12-13 10:25 UTC",
   "projects": [
     {
       "name": "5G Media Streaming (5GMS)",
@@ -15,12 +15,12 @@
           "views_14d": 24,
           "clones_14d": 281,
           "total_views": 1841,
-          "total_clones": 1472,
+          "total_clones": 1480,
           "unique_clones_14d": 74,
-          "total_unique_clones": 499,
+          "total_unique_clones": 506,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-5gms-application-function"
         },
         {
@@ -36,8 +36,8 @@
           "unique_clones_14d": 2,
           "total_unique_clones": 7,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-media-application-function"
         },
         {
@@ -49,12 +49,12 @@
           "views_14d": 20,
           "clones_14d": 120,
           "total_views": 618,
-          "total_clones": 1000,
+          "total_clones": 1004,
           "unique_clones_14d": 64,
-          "total_unique_clones": 275,
+          "total_unique_clones": 278,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-5gms-application-server"
         },
         {
@@ -66,12 +66,12 @@
           "views_14d": 3,
           "clones_14d": 38,
           "total_views": 444,
-          "total_clones": 671,
+          "total_clones": 673,
           "unique_clones_14d": 23,
-          "total_unique_clones": 189,
+          "total_unique_clones": 190,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-5gms-application"
         },
         {
@@ -82,13 +82,13 @@
           "pushed_at": "2026-12-02",
           "views_14d": 7,
           "clones_14d": 59,
-          "total_views": 434,
+          "total_views": 435,
           "total_clones": 809,
           "unique_clones_14d": 32,
           "total_unique_clones": 274,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-5gms-media-session-handler"
         },
         {
@@ -104,8 +104,8 @@
           "unique_clones_14d": 63,
           "total_unique_clones": 457,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-5gms-media-stream-handler"
         },
         {
@@ -121,8 +121,8 @@
           "unique_clones_14d": 22,
           "total_unique_clones": 398,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-5gms-common-android-library"
         },
         {
@@ -138,8 +138,8 @@
           "unique_clones_14d": 46,
           "total_unique_clones": 252,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-5gms-application-provider"
         },
         {
@@ -155,8 +155,8 @@
           "unique_clones_14d": 2,
           "total_unique_clones": 5,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-media-application-provider"
         },
         {
@@ -167,13 +167,13 @@
           "pushed_at": "2026-12-07",
           "views_14d": 71,
           "clones_14d": 80,
-          "total_views": 1000,
-          "total_clones": 716,
+          "total_views": 1001,
+          "total_clones": 718,
           "unique_clones_14d": 47,
-          "total_unique_clones": 172,
+          "total_unique_clones": 173,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-5gms-examples"
         },
         {
@@ -189,8 +189,8 @@
           "unique_clones_14d": 2,
           "total_unique_clones": 17,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/cmcd-toolkit"
         },
         {
@@ -201,13 +201,13 @@
           "pushed_at": "2026-12-11",
           "views_14d": 13,
           "clones_14d": 26,
-          "total_views": 31,
-          "total_clones": 42,
+          "total_views": 36,
+          "total_clones": 43,
           "unique_clones_14d": 3,
-          "total_unique_clones": 21,
+          "total_unique_clones": 22,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-media-origin"
         },
         {
@@ -219,12 +219,12 @@
           "views_14d": 8,
           "clones_14d": 287,
           "total_views": 314,
-          "total_clones": 2122,
+          "total_clones": 2124,
           "unique_clones_14d": 121,
-          "total_unique_clones": 689,
+          "total_unique_clones": 690,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-5gc-service-consumers"
         },
         {
@@ -236,12 +236,12 @@
           "views_14d": 83,
           "clones_14d": 25,
           "total_views": 284,
-          "total_clones": 225,
+          "total_clones": 226,
           "unique_clones_14d": 17,
-          "total_unique_clones": 104,
+          "total_unique_clones": 105,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-cmmf-encoder"
         },
         {
@@ -257,8 +257,8 @@
           "unique_clones_14d": 0,
           "total_unique_clones": 0,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-cmmf-decoder"
         }
       ]
@@ -276,13 +276,13 @@
           "pushed_at": "2026-11-24",
           "views_14d": 17,
           "clones_14d": 95,
-          "total_views": 760,
-          "total_clones": 1117,
+          "total_views": 762,
+          "total_clones": 1119,
           "unique_clones_14d": 54,
-          "total_unique_clones": 347,
+          "total_unique_clones": 348,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-mbms-modem"
         },
         {
@@ -293,13 +293,13 @@
           "pushed_at": "2026-11-24",
           "views_14d": 12,
           "clones_14d": 64,
-          "total_views": 298,
+          "total_views": 300,
           "total_clones": 635,
           "unique_clones_14d": 52,
           "total_unique_clones": 226,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-mbms-tx"
         },
         {
@@ -310,13 +310,13 @@
           "pushed_at": "2026-10-19",
           "views_14d": 9,
           "clones_14d": 23,
-          "total_views": 234,
+          "total_views": 235,
           "total_clones": 190,
           "unique_clones_14d": 13,
           "total_unique_clones": 84,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-mbms-mw-android"
         },
         {
@@ -327,13 +327,13 @@
           "pushed_at": "2026-12-07",
           "views_14d": 67,
           "clones_14d": 386,
-          "total_views": 1197,
-          "total_clones": 3834,
+          "total_views": 1232,
+          "total_clones": 3845,
           "unique_clones_14d": 121,
-          "total_unique_clones": 648,
+          "total_unique_clones": 655,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-libflute"
         },
         {
@@ -345,12 +345,12 @@
           "views_14d": 1,
           "clones_14d": 24,
           "total_views": 123,
-          "total_clones": 820,
+          "total_clones": 821,
           "unique_clones_14d": 18,
-          "total_unique_clones": 270,
+          "total_unique_clones": 271,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-mbms-examples"
         },
         {
@@ -361,13 +361,13 @@
           "pushed_at": "2026-10-19",
           "views_14d": 17,
           "clones_14d": 25,
-          "total_views": 473,
+          "total_views": 474,
           "total_clones": 202,
           "unique_clones_14d": 18,
           "total_unique_clones": 103,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-mbms-tx-for-qrd-and-crd"
         },
         {
@@ -383,8 +383,8 @@
           "unique_clones_14d": 2,
           "total_unique_clones": 11,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-mbms-client"
         },
         {
@@ -400,8 +400,8 @@
           "unique_clones_14d": 2,
           "total_unique_clones": 7,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-mbms-application"
         },
         {
@@ -417,8 +417,8 @@
           "unique_clones_14d": 2,
           "total_unique_clones": 9,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-mbms-application-provider"
         },
         {
@@ -434,8 +434,8 @@
           "unique_clones_14d": 2,
           "total_unique_clones": 8,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-mbms-bmsc"
         },
         {
@@ -451,8 +451,8 @@
           "unique_clones_14d": 2,
           "total_unique_clones": 8,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-mbms-gw"
         },
         {
@@ -463,13 +463,13 @@
           "pushed_at": "2025-10-31",
           "views_14d": 12,
           "clones_14d": 61,
-          "total_views": 37,
-          "total_clones": 171,
+          "total_views": 38,
+          "total_clones": 172,
           "unique_clones_14d": 27,
-          "total_unique_clones": 86,
+          "total_unique_clones": 87,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-mbms-mw"
         },
         {
@@ -481,12 +481,12 @@
           "views_14d": 7,
           "clones_14d": 24,
           "total_views": 33,
-          "total_clones": 80,
+          "total_clones": 81,
           "unique_clones_14d": 14,
-          "total_unique_clones": 61,
+          "total_unique_clones": 62,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-wui"
         }
       ]
@@ -504,13 +504,13 @@
           "pushed_at": "2026-10-19",
           "views_14d": 17,
           "clones_14d": 25,
-          "total_views": 473,
+          "total_views": 474,
           "total_clones": 202,
           "unique_clones_14d": 18,
           "total_unique_clones": 103,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-mbms-tx-for-qrd-and-crd"
         },
         {
@@ -526,8 +526,8 @@
           "unique_clones_14d": 2,
           "total_unique_clones": 6,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-pws-cbc"
         },
         {
@@ -538,13 +538,13 @@
           "pushed_at": "2026-11-24",
           "views_14d": 12,
           "clones_14d": 64,
-          "total_views": 298,
+          "total_views": 300,
           "total_clones": 635,
           "unique_clones_14d": 52,
           "total_unique_clones": 226,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-mbms-tx"
         },
         {
@@ -560,8 +560,8 @@
           "unique_clones_14d": 2,
           "total_unique_clones": 7,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-mbms-application"
         }
       ]
@@ -575,17 +575,17 @@
           "repo": "rt-xr-unity-player",
           "stars": 4,
           "forks": 1,
-          "open_issues": 43,
-          "pushed_at": "2026-12-11",
+          "open_issues": 54,
+          "pushed_at": "2026-12-12",
           "views_14d": 320,
           "clones_14d": 244,
-          "total_views": 687,
-          "total_clones": 705,
+          "total_views": 702,
+          "total_clones": 708,
           "unique_clones_14d": 82,
-          "total_unique_clones": 294,
+          "total_unique_clones": 296,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-xr-unity-player"
         },
         {
@@ -597,29 +597,29 @@
           "views_14d": 42,
           "clones_14d": 89,
           "total_views": 210,
-          "total_clones": 322,
+          "total_clones": 323,
           "unique_clones_14d": 44,
-          "total_unique_clones": 163,
+          "total_unique_clones": 164,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-xr-maf-native"
         },
         {
           "repo": "rt-xr-content",
           "stars": 5,
           "forks": 2,
-          "open_issues": 18,
-          "pushed_at": "2026-12-11",
+          "open_issues": 20,
+          "pushed_at": "2026-12-12",
           "views_14d": 43,
           "clones_14d": 202,
-          "total_views": 265,
-          "total_clones": 476,
+          "total_views": 266,
+          "total_clones": 484,
           "unique_clones_14d": 88,
-          "total_unique_clones": 206,
+          "total_unique_clones": 212,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-xr-content"
         },
         {
@@ -631,29 +631,29 @@
           "views_14d": 9,
           "clones_14d": 9,
           "total_views": 68,
-          "total_clones": 132,
+          "total_clones": 133,
           "unique_clones_14d": 8,
-          "total_unique_clones": 66,
+          "total_unique_clones": 67,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-xr-blender-exporter"
         },
         {
           "repo": "rt-xr-gITFast",
           "stars": 4,
           "forks": 0,
-          "open_issues": 2,
-          "pushed_at": "2026-12-11",
+          "open_issues": 3,
+          "pushed_at": "2026-12-12",
           "views_14d": 79,
           "clones_14d": 179,
-          "total_views": 298,
-          "total_clones": 446,
+          "total_views": 299,
+          "total_clones": 447,
           "unique_clones_14d": 58,
-          "total_unique_clones": 204,
+          "total_unique_clones": 205,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-xr-gITFast"
         },
         {
@@ -669,8 +669,8 @@
           "unique_clones_14d": 2,
           "total_unique_clones": 25,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/glTF-Validator"
         }
       ]
@@ -688,13 +688,13 @@
           "pushed_at": "2026-12-11",
           "views_14d": 30,
           "clones_14d": 493,
-          "total_views": 1503,
+          "total_views": 1504,
           "total_clones": 2917,
           "unique_clones_14d": 73,
           "total_unique_clones": 503,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-mbs-function"
         },
         {
@@ -706,12 +706,12 @@
           "views_14d": 8,
           "clones_14d": 337,
           "total_views": 856,
-          "total_clones": 2064,
+          "total_clones": 2066,
           "unique_clones_14d": 65,
-          "total_unique_clones": 498,
+          "total_unique_clones": 499,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-mbs-transport-function"
         },
         {
@@ -723,12 +723,12 @@
           "views_14d": 59,
           "clones_14d": 346,
           "total_views": 2496,
-          "total_clones": 2168,
+          "total_clones": 2183,
           "unique_clones_14d": 115,
-          "total_unique_clones": 516,
+          "total_unique_clones": 524,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-mbs-examples"
         },
         {
@@ -739,13 +739,13 @@
           "pushed_at": "2026-12-07",
           "views_14d": 67,
           "clones_14d": 386,
-          "total_views": 1197,
-          "total_clones": 3834,
+          "total_views": 1232,
+          "total_clones": 3845,
           "unique_clones_14d": 121,
-          "total_unique_clones": 648,
+          "total_unique_clones": 655,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-libflute"
         },
         {
@@ -756,13 +756,13 @@
           "pushed_at": "2026-12-11",
           "views_14d": 13,
           "clones_14d": 26,
-          "total_views": 31,
-          "total_clones": 42,
+          "total_views": 36,
+          "total_clones": 43,
           "unique_clones_14d": 3,
-          "total_unique_clones": 21,
+          "total_unique_clones": 22,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-media-origin"
         },
         {
@@ -773,13 +773,13 @@
           "pushed_at": "2026-12-11",
           "views_14d": 59,
           "clones_14d": 1213,
-          "total_views": 1080,
-          "total_clones": 4066,
+          "total_views": 1081,
+          "total_clones": 4068,
           "unique_clones_14d": 130,
-          "total_unique_clones": 1060,
+          "total_unique_clones": 1061,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/open5gs"
         },
         {
@@ -795,8 +795,8 @@
           "unique_clones_14d": 2,
           "total_unique_clones": 35,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-mbs-application-provider"
         },
         {
@@ -812,8 +812,8 @@
           "unique_clones_14d": 3,
           "total_unique_clones": 44,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-mbs-client"
         },
         {
@@ -829,8 +829,8 @@
           "unique_clones_14d": 2,
           "total_unique_clones": 35,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-mbs-application"
         },
         {
@@ -846,8 +846,8 @@
           "unique_clones_14d": 4,
           "total_unique_clones": 45,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/srsRAN_4G_mbs"
         },
         {
@@ -863,8 +863,8 @@
           "unique_clones_14d": 4,
           "total_unique_clones": 39,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/srsRAN_Project_mbs"
         },
         {
@@ -880,8 +880,8 @@
           "unique_clones_14d": 1,
           "total_unique_clones": 3,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/ocudu"
         },
         {
@@ -893,12 +893,12 @@
           "views_14d": 8,
           "clones_14d": 287,
           "total_views": 314,
-          "total_clones": 2122,
+          "total_clones": 2124,
           "unique_clones_14d": 121,
-          "total_unique_clones": 689,
+          "total_unique_clones": 690,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-5gc-service-consumers"
         }
       ]
@@ -921,8 +921,8 @@
           "unique_clones_14d": 35,
           "total_unique_clones": 220,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-data-collection-application-function"
         },
         {
@@ -938,8 +938,8 @@
           "unique_clones_14d": 2,
           "total_unique_clones": 17,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/cmcd-toolkit"
         }
       ]
@@ -958,12 +958,12 @@
           "views_14d": 0,
           "clones_14d": 32,
           "total_views": 98,
-          "total_clones": 216,
+          "total_clones": 217,
           "unique_clones_14d": 16,
-          "total_unique_clones": 82,
+          "total_unique_clones": 83,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-v3c-unity-player"
         },
         {
@@ -975,12 +975,12 @@
           "views_14d": 3,
           "clones_14d": 9,
           "total_views": 166,
-          "total_clones": 207,
+          "total_clones": 208,
           "unique_clones_14d": 8,
-          "total_unique_clones": 75,
+          "total_unique_clones": 76,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-v3c-decoder-plugin"
         },
         {
@@ -996,8 +996,8 @@
           "unique_clones_14d": 6,
           "total_unique_clones": 62,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-v3c-content"
         },
         {
@@ -1013,8 +1013,8 @@
           "unique_clones_14d": 0,
           "total_unique_clones": 0,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-v3c-examples"
         },
         {
@@ -1025,13 +1025,13 @@
           "pushed_at": "2026-12-11",
           "views_14d": 13,
           "clones_14d": 26,
-          "total_views": 31,
-          "total_clones": 42,
+          "total_views": 36,
+          "total_clones": 43,
           "unique_clones_14d": 3,
-          "total_unique_clones": 21,
+          "total_unique_clones": 22,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-media-origin"
         }
       ]
@@ -1049,13 +1049,13 @@
           "pushed_at": "2026-12-08",
           "views_14d": 21,
           "clones_14d": 132,
-          "total_views": 110,
-          "total_clones": 195,
+          "total_views": 112,
+          "total_clones": 196,
           "unique_clones_14d": 51,
-          "total_unique_clones": 106,
+          "total_unique_clones": 107,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-vdmc-web-decoder-player"
         }
       ]
@@ -1084,8 +1084,8 @@
           "unique_clones_14d": 8,
           "total_unique_clones": 53,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-beyond2d-evaluation-framework"
         }
       ]
@@ -1109,13 +1109,13 @@
           "pushed_at": "2026-12-02",
           "views_14d": 291,
           "clones_14d": 233,
-          "total_views": 6551,
-          "total_clones": 1921,
+          "total_views": 6564,
+          "total_clones": 1932,
           "unique_clones_14d": 143,
-          "total_unique_clones": 518,
+          "total_unique_clones": 527,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/6G-Testbed"
         },
         {
@@ -1126,13 +1126,13 @@
           "pushed_at": "2026-10-19",
           "views_14d": 8,
           "clones_14d": 8,
-          "total_views": 31,
+          "total_views": 33,
           "total_clones": 83,
           "unique_clones_14d": 8,
           "total_unique_clones": 56,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/netemu-dashboard"
         }
       ]
@@ -1151,12 +1151,12 @@
           "views_14d": 18,
           "clones_14d": 17,
           "total_views": 337,
-          "total_clones": 633,
+          "total_clones": 635,
           "unique_clones_14d": 14,
-          "total_unique_clones": 180,
+          "total_unique_clones": 181,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-camara-examples"
         }
       ]
@@ -1179,8 +1179,8 @@
           "unique_clones_14d": 1,
           "total_unique_clones": 7,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-avatar-content"
         },
         {
@@ -1196,8 +1196,8 @@
           "unique_clones_14d": 1,
           "total_unique_clones": 4,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-avatar-call"
         },
         {
@@ -1213,8 +1213,8 @@
           "unique_clones_14d": 1,
           "total_unique_clones": 2,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-avatar-unity-tracker"
         },
         {
@@ -1230,8 +1230,8 @@
           "unique_clones_14d": 1,
           "total_unique_clones": 8,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-avatar-bar"
         },
         {
@@ -1247,8 +1247,8 @@
           "unique_clones_14d": 2,
           "total_unique_clones": 8,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-3gpp-swap"
         }
       ]
@@ -1271,8 +1271,8 @@
           "unique_clones_14d": 1,
           "total_unique_clones": 3,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-ai-ml-evaluation-framework"
         }
       ]
@@ -1301,8 +1301,8 @@
           "unique_clones_14d": 11,
           "total_unique_clones": 76,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/vops-conformance-validator"
         }
       ]
@@ -1320,13 +1320,13 @@
           "pushed_at": "2026-12-11",
           "views_14d": 21,
           "clones_14d": 276,
-          "total_views": 580,
-          "total_clones": 3177,
+          "total_views": 581,
+          "total_clones": 3188,
           "unique_clones_14d": 123,
-          "total_unique_clones": 657,
+          "total_unique_clones": 660,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-common-shared"
         }
       ]
@@ -1344,13 +1344,13 @@
           "pushed_at": "2026-12-11",
           "views_14d": 152,
           "clones_14d": 9,
-          "total_views": 318,
+          "total_views": 361,
           "total_clones": 37,
           "unique_clones_14d": 3,
           "total_unique_clones": 21,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/Standards2Deployments"
         }
       ]
@@ -1373,8 +1373,8 @@
           "unique_clones_14d": 6,
           "total_unique_clones": 126,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-dvb-i-application"
         },
         {
@@ -1390,8 +1390,8 @@
           "unique_clones_14d": 2,
           "total_unique_clones": 127,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-dvb-i-android-application"
         },
         {
@@ -1407,8 +1407,8 @@
           "unique_clones_14d": 5,
           "total_unique_clones": 128,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-dvb-i-application-provider"
         },
         {
@@ -1424,8 +1424,8 @@
           "unique_clones_14d": 7,
           "total_unique_clones": 97,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-dvb-i-service-list-registry"
         },
         {
@@ -1441,8 +1441,8 @@
           "unique_clones_14d": 6,
           "total_unique_clones": 115,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-dvb-i-examples"
         },
         {
@@ -1454,12 +1454,12 @@
           "views_14d": 3,
           "clones_14d": 38,
           "total_views": 444,
-          "total_clones": 671,
+          "total_clones": 673,
           "unique_clones_14d": 23,
-          "total_unique_clones": 189,
+          "total_unique_clones": 190,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-5gms-application"
         }
       ]
@@ -1477,13 +1477,13 @@
           "pushed_at": "2026-12-07",
           "views_14d": 67,
           "clones_14d": 386,
-          "total_views": 1197,
-          "total_clones": 3834,
+          "total_views": 1232,
+          "total_clones": 3845,
           "unique_clones_14d": 121,
-          "total_unique_clones": 648,
+          "total_unique_clones": 655,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-libflute"
         },
         {
@@ -1494,13 +1494,13 @@
           "pushed_at": "2026-12-11",
           "views_14d": 13,
           "clones_14d": 26,
-          "total_views": 31,
-          "total_clones": 42,
+          "total_views": 36,
+          "total_clones": 43,
           "unique_clones_14d": 3,
-          "total_unique_clones": 21,
+          "total_unique_clones": 22,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-media-origin"
         },
         {
@@ -1516,8 +1516,8 @@
           "unique_clones_14d": 1,
           "total_unique_clones": 5,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-media-android-application"
         },
         {
@@ -1529,12 +1529,12 @@
           "views_14d": 83,
           "clones_14d": 25,
           "total_views": 284,
-          "total_clones": 225,
+          "total_clones": 226,
           "unique_clones_14d": 17,
-          "total_unique_clones": 104,
+          "total_unique_clones": 105,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-cmmf-encoder"
         },
         {
@@ -1550,8 +1550,8 @@
           "unique_clones_14d": 0,
           "total_unique_clones": 0,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-cmmf-decoder"
         }
       ]
@@ -1574,8 +1574,8 @@
           "unique_clones_14d": 1,
           "total_unique_clones": 3,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/flute-conformance-validator"
         }
       ]
@@ -1594,12 +1594,12 @@
           "views_14d": 8,
           "clones_14d": 287,
           "total_views": 314,
-          "total_clones": 2122,
+          "total_clones": 2124,
           "unique_clones_14d": 121,
-          "total_unique_clones": 689,
+          "total_unique_clones": 690,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-5gc-service-consumers"
         },
         {
@@ -1610,13 +1610,13 @@
           "pushed_at": "2026-10-19",
           "views_14d": 5,
           "clones_14d": 6,
-          "total_views": 147,
+          "total_views": 148,
           "total_clones": 159,
           "unique_clones_14d": 6,
           "total_unique_clones": 69,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/srsRAN_4G"
         },
         {
@@ -1632,8 +1632,8 @@
           "unique_clones_14d": 7,
           "total_unique_clones": 68,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/srsRAN"
         },
         {
@@ -1649,8 +1649,8 @@
           "unique_clones_14d": 6,
           "total_unique_clones": 36,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-srsRAN_Project"
         },
         {
@@ -1661,13 +1661,13 @@
           "pushed_at": "2026-12-11",
           "views_14d": 59,
           "clones_14d": 1213,
-          "total_views": 1080,
-          "total_clones": 4066,
+          "total_views": 1081,
+          "total_clones": 4068,
           "unique_clones_14d": 130,
-          "total_unique_clones": 1060,
+          "total_unique_clones": 1061,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/open5gs"
         }
       ]
@@ -1696,8 +1696,8 @@
           "unique_clones_14d": 2,
           "total_unique_clones": 8,
           "traffic_ok": true,
-          "traffic_counted_through": "2026-12-09",
-          "unique_clones_counted_through": "2026-12-09",
+          "traffic_counted_through": "2026-12-10",
+          "unique_clones_counted_through": "2026-12-10",
           "repo_url": "https://github.com/5G-MAG/rt-3gpp-swap"
         }
       ]
