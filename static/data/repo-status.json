@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "rule": "No release: Under Development. A release, and a non-housekeeping commit on development, a release, or an open pull request updated in the last 365 days: Actively Maintained. Otherwise Stable.",
   "repos": {
     "6G-Testbed": {
@@ -353,14 +353,14 @@
     "rt-v3c-content": {
       "status": "Actively Maintained",
       "latest_release": "2025-10-09",
-      "last_work_commit": "2025-09-24",
-      "open_pulls_last_year": 3
+      "last_work_commit": "2026-12-14",
+      "open_pulls_last_year": 0
     },
     "rt-v3c-decoder-plugin": {
       "status": "Actively Maintained",
       "latest_release": "2025-09-30",
-      "last_work_commit": "2025-09-26",
-      "open_pulls_last_year": 8
+      "last_work_commit": "2026-12-14",
+      "open_pulls_last_year": 6
     },
     "rt-v3c-examples": {
       "status": "Under Development",
