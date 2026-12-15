@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 11:07 UTC",
+  "updated_at": "2026-12-15 17:09 UTC",
   "projects": [
     {
       "name": "5G Media Streaming (5GMS)",
@@ -3036,6 +3036,14 @@
           ],
           "issues": [
             {
+              "number": 23,
+              "title": "Support the Blender 5 release",
+              "url": "https://github.com/5G-MAG/rt-xr-blender-exporter/issues/23",
+              "author": "nlsdvl",
+              "created_at": "2026-12-15",
+              "labels": []
+            },
+            {
               "number": 22,
               "title": "Application trackables are written with the key id instead of trackableId",
               "url": "https://github.com/5G-MAG/rt-xr-blender-exporter/issues/22",
@@ -3081,14 +3089,6 @@
               "url": "https://github.com/5G-MAG/rt-xr-blender-exporter/issues/17",
               "author": "nlsdvl",
               "created_at": "2026-02-13",
-              "labels": []
-            },
-            {
-              "number": 14,
-              "title": "addon fails to import on Blender 4.3 and above",
-              "url": "https://github.com/5G-MAG/rt-xr-blender-exporter/issues/14",
-              "author": "nlsdvl",
-              "created_at": "2025-03-28",
               "labels": []
             },
             {
@@ -3153,27 +3153,37 @@
           "description": "XR/3D Scenes and Test Content",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-12",
+          "pushed_at": "2026-12-15",
           "latest_release": null,
           "pulls": [
             {
-              "number": 60,
-              "title": "rtxrcontent.py push: make the pushed folder readable by the app",
-              "url": "https://github.com/5G-MAG/rt-xr-content/pull/60",
-              "draft": false,
-              "author": "jordijoangimenez",
-              "created_at": "2026-12-12",
-              "updated_at": "2026-12-12",
+              "number": 62,
+              "title": "lights_texture_based: MPEG_lights_texture_based reference scenes, and the lightTextureBased binding in gltf-mpeg-media",
+              "url": "https://github.com/5G-MAG/rt-xr-content/pull/62",
+              "draft": true,
+              "author": "nlsdvl",
+              "created_at": "2026-12-15",
+              "updated_at": "2026-12-15",
+              "base": "feature/viewport-recommended"
+            },
+            {
+              "number": 61,
+              "title": "scene_dynamic: MPEG_scene_dynamic reference scenes, with interactivity across updates, and the sceneDynamic binding in gltf-mpeg-media",
+              "url": "https://github.com/5G-MAG/rt-xr-content/pull/61",
+              "draft": true,
+              "author": "nlsdvl",
+              "created_at": "2026-12-14",
+              "updated_at": "2026-12-15",
               "base": "development"
             },
             {
               "number": 58,
               "title": "viewport_recommended: MPEG_viewport_recommended reference scenes, and the viewportRecommended binding in gltf-mpeg-media",
               "url": "https://github.com/5G-MAG/rt-xr-content/pull/58",
-              "draft": false,
+              "draft": true,
               "author": "nlsdvl",
               "created_at": "2026-12-11",
-              "updated_at": "2026-12-11",
+              "updated_at": "2026-12-15",
               "base": "feature/lights-punctual"
             },
             {
@@ -3188,16 +3198,32 @@
             },
             {
               "number": 56,
-              "title": "Feature/animation timing",
+              "title": "reference content for MPEG_animation_timing",
               "url": "https://github.com/5G-MAG/rt-xr-content/pull/56",
-              "draft": false,
+              "draft": true,
               "author": "nlsdvl",
               "created_at": "2026-12-11",
-              "updated_at": "2026-12-11",
+              "updated_at": "2026-12-15",
               "base": "development"
             }
           ],
           "issues": [
+            {
+              "number": 64,
+              "title": "MPEG_sampler_YCbCr is covered by one configuration only",
+              "url": "https://github.com/5G-MAG/rt-xr-content/issues/64",
+              "author": "nlsdvl",
+              "created_at": "2026-12-15",
+              "labels": []
+            },
+            {
+              "number": 63,
+              "title": "MPEG_haptic is covered by one scene and one trigger path only",
+              "url": "https://github.com/5G-MAG/rt-xr-content/issues/63",
+              "author": "nlsdvl",
+              "created_at": "2026-12-15",
+              "labels": []
+            },
             {
               "number": 59,
               "title": "rtxrcontent.py push: pushed files are not readable by the app on a Meta Quest 3 (Android 14)",
@@ -3357,16 +3383,28 @@
               "last_work_commit": "2026-12-11"
             },
             {
+              "name": "development",
+              "default": false,
+              "last_commit": "2026-12-15",
+              "last_work_commit": "2026-12-15"
+            },
+            {
+              "name": "feature/lights-texture-based",
+              "default": false,
+              "last_commit": "2026-12-15",
+              "last_work_commit": "2026-12-15"
+            },
+            {
+              "name": "feature/scene-dynamic",
+              "default": false,
+              "last_commit": "2026-12-15",
+              "last_work_commit": "2026-12-15"
+            },
+            {
               "name": "fix/push-readable-by-app",
               "default": false,
               "last_commit": "2026-12-12",
               "last_work_commit": "2026-12-12"
-            },
-            {
-              "name": "development",
-              "default": false,
-              "last_commit": "2026-12-11",
-              "last_work_commit": "2026-12-11"
             },
             {
               "name": "feature/animation-timing",
@@ -3424,17 +3462,27 @@
           "description": "glTF Extensions",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-12",
+          "pushed_at": "2026-12-15",
           "latest_release": null,
           "pulls": [
             {
-              "number": 26,
-              "title": "anchoring: a headset places a floor or horizontal plane where the user points",
-              "url": "https://github.com/5G-MAG/rt-xr-gITFast/pull/26",
+              "number": 28,
+              "title": "lighting: MPEG_lights_texture_based reflects its specular image, and applies its intensity once",
+              "url": "https://github.com/5G-MAG/rt-xr-gITFast/pull/28",
               "draft": false,
-              "author": "jordijoangimenez",
-              "created_at": "2026-12-12",
-              "updated_at": "2026-12-12",
+              "author": "nlsdvl",
+              "created_at": "2026-12-15",
+              "updated_at": "2026-12-15",
+              "base": "rt-xr/development"
+            },
+            {
+              "number": 27,
+              "title": "scene dynamic: VirtualSceneGraph and the interactivity follow the scene updates",
+              "url": "https://github.com/5G-MAG/rt-xr-gITFast/pull/27",
+              "draft": false,
+              "author": "nlsdvl",
+              "created_at": "2026-12-14",
+              "updated_at": "2026-12-15",
               "base": "rt-xr/development"
             },
             {
@@ -3451,10 +3499,10 @@
               "number": 24,
               "title": "media: timed metadata extensions receive their samples",
               "url": "https://github.com/5G-MAG/rt-xr-gITFast/pull/24",
-              "draft": false,
+              "draft": true,
               "author": "nlsdvl",
               "created_at": "2026-12-11",
-              "updated_at": "2026-12-11",
+              "updated_at": "2026-12-15",
               "base": "rt-xr/development"
             }
           ],
@@ -3463,23 +3511,35 @@
             {
               "name": "rt-xr/development",
               "default": true,
-              "last_commit": "2026-12-11",
-              "last_work_commit": "2026-12-11"
+              "last_commit": "2026-12-15",
+              "last_work_commit": "2026-12-15"
             },
             {
               "name": "fix/headset-floor-placement",
               "default": false,
-              "last_commit": "2026-12-12",
-              "last_work_commit": "2026-12-12"
+              "last_commit": "2026-12-15",
+              "last_work_commit": "2026-12-15"
             },
             {
-              "name": "feature/lights-punctual-array",
+              "name": "fix/lights-texture-based-environment",
               "default": false,
-              "last_commit": "2026-12-11",
-              "last_work_commit": "2026-12-11"
+              "last_commit": "2026-12-15",
+              "last_work_commit": "2026-12-15"
+            },
+            {
+              "name": "feature/interactivity-scene-updates",
+              "default": false,
+              "last_commit": "2026-12-14",
+              "last_work_commit": "2026-12-14"
             },
             {
               "name": "fix/timed-metadata-scene-transform",
+              "default": false,
+              "last_commit": "2026-12-14",
+              "last_work_commit": "2026-12-14"
+            },
+            {
+              "name": "feature/lights-punctual-array",
               "default": false,
               "last_commit": "2026-12-11",
               "last_work_commit": "2026-12-11"
@@ -3873,9 +3933,19 @@
           "description": "XR Unity Player",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-12",
+          "pushed_at": "2026-12-15",
           "latest_release": "2026-12-07",
           "pulls": [
+            {
+              "number": 177,
+              "title": "app: a scene lit by MPEG_lights_texture_based keeps its environment and shows its sky",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/pull/177",
+              "draft": false,
+              "author": "nlsdvl",
+              "created_at": "2026-12-15",
+              "updated_at": "2026-12-15",
+              "base": "development"
+            },
             {
               "number": 173,
               "title": "Quest: say that hands are not supported when no controller is tracked; Quest docs",
@@ -3919,12 +3989,30 @@
           ],
           "issues": [
             {
-              "number": 171,
-              "title": "Quest: the Play button goes back to Pause after Stop on the scene panel",
-              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/171",
-              "author": "jordijoangimenez",
-              "created_at": "2026-12-12",
+              "number": 178,
+              "title": "Switch to Unity OpenXR: Spatial Entities for cross platform anchoring capability",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/178",
+              "author": "nlsdvl",
+              "created_at": "2026-12-15",
               "labels": []
+            },
+            {
+              "number": 175,
+              "title": "rt-xr-gITFast: a scene update does not rebuild materials, meshes, media or node features resolved at load",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/175",
+              "author": "nlsdvl",
+              "created_at": "2026-12-15",
+              "labels": []
+            },
+            {
+              "number": 174,
+              "title": "rt-xr-gITFast: after a scene update, VirtualSceneGraph and the interactivity keep the loaded scene",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/174",
+              "author": "nlsdvl",
+              "created_at": "2026-12-14",
+              "labels": [
+                "bug"
+              ]
             },
             {
               "number": 170,
@@ -3962,14 +4050,6 @@
               "number": 166,
               "title": "Quest: Restart on the scene panel reopens the scene as a flat preview",
               "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/166",
-              "author": "jordijoangimenez",
-              "created_at": "2026-12-12",
-              "labels": []
-            },
-            {
-              "number": 165,
-              "title": "Quest: floor-anchored content faces away from a user who is not at the tracking space origin",
-              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/165",
               "author": "jordijoangimenez",
               "created_at": "2026-12-12",
               "labels": []
@@ -4331,26 +4411,6 @@
               "author": "nlsdvl",
               "created_at": "2025-02-13",
               "labels": []
-            },
-            {
-              "number": 41,
-              "title": "support manipulation of 3D node (MPEG_scene_interactivity) with anchoring constraints (MPEG_anchor)",
-              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/41",
-              "author": "nlsdvl",
-              "created_at": "2024-06-14",
-              "labels": [
-                "enhancement"
-              ]
-            },
-            {
-              "number": 12,
-              "title": "improve support for MPEG_media properties  (autoplay, loop)",
-              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/12",
-              "author": "nlsdvl",
-              "created_at": "2024-01-12",
-              "labels": [
-                "enhancement"
-              ]
             }
           ],
           "branches": [
@@ -4359,6 +4419,12 @@
               "default": true,
               "last_commit": "2026-12-04",
               "last_work_commit": "2026-12-04"
+            },
+            {
+              "name": "fix/lights-texture-based-app",
+              "default": false,
+              "last_commit": "2026-12-15",
+              "last_work_commit": "2026-12-15"
             },
             {
               "name": "fix/headset-floor-facing",
@@ -5744,63 +5810,33 @@
           "latest_release": "2025-09-30",
           "pulls": [
             {
+              "number": 21,
+              "title": "decoder: wake the video decoder threads before stopping them",
+              "url": "https://github.com/5G-MAG/rt-v3c-decoder-plugin/pull/21",
+              "draft": false,
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-14",
+              "updated_at": "2026-12-14",
+              "base": "development"
+            },
+            {
+              "number": 20,
+              "title": "build scripts: LF line endings, NDK host folder, no NDK prompt without a terminal",
+              "url": "https://github.com/5G-MAG/rt-v3c-decoder-plugin/pull/20",
+              "draft": false,
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-14",
+              "updated_at": "2026-12-14",
+              "base": "development"
+            },
+            {
               "number": 19,
               "title": "reader, scheduler: sleep while waiting instead of spinning on the clock",
               "url": "https://github.com/5G-MAG/rt-v3c-decoder-plugin/pull/19",
               "draft": false,
               "author": "jordijoangimenez",
               "created_at": "2026-10-09",
-              "updated_at": "2026-10-09",
-              "base": "development"
-            },
-            {
-              "number": 16,
-              "title": "iloj Android config: link libz through the toolchain, not a Windows NDK path",
-              "url": "https://github.com/5G-MAG/rt-v3c-decoder-plugin/pull/16",
-              "draft": false,
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-08",
-              "updated_at": "2026-10-08",
-              "base": "development"
-            },
-            {
-              "number": 15,
-              "title": "android scripts: use the lower-case folder name for Libraries/iloj",
-              "url": "https://github.com/5G-MAG/rt-v3c-decoder-plugin/pull/15",
-              "draft": false,
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-08",
-              "updated_at": "2026-10-08",
-              "base": "development"
-            },
-            {
-              "number": 14,
-              "title": "build_android.sh: take the NDK from the environment and default the SDK per host",
-              "url": "https://github.com/5G-MAG/rt-v3c-decoder-plugin/pull/14",
-              "draft": false,
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-08",
-              "updated_at": "2026-10-08",
-              "base": "development"
-            },
-            {
-              "number": 13,
-              "title": "scripts: download and run the ninja that matches the host",
-              "url": "https://github.com/5G-MAG/rt-v3c-decoder-plugin/pull/13",
-              "draft": false,
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-08",
-              "updated_at": "2026-10-08",
-              "base": "development"
-            },
-            {
-              "number": 12,
-              "title": "scripts: make the build scripts executable",
-              "url": "https://github.com/5G-MAG/rt-v3c-decoder-plugin/pull/12",
-              "draft": false,
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-08",
-              "updated_at": "2026-10-08",
+              "updated_at": "2026-12-14",
               "base": "development"
             }
           ],
@@ -5814,41 +5850,9 @@
               "labels": []
             },
             {
-              "number": 9,
-              "title": "ilojConfig.cmake (Android) links libz from the windows-x86_64 NDK folder",
-              "url": "https://github.com/5G-MAG/rt-v3c-decoder-plugin/issues/9",
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-08",
-              "labels": []
-            },
-            {
-              "number": 8,
-              "title": "Android scripts use Libraries/iloj/Release but the folder is named release",
-              "url": "https://github.com/5G-MAG/rt-v3c-decoder-plugin/issues/8",
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-08",
-              "labels": []
-            },
-            {
               "number": 7,
               "title": "build_android.sh hard-codes a Windows SDK path and prompts for the NDK",
               "url": "https://github.com/5G-MAG/rt-v3c-decoder-plugin/issues/7",
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-08",
-              "labels": []
-            },
-            {
-              "number": 6,
-              "title": "dl_deps.sh downloads the Windows build of ninja on every platform",
-              "url": "https://github.com/5G-MAG/rt-v3c-decoder-plugin/issues/6",
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-08",
-              "labels": []
-            },
-            {
-              "number": 5,
-              "title": "Scripts are not executable, so the README commands fail on Linux and macOS",
-              "url": "https://github.com/5G-MAG/rt-v3c-decoder-plugin/issues/5",
               "author": "jordijoangimenez",
               "created_at": "2026-10-08",
               "labels": []
@@ -5893,9 +5897,19 @@
           "description": "V3C Unity Player",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-10-19",
+          "pushed_at": "2026-12-14",
           "latest_release": "2025-09-30",
           "pulls": [
+            {
+              "number": 21,
+              "title": "player: ChangeMedia accepts the previous media after a failed switch; Settings Save replaces a read-only config.json",
+              "url": "https://github.com/5G-MAG/rt-v3c-unity-player/pull/21",
+              "draft": false,
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-14",
+              "updated_at": "2026-12-14",
+              "base": "development"
+            },
             {
               "number": 20,
               "title": "Quest: run the player in a Meta Quest headset (rig, interface, multiview)",
@@ -5904,86 +5918,6 @@
               "author": "jordijoangimenez",
               "created_at": "2026-10-09",
               "updated_at": "2026-12-14",
-              "base": "development"
-            },
-            {
-              "number": 17,
-              "title": "stats panel: show the decoder counters",
-              "url": "https://github.com/5G-MAG/rt-v3c-unity-player/pull/17",
-              "draft": false,
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-08",
-              "updated_at": "2026-10-08",
-              "base": "development"
-            },
-            {
-              "number": 16,
-              "title": "stadium backdrop chosen per title",
-              "url": "https://github.com/5G-MAG/rt-v3c-unity-player/pull/16",
-              "draft": false,
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-08",
-              "updated_at": "2026-10-08",
-              "base": "development"
-            },
-            {
-              "number": 15,
-              "title": "branding: product name V3C Immersive Player and a launcher icon",
-              "url": "https://github.com/5G-MAG/rt-v3c-unity-player/pull/15",
-              "draft": false,
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-08",
-              "updated_at": "2026-10-08",
-              "base": "development"
-            },
-            {
-              "number": 14,
-              "title": "V-PCC: frame the content from its own points",
-              "url": "https://github.com/5G-MAG/rt-v3c-unity-player/pull/14",
-              "draft": false,
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-08",
-              "updated_at": "2026-10-08",
-              "base": "development"
-            },
-            {
-              "number": 13,
-              "title": "player UI: title and source on screen, loading and error states, library, settings",
-              "url": "https://github.com/5G-MAG/rt-v3c-unity-player/pull/13",
-              "draft": false,
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-08",
-              "updated_at": "2026-10-08",
-              "base": "development"
-            },
-            {
-              "number": 12,
-              "title": "V3CDecoder package: declare the Unity version the project uses",
-              "url": "https://github.com/5G-MAG/rt-v3c-unity-player/pull/12",
-              "draft": false,
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-08",
-              "updated_at": "2026-10-08",
-              "base": "development"
-            },
-            {
-              "number": 11,
-              "title": "Build.Android: report the build result and exit non-zero on failure",
-              "url": "https://github.com/5G-MAG/rt-v3c-unity-player/pull/11",
-              "draft": false,
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-08",
-              "updated_at": "2026-10-08",
-              "base": "development"
-            },
-            {
-              "number": 10,
-              "title": "haptics: vibrate only while time remains",
-              "url": "https://github.com/5G-MAG/rt-v3c-unity-player/pull/10",
-              "draft": false,
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-08",
-              "updated_at": "2026-10-08",
               "base": "development"
             }
           ],
@@ -6005,57 +5939,9 @@
               "labels": []
             },
             {
-              "number": 9,
-              "title": "Product name and launcher icon",
-              "url": "https://github.com/5G-MAG/rt-v3c-unity-player/issues/9",
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-08",
-              "labels": []
-            },
-            {
-              "number": 8,
-              "title": "Optional stadium backdrop chosen per title",
-              "url": "https://github.com/5G-MAG/rt-v3c-unity-player/issues/8",
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-08",
-              "labels": []
-            },
-            {
-              "number": 7,
-              "title": "Frame V-PCC content from its own bounds",
-              "url": "https://github.com/5G-MAG/rt-v3c-unity-player/issues/7",
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-08",
-              "labels": []
-            },
-            {
               "number": 6,
               "title": "Player UI: title and source on screen, loading and error states, library, settings",
               "url": "https://github.com/5G-MAG/rt-v3c-unity-player/issues/6",
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-08",
-              "labels": []
-            },
-            {
-              "number": 5,
-              "title": "Haptics: zero or negative vibration duration throws on Android",
-              "url": "https://github.com/5G-MAG/rt-v3c-unity-player/issues/5",
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-08",
-              "labels": []
-            },
-            {
-              "number": 4,
-              "title": "V3CDecoder package.json requires Unity 2020.3, the project needs 6000.0.25f1",
-              "url": "https://github.com/5G-MAG/rt-v3c-unity-player/issues/4",
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-08",
-              "labels": []
-            },
-            {
-              "number": 3,
-              "title": "Build.Android reports success when the build failed",
-              "url": "https://github.com/5G-MAG/rt-v3c-unity-player/issues/3",
               "author": "jordijoangimenez",
               "created_at": "2026-10-08",
               "labels": []
@@ -6071,8 +5957,8 @@
             {
               "name": "development",
               "default": false,
-              "last_commit": "2026-10-19",
-              "last_work_commit": "2025-09-26"
+              "last_commit": "2026-12-14",
+              "last_work_commit": "2026-12-14"
             }
           ]
         }

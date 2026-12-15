@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "repos": {
     "6G-Testbed": {
       "description": "6G AI Traffic Characterization Testbed",
@@ -351,7 +351,7 @@
       "private": true,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-14",
+      "pushed_at": "2026-12-15",
       "url": "https://github.com/5G-MAG/rt-cmmf-decoder"
     },
     "rt-cmmf-encoder": {
@@ -844,7 +844,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-10-19",
+      "pushed_at": "2026-12-14",
       "url": "https://github.com/5G-MAG/rt-v3c-unity-player"
     },
     "rt-vdmc-web-decoder-player": {
@@ -900,7 +900,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-12",
+      "pushed_at": "2026-12-15",
       "url": "https://github.com/5G-MAG/rt-xr-content"
     },
     "rt-xr-gITFast": {
@@ -914,7 +914,7 @@
       "private": false,
       "archived": false,
       "default_branch": "rt-xr/development",
-      "pushed_at": "2026-12-12",
+      "pushed_at": "2026-12-15",
       "url": "https://github.com/5G-MAG/rt-xr-gITFast"
     },
     "rt-xr-maf-native": {
@@ -942,7 +942,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-12",
+      "pushed_at": "2026-12-15",
       "url": "https://github.com/5G-MAG/rt-xr-unity-player"
     },
     "srsRAN": {
@@ -1057,33 +1057,13 @@
       "private": true
     },
     {
-      "name": "Projects",
-      "description": "Detailed work items (issues and kanban boards) of the 5G-MAG projects. The high-level roadmaps stay in 5G-MAG/Roadmaps.",
-      "private": false
-    },
-    {
       "name": "ProjectTrackers",
       "description": "Implementation boards of the 5G-MAG projects: features and tasks derived from the 3GPP specifications, moved forward by agents and people. Roadmaps stay in 5G-MAG/Roadmaps.",
       "private": false
     },
     {
-      "name": "Requests-for-Feedback",
-      "description": "Publications related to 5G-MAG's areas of work which are open for comments from the community.",
-      "private": false
-    },
-    {
-      "name": "Roadmaps",
-      "description": "Roadmap entries of the 5G-MAG projects, shown on the project pages of the 5G-MAG website.",
-      "private": false
-    },
-    {
       "name": "Standards",
       "description": "5G-MAG: Feedback to SDOs and references related to 5G-MAG work",
-      "private": false
-    },
-    {
-      "name": "Tech",
-      "description": "5G-MAG: Technical documentation and outcomes related to 5G-MAG work",
       "private": false
     },
     {
