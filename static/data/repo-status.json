@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "rule": "No release: Under Development. A release, and a non-housekeeping commit on development, a release, or an open pull request updated in the last 365 days: Actively Maintained. Otherwise Stable.",
   "repos": {
     "6G-Testbed": {
@@ -413,8 +413,8 @@
     "rt-xr-unity-player": {
       "status": "Actively Maintained",
       "latest_release": "2026-12-07",
-      "last_work_commit": "2026-12-11",
-      "open_pulls_last_year": 5
+      "last_work_commit": "2026-12-16",
+      "open_pulls_last_year": 2
     },
     "srsRAN": {
       "status": "Under Development",

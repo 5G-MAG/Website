@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 17:09 UTC",
+  "updated_at": "2026-12-16 10:23 UTC",
   "projects": [
     {
       "name": "5G Media Streaming (5GMS)",
@@ -814,6 +814,16 @@
           "latest_release": "2026-05-26",
           "pulls": [],
           "issues": [
+            {
+              "number": 69,
+              "title": "M5 delivery boost path: client uses {naSessionId}/boost-request (TS 26.510 table 9.4.2-1), OpenAPI-generated Media AF exposes /boost",
+              "url": "https://github.com/5G-MAG/rt-5gms-media-session-handler/issues/69",
+              "author": "haudiobe",
+              "created_at": "2026-12-16",
+              "labels": [
+                "question"
+              ]
+            },
             {
               "number": 67,
               "title": "Add ktlint code style check",
@@ -3933,7 +3943,7 @@
           "description": "XR Unity Player",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-15",
+          "pushed_at": "2026-12-16",
           "latest_release": "2026-12-07",
           "pulls": [
             {
@@ -3944,36 +3954,6 @@
               "author": "nlsdvl",
               "created_at": "2026-12-15",
               "updated_at": "2026-12-15",
-              "base": "development"
-            },
-            {
-              "number": 173,
-              "title": "Quest: say that hands are not supported when no controller is tracked; Quest docs",
-              "url": "https://github.com/5G-MAG/rt-xr-unity-player/pull/173",
-              "draft": false,
-              "author": "jordijoangimenez",
-              "created_at": "2026-12-12",
-              "updated_at": "2026-12-12",
-              "base": "development"
-            },
-            {
-              "number": 172,
-              "title": "Quest: floor scenes face the viewer and are placed with a controller; Restart and Stop fixed",
-              "url": "https://github.com/5G-MAG/rt-xr-unity-player/pull/172",
-              "draft": false,
-              "author": "jordijoangimenez",
-              "created_at": "2026-12-12",
-              "updated_at": "2026-12-12",
-              "base": "development"
-            },
-            {
-              "number": 164,
-              "title": "MEDIA_PLAY on a paused media continues it",
-              "url": "https://github.com/5G-MAG/rt-xr-unity-player/pull/164",
-              "draft": false,
-              "author": "jordijoangimenez",
-              "created_at": "2026-12-12",
-              "updated_at": "2026-12-12",
               "base": "development"
             },
             {
@@ -4421,34 +4401,34 @@
               "last_work_commit": "2026-12-04"
             },
             {
-              "name": "fix/lights-texture-based-app",
+              "name": "development",
               "default": false,
-              "last_commit": "2026-12-15",
-              "last_work_commit": "2026-12-15"
+              "last_commit": "2026-12-16",
+              "last_work_commit": "2026-12-16"
             },
             {
               "name": "fix/headset-floor-facing",
               "default": false,
-              "last_commit": "2026-12-12",
-              "last_work_commit": "2026-12-12"
+              "last_commit": "2026-12-16",
+              "last_work_commit": "2026-12-16"
             },
             {
               "name": "fix/media-play-after-pause",
               "default": false,
-              "last_commit": "2026-12-12",
-              "last_work_commit": "2026-12-12"
+              "last_commit": "2026-12-16",
+              "last_work_commit": "2026-12-16"
             },
             {
               "name": "fix/quest-hands-hint-and-docs",
               "default": false,
-              "last_commit": "2026-12-12",
-              "last_work_commit": "2026-12-12"
+              "last_commit": "2026-12-16",
+              "last_work_commit": "2026-12-16"
             },
             {
-              "name": "development",
+              "name": "fix/lights-texture-based-app",
               "default": false,
-              "last_commit": "2026-12-11",
-              "last_work_commit": "2026-12-11"
+              "last_commit": "2026-12-15",
+              "last_work_commit": "2026-12-15"
             },
             {
               "name": "docs/reference-content-status",
