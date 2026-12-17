@@ -1,4 +1,5 @@
-// The two general 5G-MAG slide decks (the Slides artifacts kept in admin-graphics/slides/slides_artifacts). `pages` is the
+// The general 5G-MAG slide decks shown in the top row of /decks: General, Software Accelerator and the Projects Deck
+// (an overview of every project: concept, at a glance, where we stand, repositories; built in admin-graphics/slides). `pages` is the
 // number of pages of the PDF itself, counted by scripts/build-deck-pages.js on every dev and build run, so replacing a PDF
 // updates it.
 import DECK_PAGES from './deckPages.json';
@@ -17,5 +18,12 @@ export const GENERAL_DECKS = [
     file: '/docs/Software_Accelerator.pdf',
     cover: '/assets/images/projects/software-accelerator-deck-cover.jpg',
     pages: DECK_PAGES['/docs/Software_Accelerator.pdf'],
+  },
+  {
+    id: 'projects',
+    title: '5G-MAG Projects Deck',
+    file: '/docs/Projects.pdf',
+    cover: '/assets/images/projects/projects-deck-cover.jpg',
+    pages: DECK_PAGES['/docs/Projects.pdf'],
   },
 ];
