@@ -22,7 +22,7 @@
 // basket's own icon in taxonomy.json ("video-camera"), not one of its
 // projects' icons: Non-Public Networks keeps the padlock ("lock").
 //
-// A pillar with exactly one real topic (RTC, NTN) gets a top-level `href`
+// A pillar with exactly one real topic (NTN) gets a top-level `href`
 // and an empty `chips` array, so the whole card is the link -- a single
 // chip repeating the card's own title as its only content read as
 // redundant (raised in review).
@@ -36,21 +36,17 @@ export const DOMAIN_PILLARS = [
     ],
   },
   {
-    title: 'Real-time Media Communication (RTC) Architecture',
-    href: '/tech/rtc',
+    title: 'Conversational Services',
     icon: (
       <>
-        <path d="M7 21v-6" />
-        <path d="M20 6l-3 -3l-3 3" />
-        <path d="M10 18l-3 3l-3 -3" />
-        <path d="M7 3v2" />
-        <path d="M7 9v2" />
-        <path d="M17 3v6" />
-        <path d="M17 21v-2" />
-        <path d="M17 15v-2" />
+        <path d="M21 14l-3 -3h-7a1 1 0 0 1 -1 -1v-6a1 1 0 0 1 1 -1h9a1 1 0 0 1 1 1v10" />
+        <path d="M14 15v2a1 1 0 0 1 -1 1h-7l-3 3v-10a1 1 0 0 1 1 -1h2" />
       </>
     ),
-    chips: [],
+    chips: [
+      { label: 'Real-time Media Communication (RTC)', href: '/tech/rtc' },
+      { label: 'Avatar Communication', href: '/tech/avatar' },
+    ],
   },
   {
     title: '5G Broadcast',
@@ -108,7 +104,6 @@ export const DOMAIN_PILLARS = [
       </>
     ),
     chips: [
-      { label: 'Avatar Communication', href: '/tech/avatar' },
       { label: 'Volumetric Video', href: '/tech/v3c' },
       { label: 'XR', href: '/tech/xr' },
     ],

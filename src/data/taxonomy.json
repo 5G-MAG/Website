@@ -17,8 +17,8 @@
     },
     {
       "key": "rtc",
-      "title": "Real-Time Communications (RTC)",
-      "icon": "clock-bolt"
+      "title": "Conversational Services",
+      "icon": "messages"
     },
     {
       "key": "connected-media-production",
@@ -528,7 +528,7 @@
       "standards_url": "/standards/avatar",
       "image": "/assets/images/projects/avatar.png",
       "tagline": "Real-time conversational avatars, animated from user to user",
-      "basket": "immersive-media",
+      "basket": "rtc",
       "repos": [
         "rt-avatar-content",
         "rt-avatar-call",
@@ -2500,6 +2500,10 @@
       "M20.984 12.53a9 9 0 1 0 -7.552 8.355",
       "M12 7v5l3 3",
       "M19 16l-2 3h4l-2 3"
+    ],
+    "messages": [
+      "M21 14l-3 -3h-7a1 1 0 0 1 -1 -1v-6a1 1 0 0 1 1 -1h9a1 1 0 0 1 1 1v10",
+      "M14 15v2a1 1 0 0 1 -1 1h-7l-3 3v-10a1 1 0 0 1 1 -1h2"
     ],
     "satellite": [
       "M3.707 6.293l2.586 -2.586a1 1 0 0 1 1.414 0l5.586 5.586a1 1 0 0 1 0 1.414l-2.586 2.586a1 1 0 0 1 -1.414 0l-5.586 -5.586a1 1 0 0 1 0 -1.414",

@@ -1,4 +1,4 @@
-"""Hero animations for the solution pages (Real-Time Communications, Broadcast and Multicast, Non-Terrestrial
+"""Hero animations for the solution pages (Conversational Services, Broadcast and Multicast, Non-Terrestrial
 Networks, Immersive Media, Connected Media Production), in the style of the Content Delivery hero.
 
 Usage:  python3 scripts/area-heroes.py [path to website-graphics]
@@ -41,7 +41,7 @@ def bubble(x, y, begin, dur=4):
             + ''.join(f'<circle cx="{x+13+i*9}" cy="{y+13}" r="2.6" fill="{D}"/>' for i in range(3)) + '</g>')
 
 
-# ---------------------------------------------------------------- Real-Time Communications
+# ---------------------------------------------------------------- Conversational Services
 def rtc():
     a_up = 'M80 150 C 150 118, 330 118, 400 150'
     b_dn = 'M400 176 C 330 208, 150 208, 80 176'

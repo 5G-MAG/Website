@@ -306,10 +306,10 @@ export const SHOWCASE_BASKETS = {
   'immersive-media': {
     basket: 'immersive-media',
     title: 'Immersive Media',
-    description: 'Immersive media over 5G: 3D scenes, volumetric video, dynamic meshes, avatars and the formats that lead to them, one topic per project.',
+    description: 'Immersive media over 5G: 3D scenes, volumetric video, dynamic meshes and the formats that lead to them, one topic per project.',
     // the projects' own taglines and landing pages
     lead:
-      'Media that goes beyond flat video: dynamic 3D scenes, volumetric video, compressed 3D meshes, conversational avatars, and the evaluation of the formats that lead to them.\n\nEach topic below belongs to one project, with what the Reference Tools offer today.',
+      'Media that goes beyond flat video: dynamic 3D scenes, volumetric video, compressed 3D meshes, and the evaluation of the formats that lead to them.\n\nEach topic below belongs to one project, with what the Reference Tools offer today.',
     topics: [
       {
         id: 'xr-scenes',
@@ -366,21 +366,6 @@ export const SHOWCASE_BASKETS = {
           title: 'Evaluate formats that go beyond flat video',
           about:
             'Evaluating and characterising stereoscopic video, multi-view video, video plus depth, point clouds and dynamic meshes, with an evaluation framework.',
-          status: 'incubation',
-          features: [],
-        },
-        pipeline: [],
-      },
-      {
-        id: 'avatars',
-        project: 'avatar',
-        icon: 'avatar-figure',
-        title: 'Conversational avatars',
-        diagram: null,
-        showcase: {
-          title: 'Real-time avatar calls',
-          about:
-            'Avatars are digital representations of participants, animated in real time from audio and video input, for immersive calls and virtual presence. The tools provide codec, rendering and streaming for avatar communication over 5G.',
           status: 'incubation',
           features: [],
         },
