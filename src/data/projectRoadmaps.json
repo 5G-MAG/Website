@@ -321,16 +321,13 @@
     ]
   },
   "xr": {
-    "read": "4 November 2026",
+    "read": "17 December 2026",
     "phases": [
       {
         "label": "BROUGHT TO STUDY",
         "items": [
           {
             "head": "Support for new MPEG Extensions for glTF 2.0"
-          },
-          {
-            "head": "New XR Scene Player for Meta Quest"
           },
           {
             "head": "Split rendering (TS 26.565, TS 26.249) and delivery of XR scenes over the RTC architecture"
@@ -342,6 +339,9 @@
         "items": [
           {
             "head": "New XR Scene Player for Android"
+          },
+          {
+            "head": "New XR Scene Player for Meta Quest"
           },
           {
             "head": "Contributions to MPEG Scene validator"
