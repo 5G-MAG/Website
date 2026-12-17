@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 10:23 UTC",
+  "updated_at": "2026-12-17 03:37 UTC",
   "projects": [
     {
       "name": "5G Media Streaming (5GMS)",
@@ -3235,14 +3235,6 @@
               "labels": []
             },
             {
-              "number": 59,
-              "title": "rtxrcontent.py push: pushed files are not readable by the app on a Meta Quest 3 (Android 14)",
-              "url": "https://github.com/5G-MAG/rt-xr-content/issues/59",
-              "author": "jordijoangimenez",
-              "created_at": "2026-12-12",
-              "labels": []
-            },
-            {
               "number": 54,
               "title": "two scenes are embeding media without making any use for it",
               "url": "https://github.com/5G-MAG/rt-xr-content/issues/54",
@@ -3472,29 +3464,9 @@
           "description": "glTF Extensions",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-15",
+          "pushed_at": "2026-12-16",
           "latest_release": null,
           "pulls": [
-            {
-              "number": 28,
-              "title": "lighting: MPEG_lights_texture_based reflects its specular image, and applies its intensity once",
-              "url": "https://github.com/5G-MAG/rt-xr-gITFast/pull/28",
-              "draft": false,
-              "author": "nlsdvl",
-              "created_at": "2026-12-15",
-              "updated_at": "2026-12-15",
-              "base": "rt-xr/development"
-            },
-            {
-              "number": 27,
-              "title": "scene dynamic: VirtualSceneGraph and the interactivity follow the scene updates",
-              "url": "https://github.com/5G-MAG/rt-xr-gITFast/pull/27",
-              "draft": false,
-              "author": "nlsdvl",
-              "created_at": "2026-12-14",
-              "updated_at": "2026-12-15",
-              "base": "rt-xr/development"
-            },
             {
               "number": 25,
               "title": "lighting: MPEG_lights_punctual is read in both of its shapes",
@@ -3521,17 +3493,17 @@
             {
               "name": "rt-xr/development",
               "default": true,
-              "last_commit": "2026-12-15",
-              "last_work_commit": "2026-12-15"
-            },
-            {
-              "name": "fix/headset-floor-placement",
-              "default": false,
-              "last_commit": "2026-12-15",
-              "last_work_commit": "2026-12-15"
+              "last_commit": "2026-12-16",
+              "last_work_commit": "2026-12-16"
             },
             {
               "name": "fix/lights-texture-based-environment",
+              "default": false,
+              "last_commit": "2026-12-16",
+              "last_work_commit": "2026-12-16"
+            },
+            {
+              "name": "fix/headset-floor-placement",
               "default": false,
               "last_commit": "2026-12-15",
               "last_work_commit": "2026-12-15"
@@ -3758,16 +3730,6 @@
               "labels": []
             },
             {
-              "number": 32,
-              "title": "Timed metadata tracks (mett) are not decoded",
-              "url": "https://github.com/5G-MAG/rt-xr-maf-native/issues/32",
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-12",
-              "labels": [
-                "enhancement"
-              ]
-            },
-            {
               "number": 31,
               "title": "Timing and view information are stored and never used",
               "url": "https://github.com/5G-MAG/rt-xr-maf-native/issues/31",
@@ -3785,16 +3747,6 @@
               "created_at": "2026-10-12",
               "labels": [
                 "enhancement"
-              ]
-            },
-            {
-              "number": 29,
-              "title": "The audio decoder writes the accessor header into the frame data although the Buffer API is used; video frames carry no header",
-              "url": "https://github.com/5G-MAG/rt-xr-maf-native/issues/29",
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-12",
-              "labels": [
-                "bug"
               ]
             },
             {
@@ -3947,16 +3899,6 @@
           "latest_release": "2026-12-07",
           "pulls": [
             {
-              "number": 177,
-              "title": "app: a scene lit by MPEG_lights_texture_based keeps its environment and shows its sky",
-              "url": "https://github.com/5G-MAG/rt-xr-unity-player/pull/177",
-              "draft": false,
-              "author": "nlsdvl",
-              "created_at": "2026-12-15",
-              "updated_at": "2026-12-15",
-              "base": "development"
-            },
-            {
               "number": 162,
               "title": "docs: extension status lists the new reference content and the animation timing gaps",
               "url": "https://github.com/5G-MAG/rt-xr-unity-player/pull/162",
@@ -3985,32 +3927,6 @@
               "labels": []
             },
             {
-              "number": 174,
-              "title": "rt-xr-gITFast: after a scene update, VirtualSceneGraph and the interactivity keep the loaded scene",
-              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/174",
-              "author": "nlsdvl",
-              "created_at": "2026-12-14",
-              "labels": [
-                "bug"
-              ]
-            },
-            {
-              "number": 170,
-              "title": "Quest: choose where a floor or plane scene goes with a controller",
-              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/170",
-              "author": "jordijoangimenez",
-              "created_at": "2026-12-12",
-              "labels": []
-            },
-            {
-              "number": 169,
-              "title": "Quest docs: running without wearing the headset and updating over an older install fail as written",
-              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/169",
-              "author": "jordijoangimenez",
-              "created_at": "2026-12-12",
-              "labels": []
-            },
-            {
               "number": 168,
               "title": "Quest: bare hands cannot be used, only controllers",
               "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/168",
@@ -4022,22 +3938,6 @@
               "number": 167,
               "title": "Quest: TV/scene.gltf plays but the viewer stands inside a 700 m model and the video is 400 m away",
               "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/167",
-              "author": "jordijoangimenez",
-              "created_at": "2026-12-12",
-              "labels": []
-            },
-            {
-              "number": 166,
-              "title": "Quest: Restart on the scene panel reopens the scene as a flat preview",
-              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/166",
-              "author": "jordijoangimenez",
-              "created_at": "2026-12-12",
-              "labels": []
-            },
-            {
-              "number": 163,
-              "title": "MEDIA_PLAY after MEDIA_PAUSE: the video does not play again",
-              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/163",
               "author": "jordijoangimenez",
               "created_at": "2026-12-12",
               "labels": []
@@ -4283,16 +4183,6 @@
               ]
             },
             {
-              "number": 103,
-              "title": "[rt-xr-gITFast] Scene-level proximity trigger overwrites its reference node with the camera",
-              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/103",
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-12",
-              "labels": [
-                "bug"
-              ]
-            },
-            {
               "number": 93,
               "title": "Update reference content to use KHR_material_unlit along video textures",
               "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/93",
@@ -4420,6 +4310,12 @@
             },
             {
               "name": "fix/quest-hands-hint-and-docs",
+              "default": false,
+              "last_commit": "2026-12-16",
+              "last_work_commit": "2026-12-16"
+            },
+            {
+              "name": "update/gltfast-scene-dynamic-lights",
               "default": false,
               "last_commit": "2026-12-16",
               "last_work_commit": "2026-12-16"

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "rule": "No release: Under Development. A release, and a non-housekeeping commit on development, a release, or an open pull request updated in the last 365 days: Actively Maintained. Otherwise Stable.",
   "repos": {
     "6G-Testbed": {
@@ -401,8 +401,8 @@
     "rt-xr-gITFast": {
       "status": "Under Development",
       "latest_release": null,
-      "last_work_commit": "2026-12-15",
-      "open_pulls_last_year": 4
+      "last_work_commit": "2026-12-16",
+      "open_pulls_last_year": 2
     },
     "rt-xr-maf-native": {
       "status": "Actively Maintained",
@@ -414,7 +414,7 @@
       "status": "Actively Maintained",
       "latest_release": "2026-12-07",
       "last_work_commit": "2026-12-16",
-      "open_pulls_last_year": 2
+      "open_pulls_last_year": 1
     },
     "srsRAN": {
       "status": "Under Development",

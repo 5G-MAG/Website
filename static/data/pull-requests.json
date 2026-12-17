@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 10:22 UTC",
+  "updated_at": "2026-12-17 03:37 UTC",
   "projects": [
     {
       "name": "5G Media Streaming (5GMS)",
@@ -301,19 +301,6 @@
       "tagline": "Composing, positioning, and temporally synchronising dynamic 3D visual and audio objects for XR",
       "pulls": [
         {
-          "repo": "rt-xr-unity-player",
-          "branch": null,
-          "number": 177,
-          "title": "app: a scene lit by MPEG_lights_texture_based keeps its environment and shows its sky",
-          "url": "https://github.com/5G-MAG/rt-xr-unity-player/pull/177",
-          "draft": false,
-          "author_login": "nlsdvl",
-          "author_avatar": "https://avatars.githubusercontent.com/u/2748737?v=4",
-          "created_at": "2026-12-15",
-          "last_comment_by": null,
-          "last_comment_date": null
-        },
-        {
           "repo": "rt-xr-content",
           "branch": null,
           "number": 62,
@@ -327,38 +314,12 @@
           "last_comment_date": null
         },
         {
-          "repo": "rt-xr-gITFast",
-          "branch": null,
-          "number": 28,
-          "title": "lighting: MPEG_lights_texture_based reflects its specular image, and applies its intensity once",
-          "url": "https://github.com/5G-MAG/rt-xr-gITFast/pull/28",
-          "draft": false,
-          "author_login": "nlsdvl",
-          "author_avatar": "https://avatars.githubusercontent.com/u/2748737?v=4",
-          "created_at": "2026-12-15",
-          "last_comment_by": null,
-          "last_comment_date": null
-        },
-        {
           "repo": "rt-xr-content",
           "branch": null,
           "number": 61,
           "title": "scene_dynamic: MPEG_scene_dynamic reference scenes, with interactivity across updates, and the sceneDynamic binding in gltf-mpeg-media",
           "url": "https://github.com/5G-MAG/rt-xr-content/pull/61",
           "draft": true,
-          "author_login": "nlsdvl",
-          "author_avatar": "https://avatars.githubusercontent.com/u/2748737?v=4",
-          "created_at": "2026-12-14",
-          "last_comment_by": null,
-          "last_comment_date": null
-        },
-        {
-          "repo": "rt-xr-gITFast",
-          "branch": null,
-          "number": 27,
-          "title": "scene dynamic: VirtualSceneGraph and the interactivity follow the scene updates",
-          "url": "https://github.com/5G-MAG/rt-xr-gITFast/pull/27",
-          "draft": false,
           "author_login": "nlsdvl",
           "author_avatar": "https://avatars.githubusercontent.com/u/2748737?v=4",
           "created_at": "2026-12-14",
