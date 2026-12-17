@@ -30,13 +30,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           token: ${{ secrets.SYNC_TOKEN }}
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
-          node-version: 20
+          node-version: 24
 
       # Stops without writing when a check fails: unknown project label, a missing or wrong Status, more than 8 entries in
       # a column, a headline over 160 characters, a duplicate, an empty board, an emptied project, or a drop below 80 per
