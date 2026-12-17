@@ -64,7 +64,7 @@ export const TOPIC_BASKETS = BASKETS;
 // Each area's own page (Solutions in the top bar): what you can build there and the projects behind it.
 export const BASKET_PAGE = {
   'content-delivery': '/content-delivery-and-streaming',
-  'rtc': '/real-time-communications',
+  'rtc': '/conversational-services',
   'broadcast-multicast': '/broadcast-and-multicast',
   'ntn': '/non-terrestrial-networks',
   'immersive-media': '/immersive-media',

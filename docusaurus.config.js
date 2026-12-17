@@ -127,6 +127,8 @@ const config = {
       '@docusaurus/plugin-client-redirects',
       {
         redirects: [
+          // The Real-Time Communications area became Conversational Services (2026-12-17).
+          { from: '/real-time-communications', to: '/conversational-services' },
           // The ROUTE and CMMF pages moved out of the "More" folder to sit beside FLUTE, one page per technology.
           { from: '/tech/content-delivery/more/route', to: '/tech/content-delivery/route' },
           { from: '/tech/content-delivery/more/cmmf', to: '/tech/content-delivery/cmmf' },
