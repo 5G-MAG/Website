@@ -27,3 +27,16 @@ export const GENERAL_DECKS = [
     pages: DECK_PAGES['/docs/Projects.pdf'],
   },
 ];
+
+// Special decks for an occasion, shown above the general decks on /decks: the PDF and, where it plays as a deck (doors
+// that open, transitions), the PowerPoint file. The Christmas deck is the Projects Deck behind an advent calendar cover.
+export const SPECIAL_DECKS = [
+  {
+    id: 'seasons-greetings-2026',
+    title: "Season's Greetings 2026",
+    file: '/docs/Seasons_Greetings_2026.pdf',
+    pptx: '/docs/Seasons_Greetings_2026.pptx',
+    cover: '/assets/images/projects/seasons-greetings-2026-deck-cover.jpg',
+    pages: DECK_PAGES['/docs/Seasons_Greetings_2026.pdf'],
+  },
+];

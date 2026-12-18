@@ -5,7 +5,7 @@ import Link from '@docusaurus/Link';
 import JoinTheEffort from '@site/src/components/JoinTheEffort';
 import { BASKETS, ALL_PROJECTS } from '@site/src/data/baskets';
 import { PROJECT_DECKS } from '@site/src/data/projectDecks';
-import { GENERAL_DECKS } from '@site/src/data/generalDecks';
+import { GENERAL_DECKS, SPECIAL_DECKS } from '@site/src/data/generalDecks';
 import deckStyles from './styles.module.css';
 
 const ICON = (
@@ -20,8 +20,9 @@ const ICON = (
 
 // A deck: the cover of its first slide, its title, its length, and where to get it. The page is built from the deck data
 // (src/data/projectDecks.js, src/data/generalDecks.js) and the taxonomy, so a deck added there appears here.
-function DeckTile({ cover, title, pages, file, page, pageLabel }) {
+function DeckTile({ cover, title, pages, file, pptx, page, pageLabel }) {
   const pdf = useBaseUrl(file);
+  const ppt = useBaseUrl(pptx || file);
   const img = useBaseUrl(cover);
   return (
     <article className={deckStyles.tile}>
@@ -33,6 +34,7 @@ function DeckTile({ cover, title, pages, file, page, pageLabel }) {
         <span>{pages} slides</span>
         <span className={deckStyles.actions}>
           <a href={pdf} target="_blank" rel="noreferrer">Download (PDF)</a>
+          {pptx && <a href={ppt} download>Download (PowerPoint)</a>}
           {page && <Link to={page}>{pageLabel || 'Project page'}</Link>}
         </span>
       </div>
@@ -82,6 +84,13 @@ export default function Decks() {
             </div>
 
             <p>Learn more about our work with the following slides.</p>
+
+            <h2>Season&apos;s Greetings</h2>
+            <div className={deckStyles.grid}>
+              {SPECIAL_DECKS.map((d) => (
+                <DeckTile key={d.id} cover={d.cover} title={d.title} pages={d.pages} file={d.file} pptx={d.pptx} />
+              ))}
+            </div>
 
             <h2>About us, the Software Accelerator and our projects</h2>
             <div className={deckStyles.grid}>
