@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "repos": {
     "6G-Testbed": {
       "description": "6G AI Traffic Characterization Testbed",
@@ -1059,6 +1059,11 @@
     {
       "name": "ProjectTrackers",
       "description": "Implementation boards of the 5G-MAG projects: features and tasks derived from the 3GPP specifications, moved forward by agents and people. Roadmaps stay in 5G-MAG/Roadmaps.",
+      "private": false
+    },
+    {
+      "name": "Roadmaps",
+      "description": "Roadmap entries of the 5G-MAG projects, shown on the project pages of the 5G-MAG website.",
       "private": false
     },
     {
