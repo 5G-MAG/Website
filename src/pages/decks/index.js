@@ -20,9 +20,8 @@ const ICON = (
 
 // A deck: the cover of its first slide, its title, its length, and where to get it. The page is built from the deck data
 // (src/data/projectDecks.js, src/data/generalDecks.js) and the taxonomy, so a deck added there appears here.
-function DeckTile({ cover, title, pages, file, pptx, page, pageLabel }) {
+function DeckTile({ cover, title, pages, file, page, pageLabel }) {
   const pdf = useBaseUrl(file);
-  const ppt = useBaseUrl(pptx || file);
   const img = useBaseUrl(cover);
   return (
     <article className={deckStyles.tile}>
@@ -34,7 +33,6 @@ function DeckTile({ cover, title, pages, file, pptx, page, pageLabel }) {
         <span>{pages} slides</span>
         <span className={deckStyles.actions}>
           <a href={pdf} target="_blank" rel="noreferrer">Download (PDF)</a>
-          {pptx && <a href={ppt} download>Download (PowerPoint)</a>}
           {page && <Link to={page}>{pageLabel || 'Project page'}</Link>}
         </span>
       </div>
@@ -88,7 +86,7 @@ export default function Decks() {
             <h2>Season&apos;s Greetings</h2>
             <div className={deckStyles.grid}>
               {SPECIAL_DECKS.map((d) => (
-                <DeckTile key={d.id} cover={d.cover} title={d.title} pages={d.pages} file={d.file} pptx={d.pptx} />
+                <DeckTile key={d.id} cover={d.cover} title={d.title} pages={d.pages} file={d.file} />
               ))}
             </div>
 
