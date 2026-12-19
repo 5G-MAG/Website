@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 02:51 UTC",
+  "updated_at": "2026-12-19 02:47 UTC",
   "projects": [
     {
       "name": "5G Media Streaming (5GMS)",
@@ -450,6 +450,45 @@
       "doc_url": "/reference-tools/5g-mbs/",
       "tagline": "Multicast and Broadcast delivery for 5G-NR-based terrestrial and non-terrestrial networks",
       "pulls": [
+        {
+          "repo": "rt-mbs-examples",
+          "branch": null,
+          "number": 51,
+          "title": "Guide and tests of the Rel-18 MBS functions of the core, gNB and UE",
+          "url": "https://github.com/5G-MAG/rt-mbs-examples/pull/51",
+          "draft": false,
+          "author_login": "jsroldan",
+          "author_avatar": "https://avatars.githubusercontent.com/u/93767149?v=4",
+          "created_at": "2026-12-18",
+          "last_comment_by": null,
+          "last_comment_date": null
+        },
+        {
+          "repo": "srsRAN_4G_mbs",
+          "branch": null,
+          "number": 20,
+          "title": "5G MBS broadcast and multicast, Rel-18",
+          "url": "https://github.com/5G-MAG/srsRAN_4G_mbs/pull/20",
+          "draft": false,
+          "author_login": "jsroldan",
+          "author_avatar": "https://avatars.githubusercontent.com/u/93767149?v=4",
+          "created_at": "2026-12-18",
+          "last_comment_by": null,
+          "last_comment_date": null
+        },
+        {
+          "repo": "ocudu",
+          "branch": null,
+          "number": 25,
+          "title": "5G MBS broadcast and multicast, Rel-18",
+          "url": "https://github.com/5G-MAG/ocudu/pull/25",
+          "draft": false,
+          "author_login": "jsroldan",
+          "author_avatar": "https://avatars.githubusercontent.com/u/93767149?v=4",
+          "created_at": "2026-12-18",
+          "last_comment_by": null,
+          "last_comment_date": null
+        },
         {
           "repo": "rt-mbs-transport-function",
           "branch": null,

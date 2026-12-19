@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 02:51 UTC",
+  "updated_at": "2026-12-19 02:48 UTC",
   "projects": [
     {
       "name": "5G Media Streaming (5GMS)",
@@ -3895,7 +3895,7 @@
           "description": "XR Unity Player",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-16",
+          "pushed_at": "2026-12-18",
           "latest_release": "2026-12-07",
           "pulls": [
             {
@@ -4293,8 +4293,8 @@
             {
               "name": "development",
               "default": false,
-              "last_commit": "2026-12-16",
-              "last_work_commit": "2026-12-16"
+              "last_commit": "2026-12-18",
+              "last_work_commit": "2026-12-18"
             },
             {
               "name": "fix/headset-floor-facing",
@@ -4424,7 +4424,7 @@
           "description": "Tool to validate glTF assets.",
           "auxiliary": true,
           "private": false,
-          "pushed_at": "2026-12-17",
+          "pushed_at": "2026-12-18",
           "latest_release": null,
           "pulls": [
             {
@@ -4514,8 +4514,8 @@
             {
               "name": "feature/scene-validator-extensions",
               "default": false,
-              "last_commit": "2026-12-17",
-              "last_work_commit": "2026-12-17"
+              "last_commit": "2026-12-18",
+              "last_work_commit": "2026-12-18"
             },
             {
               "name": "feature/scene-validator",
@@ -4543,9 +4543,19 @@
           "description": "5G-MAG's fork of Open5GS",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-11",
+          "pushed_at": "2026-12-18",
           "latest_release": "2026-12-07",
           "pulls": [
+            {
+              "number": 67,
+              "title": "5G MBS broadcast and multicast, Rel-19",
+              "url": "https://github.com/5G-MAG/open5gs/pull/67",
+              "draft": false,
+              "author": "jsroldan",
+              "created_at": "2026-12-18",
+              "updated_at": "2026-12-18",
+              "base": "feature/mbs-multicast"
+            },
             {
               "number": 65,
               "title": "MB-SMF: release of the shared delivery, multicast handover, MB-UPF forwarding on deactivation by the AF",
@@ -4801,6 +4811,12 @@
               "default": true,
               "last_commit": "2025-08-13",
               "last_work_commit": "2025-08-13"
+            },
+            {
+              "name": "5mbs-development-jsr",
+              "default": false,
+              "last_commit": "2026-12-18",
+              "last_work_commit": "2026-12-18"
             },
             {
               "name": "feature/mbs-multicast-distribution-release",
@@ -5456,9 +5472,20 @@
           "description": "MBS Tools and Examples",
           "auxiliary": true,
           "private": false,
-          "pushed_at": "2026-12-11",
+          "pushed_at": "2026-12-18",
           "latest_release": "2026-12-07",
-          "pulls": [],
+          "pulls": [
+            {
+              "number": 51,
+              "title": "Guide and tests of the Rel-18 MBS functions of the core, gNB and UE",
+              "url": "https://github.com/5G-MAG/rt-mbs-examples/pull/51",
+              "draft": false,
+              "author": "jsroldan",
+              "created_at": "2026-12-18",
+              "updated_at": "2026-12-18",
+              "base": "main"
+            }
+          ],
           "issues": [
             {
               "number": 38,
@@ -5491,6 +5518,12 @@
               "default": true,
               "last_commit": "2026-12-08",
               "last_work_commit": "2026-12-08"
+            },
+            {
+              "name": "feature/mbs-rel18-tests-jsr",
+              "default": false,
+              "last_commit": "2026-12-18",
+              "last_work_commit": "2026-12-18"
             },
             {
               "name": "feature/mbs-broadcast-rel19",
@@ -6805,9 +6838,19 @@
           "description": "5G-MAG's fork of Open5GS",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-11",
+          "pushed_at": "2026-12-18",
           "latest_release": "2026-12-07",
           "pulls": [
+            {
+              "number": 67,
+              "title": "5G MBS broadcast and multicast, Rel-19",
+              "url": "https://github.com/5G-MAG/open5gs/pull/67",
+              "draft": false,
+              "author": "jsroldan",
+              "created_at": "2026-12-18",
+              "updated_at": "2026-12-18",
+              "base": "feature/mbs-multicast"
+            },
             {
               "number": 65,
               "title": "MB-SMF: release of the shared delivery, multicast handover, MB-UPF forwarding on deactivation by the AF",
@@ -7063,6 +7106,12 @@
               "default": true,
               "last_commit": "2025-08-13",
               "last_work_commit": "2025-08-13"
+            },
+            {
+              "name": "5mbs-development-jsr",
+              "default": false,
+              "last_commit": "2026-12-18",
+              "last_work_commit": "2026-12-18"
             },
             {
               "name": "feature/mbs-multicast-distribution-release",
