@@ -30,11 +30,14 @@ This guide covers compiling the XR player sample Unity project for Android and c
 ## Prerequisites
 
 - [adb](https://developer.android.com/tools/adb) installed on the machine, and an Android device with [developer options and USB debugging](https://developer.android.com/studio/debug/dev-options#enable) enabled and connected.
-- **Unity 3D 2022.3.34f1** with both the Android and iOS support modules installed (Android API 28 and NDK 27.2.12479018 are used).
-- [git LFS](https://git-lfs.com/) (required to clone the `rt-xr-content` test content).
-- The native build tools used to compile the MAF library and media pipelines: Meson (the build system) and SWIG (used to generate the C# bindings). See the build steps below for how they are invoked.
+- **Unity 6000.3.23f1**, installed through Unity Hub with the *Android Build Support* module and its *OpenJDK* and *Android SDK & NDK Tools* sub-modules, and an active Unity licence.
+- The Android NDK 27.2.12479018 (the one of Unity's Android module works) to build the native libraries.
+- [Docker](https://docs.docker.com/engine/install/) to build FFmpeg with the container of rt-common-shared, or the Android NDK and `make` to run its build script directly.
+- [Meson](https://mesonbuild.com/) to build the MAF library and media pipelines (rt-xr-maf-native can install it in a Python virtual environment). The C# bindings are committed in rt-xr-maf-native: SWIG is not needed.
+- [git LFS](https://git-lfs.com/) (required to clone the `rt-xr-content` test content) and Python 3 for its helper script.
+- The [Steam Audio](https://github.com/ValveSoftware/steam-audio/releases) Unity package for spatial audio (optional: without it audio plays without spatialisation).
 
-This guide assumes a Windows environment with a git-bash terminal (eg. to run shell scripts); the same instructions apply to other platforms.
+The commands are for a bash shell: Linux, macOS, or git-bash / WSL on Windows.
 
 The tutorial covers the following steps:
 
@@ -84,6 +87,8 @@ This step builds `libmaf` (the C++ Media Access Function library used by the pla
 
 Clone [rt-common-shared](https://github.com/5G-MAG/rt-common-shared) as a sibling directory to `rt-xr-maf-native`, then follow [these instructions](https://github.com/5G-MAG/rt-common-shared/tree/main/avcodec-build) to compile the avpipeline dependencies. The avcodec-build produces the FFmpeg libraries that the copy commands below move into the project; if it has not been run, those `cp` commands will fail because the source files do not exist.
 
+Build FFmpeg with libxml2, as the avcodec-build README describes (the container does it): without libxml2 FFmpeg has no DASH demuxer, and scenes whose media point at a DASH manifest (`.mpd`) do not play.
+
 Copy the generated libraries into the avpipeline subproject:
 
 ```bash
@@ -92,13 +97,13 @@ cp ./rt-common-shared/avcodec-build/build/ffmpeg/aarch64/lib/*.so ./rt-xr-maf-na
 
 cp -r ./rt-common-shared/avcodec-build/build/ffmpeg/aarch64/include ./rt-xr-maf-native/subprojects/avpipeline/external/avcodec/android/arm64-v8a/include/
 
-cp ./rt-common-shared/avcodec-build/build/ffmpeg/aarch64/LICENSE ./rt-xr-maf-native/subprojects/avpipeline/external/avcodec/android/arm64-v8a/LICENSE
+cp ./rt-common-shared/avcodec-build/build/ffmpeg/aarch64/LICENSE* ./rt-xr-maf-native/subprojects/avpipeline/external/avcodec/android/arm64-v8a/
 ```
 
 #### Configure cross compilation configuration
 
-- Download and install the Android NDK. The next steps assume a Windows x86_64 environment with the Android NDK _27.2.12479018_ installed in `C:\Users\<your_user_name>\AppData\Local\Android\Sdk\ndk`.
-- Locate the `./rt-xr-maf-native/crossfile/android-arm64-v8a` and modify it to point to your local NDK installation, for instance:
+- Download and install the Android NDK _27.2.12479018_.
+- Copy `./rt-xr-maf-native/crossfile/android-arm64-v8a` to `./rt-xr-maf-native/crossfile/android-arm64-v8a.local` (Git ignores it) and change the paths to your NDK. On Windows, for instance:
 
 ```ini
 [binaries]
@@ -110,6 +115,27 @@ cpp_ld = ['C:\Users\<your_user_name>\AppData\Local\Android\Sdk\ndk\27.2.12479018
 strip = ['C:\Users\<your_user_name>\AppData\Local\Android\Sdk\ndk\27.2.12479018\toolchains\llvm\prebuilt\windows-x86_64\bin\llvm-strip']
 ```
 
+On Linux or macOS the tools have no `.cmd` suffix and live under `prebuilt/linux-x86_64/bin` or `prebuilt/darwin-x86_64/bin`, for instance:
+
+```ini
+[constants]
+ndk = '/path/to/ndk/27.2.12479018/toolchains/llvm/prebuilt/linux-x86_64/bin/'
+
+[binaries]
+ar = ndk + 'llvm-ar'
+c = ndk + 'aarch64-linux-android28-clang'
+cpp = ndk + 'aarch64-linux-android28-clang++'
+c_ld = ndk + 'ld.lld'
+cpp_ld = ndk + 'ld.lld'
+strip = ndk + 'llvm-strip'
+
+[host_machine]
+system = 'android'
+cpu_family = 'aarch64'
+cpu = 'armv8'
+endian = 'little'
+```
+
 #### Configure and compile the MAF library and media pipeline plugins
 
 - `libmaf` and C# bindings are enabled by default.
@@ -117,7 +143,13 @@ strip = ['C:\Users\<your_user_name>\AppData\Local\Android\Sdk\ndk\27.2.12479018\
 
 ```bash
 cd rt-xr-maf-native
-meson setup --wipe -Davpipeline=true -Davpipeline:avcodec_dir=external/avcodec/android/arm64-v8a build/android/arm64-v8a --cross-file crossfile/android-arm64-v8a
+scripts/build_android.sh
+```
+
+The script uses `crossfile/android-arm64-v8a.local` when it exists, builds into `build/android/arm64-v8a` and records the commit it built from. The same with meson directly:
+
+```bash
+meson setup --wipe -Davpipeline=true -Davpipeline:avcodec_dir=external/avcodec/android/arm64-v8a build/android/arm64-v8a --cross-file crossfile/android-arm64-v8a.local
 meson compile -C build/android/arm64-v8a
 ```
 
@@ -126,19 +158,21 @@ meson compile -C build/android/arm64-v8a
 Assuming _rt-xr-unity-player_ repository has been cloned in a sibling directory `../rt-xr-unity-player`, run the following commands with the correct path that applies to your installation:
 
 ```bash
-export ANDROID_NDK_HOME='/c/Users/<your_user_name>/AppData/Local/Android/Sdk/ndk/27.2.12479018'
+export ANDROID_NDK_HOME=/path/to/ndk/27.2.12479018     # on Windows (git-bash): /c/Users/<your_user_name>/AppData/Local/Android/Sdk/ndk/27.2.12479018
 cd rt-xr-maf-native
 scripts/install_android.sh ../rt-xr-unity-player/Packages/rt.xr.maf
 ```
+
+The script stops with an error, before it changes anything, when the libraries are not built or the NDK is not found.
 
 The script copies the following:
 
 - all _compiled libraries_ from `rt-xr-maf-native/build/android/arm64-v8a/` to `rt-xr-unity-player/Packages/rt.xr.maf/bin/android/arm64/`
 - _C# bindings_ source code from `rt-xr-maf-native/subprojects/maf_csharp/swig/` to `rt-xr-unity-player/Packages/rt.xr.maf/maf/swig/`
-- _avpipeline_ dependencies from `rt-xr-maf-native/subprojects/avpipeline/external/avcodec/android/arm64-v8a/lib/` to `rt-xr-unity-player/Packages/rt.xr.maf/dependencies/ffmpeg/7.1/android/arm64` along with the related LICENSE
+- _avpipeline_ dependencies from `rt-xr-maf-native/subprojects/avpipeline/external/avcodec/android/arm64-v8a/lib/` to `rt-xr-unity-player/Packages/rt.xr.maf/dependencies/ffmpeg/7.1/android/arm64` along with the related LICENSE files
 - _libc++_ from `$ANDROID_NDK_HOME/toolchains/llvm/prebuilt/$ANDROID_NDK_HOSTNAME/sysroot/usr/lib/aarch64-linux-android/libc++_shared.so` to `rt-xr-unity-player/Packages/rt.xr.maf/dependencies/libc++/android/arm64`
 
-Make sure all the *.so libraries are configured properly in the Unity Editor.
+The import settings of the libraries (platform, CPU and load on startup) are set by the project itself, from the folder each library is in (`Packages/rt.xr.maf/Editor/NativeLibraryImport.cs`), when Unity imports them: there is nothing to configure. To check, select a library in the Unity Editor.
 
 <img loading="lazy" src={useBaseUrl('/assets/images/xr/unity-configure-shared-libraries.png')} alt="Configure shared libraries in Unity project" style={{width: '80%'}}/>
 
@@ -147,25 +181,31 @@ For each library, in the inspector panel:
 - _Android_ platform must be checked
 - _arm64_ must be selected
 
-The configuration is stored in Unity's *.meta sidecar files and are tracked in the Unity repository. Unity removes the *.meta files if the resource they reference is not found when opening a project.
+Git does not track the `.meta` files of the libraries: Unity creates them, and the project sets their import settings as above.
+
+### Install the spatial audio SDK
+
+Follow the [audio spatializer documentation](https://github.com/5G-MAG/rt-xr-unity-player/blob/main/docs/audio-spatializer.md) of the player to import Steam Audio and create its settings (*Steam Audio > Settings* in the Unity Editor).
 
 ## Step 3: Build and run the Unity project
 
-Open the `rt-xr-unity-player` directory as an existing project from Unity Hub.
+**From the command line** (Unity Editor closed):
 
-<img loading="lazy" src={useBaseUrl('/assets/images/xr/unity-build-player.png')} alt="Build the Unity project for Android" style={{width: '80%'}}/>
+```bash
+cd rt-xr-unity-player
+tools/build-android.sh --run
+```
 
-Then in the Unity Editor:
+The script builds `Build/phone/rt-xr-unity-player.apk`, installs it on the connected device and starts it. It explains in plain words when Unity has no licence or no Android SDK. An app built on another computer is signed with another key and cannot be updated: uninstall it first with `adb uninstall com.fivegmag.rtxrplayer` (this also deletes the content pushed to it).
 
-1. Locate the `File > Build Settings` menu
-2. Make sure that Android is the selected platform, Switch Platform if needed
-3. Ensure that `XRScene` is the default scene.
-4. Select the device on which the application will be installed.
-5. Hit `Build and Run` to compile the project and install it on the mobile device
+**From the Unity Editor:** open the `rt-xr-unity-player` directory as an existing project from Unity Hub, and make Android the active platform (*File > Build Profiles*, or open the project with `-buildTarget Android`). Then:
+
+1. In the *XR Scene Player* menu, choose *Android Phone (ARCore)*. It sets the XR loader and puts the `XRScenePlayer` scene alone in the build.
+2. *File > Build And Run* installs and starts the app on the connected device.
 
 ## Step 4: Configure the XR player sample application
 
-Configure the application after it has been installed (Step 3): the content is pushed into the application's private storage (`Android/data/com.fivegmag.rtxrplayer/...`), which is created when the app is first installed. If a push fails because the directory does not exist, install the application first and then push the content.
+Configure the application after it has been installed and started once (Step 3): the content is pushed into the application's private storage (`Android/data/com.fivegmag.rtxrplayer/files`), which Android creates when the app starts.
 
 <a class="repo-card repo-card--inline" href="https://github.com/5G-MAG/rt-xr-content">
 <span class="repo-card__name"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.833.092-.647.35-1.088.636-1.338-2.221-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z" /></svg>rt-xr-content</span>
@@ -176,26 +216,24 @@ Clone the `rt-xr-content` repository. This **requires [git LFS](https://git-lfs.
 
 ```bash
 git clone https://github.com/5G-MAG/rt-xr-content.git
-```
-
-Push glTF content to the smartphone:
-
-```bash
 cd rt-xr-content
-adb push ./awards /storage/emulated/0/Android/data/com.fivegmag.rtxrplayer/files/awards
+python3 -m venv .venv
+source .venv/bin/activate
+pip install click
 ```
 
-Create a file named _'Paths'_ listing glTF documents to be exposed in the player, one per line. The Android player reads this file at startup to build the menu of scenes offered to the user:
-
-```
-/storage/emulated/0/Android/data/com.fivegmag.rtxrplayer/files/awards/awards.gltf
-/storage/emulated/0/Android/data/com.fivegmag.rtxrplayer/files/awards/awards_floor_anchoring.gltf
-```
-
-Upload the _'Paths'_ file to the Android device:
+Push glTF content to the smartphone with the helper script of rt-xr-content, then write and push the _'Paths'_ file. The player reads this file at startup to build the menu of scenes offered to the user:
 
 ```bash
-adb push ./Paths /storage/emulated/0/Android/data/com.fivegmag.rtxrplayer/files/Paths
+./rtxrcontent.py push awards ar-video-plane
+./rtxrcontent.py config awards ar-video-plane
+```
+
+The script sends each folder as one archive and unpacks it on the phone: a plain `adb push ./awards ...` fails on some phones (`secure_mkdirs failed`). The _'Paths'_ file lists one glTF document per line, relative to the file, for example:
+
+```
+awards/awards.gltf
+awards/awards_floor_anchoring.gltf
 ```
 
 ## Step 5: Launch the player
