@@ -1,11 +1,76 @@
 {
-  "updated_at": "2026-12-21 02:48 UTC",
+  "updated_at": "2026-12-22 04:29 UTC",
   "projects": [
     {
       "name": "5G Media Streaming (5GMS)",
       "doc_url": "/reference-tools/5gms/",
       "tagline": "Driving collaboration between mobile networks and media applications",
       "pulls": [
+        {
+          "repo": "rt-5gms-application-function",
+          "branch": null,
+          "number": 209,
+          "title": "Send certificates and Content Hosting Configurations to every configured Application Server",
+          "url": "https://github.com/5G-MAG/rt-5gms-application-function/pull/209",
+          "draft": true,
+          "author_login": "jordijoangimenez",
+          "author_avatar": "https://avatars.githubusercontent.com/u/87380947?v=4",
+          "created_at": "2026-12-21",
+          "last_comment_by": null,
+          "last_comment_date": null
+        },
+        {
+          "repo": "rt-5gms-application-function",
+          "branch": null,
+          "number": 208,
+          "title": "fix(M1): do not crash updating a Content Hosting Configuration while an Application Server is unreachable",
+          "url": "https://github.com/5G-MAG/rt-5gms-application-function/pull/208",
+          "draft": true,
+          "author_login": "jordijoangimenez",
+          "author_avatar": "https://avatars.githubusercontent.com/u/87380947?v=4",
+          "created_at": "2026-12-21",
+          "last_comment_by": null,
+          "last_comment_date": null
+        },
+        {
+          "repo": "rt-5gms-application-function",
+          "branch": null,
+          "number": 207,
+          "title": "Certificate requests: keep all domain names, emit IP SANs and return 500 when certmgr fails",
+          "url": "https://github.com/5G-MAG/rt-5gms-application-function/pull/207",
+          "draft": true,
+          "author_login": "jordijoangimenez",
+          "author_avatar": "https://avatars.githubusercontent.com/u/87380947?v=4",
+          "created_at": "2026-12-21",
+          "last_comment_by": null,
+          "last_comment_date": null
+        },
+        {
+          "repo": "rt-5gms-application-function",
+          "branch": null,
+          "number": 206,
+          "title": "fix(M1): stop a cache purge crashing the AF or answering 500",
+          "url": "https://github.com/5G-MAG/rt-5gms-application-function/pull/206",
+          "draft": true,
+          "author_login": "jordijoangimenez",
+          "author_avatar": "https://avatars.githubusercontent.com/u/87380947?v=4",
+          "created_at": "2026-12-21",
+          "last_comment_by": null,
+          "last_comment_date": null
+        },
+        {
+          "repo": "rt-5gms-application-server",
+          "branch": null,
+          "number": 114,
+          "title": "Enable HTTP/2 on TLS server blocks and drop the port from domain name aliases in server_name",
+          "url": "https://github.com/5G-MAG/rt-5gms-application-server/pull/114",
+          "draft": true,
+          "author_login": "jordijoangimenez",
+          "author_avatar": "https://avatars.githubusercontent.com/u/87380947?v=4",
+          "created_at": "2026-12-21",
+          "last_comment_by": null,
+          "last_comment_date": null
+        },
         {
           "repo": "rt-5gms-application",
           "branch": null,
@@ -300,6 +365,19 @@
       "doc_url": "/reference-tools/xr/",
       "tagline": "Composing, positioning, and temporally synchronising dynamic 3D visual and audio objects for XR",
       "pulls": [
+        {
+          "repo": "rt-xr-content",
+          "branch": null,
+          "number": 69,
+          "title": "Fix glTF-Validator errors in the furnitures and UseCase_03 scenes",
+          "url": "https://github.com/5G-MAG/rt-xr-content/pull/69",
+          "draft": false,
+          "author_login": "nlsdvl",
+          "author_avatar": "https://avatars.githubusercontent.com/u/2748737?v=4",
+          "created_at": "2026-12-21",
+          "last_comment_by": null,
+          "last_comment_date": null
+        },
         {
           "repo": "rt-xr-content",
           "branch": null,

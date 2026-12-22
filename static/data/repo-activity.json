@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 02:48 UTC",
+  "updated_at": "2026-12-22 04:29 UTC",
   "projects": [
     {
       "name": "5G Media Streaming (5GMS)",
@@ -195,9 +195,50 @@
           "description": "5GMS Application Function (AF)",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-10-22",
+          "pushed_at": "2026-12-21",
           "latest_release": "2026-08-03",
-          "pulls": [],
+          "pulls": [
+            {
+              "number": 209,
+              "title": "Send certificates and Content Hosting Configurations to every configured Application Server",
+              "url": "https://github.com/5G-MAG/rt-5gms-application-function/pull/209",
+              "draft": true,
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-21",
+              "updated_at": "2026-12-21",
+              "base": "development"
+            },
+            {
+              "number": 208,
+              "title": "fix(M1): do not crash updating a Content Hosting Configuration while an Application Server is unreachable",
+              "url": "https://github.com/5G-MAG/rt-5gms-application-function/pull/208",
+              "draft": true,
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-21",
+              "updated_at": "2026-12-21",
+              "base": "development"
+            },
+            {
+              "number": 207,
+              "title": "Certificate requests: keep all domain names, emit IP SANs and return 500 when certmgr fails",
+              "url": "https://github.com/5G-MAG/rt-5gms-application-function/pull/207",
+              "draft": true,
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-21",
+              "updated_at": "2026-12-21",
+              "base": "development"
+            },
+            {
+              "number": 206,
+              "title": "fix(M1): stop a cache purge crashing the AF or answering 500",
+              "url": "https://github.com/5G-MAG/rt-5gms-application-function/pull/206",
+              "draft": true,
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-21",
+              "updated_at": "2026-12-21",
+              "base": "development"
+            }
+          ],
           "issues": [
             {
               "number": 205,
@@ -425,6 +466,24 @@
               "last_work_commit": "2026-08-03"
             },
             {
+              "name": "fix/cache-purge-crash",
+              "default": false,
+              "last_commit": "2026-12-21",
+              "last_work_commit": "2026-12-21"
+            },
+            {
+              "name": "fix/certificate-request-names",
+              "default": false,
+              "last_commit": "2026-12-21",
+              "last_work_commit": "2026-12-21"
+            },
+            {
+              "name": "fix/chc-update-unreachable-as",
+              "default": false,
+              "last_commit": "2026-12-21",
+              "last_work_commit": "2026-12-21"
+            },
+            {
               "name": "Feature/DCAF",
               "default": false,
               "last_commit": "2026-10-22",
@@ -606,6 +665,16 @@
           "pushed_at": "2026-11-19",
           "latest_release": "2026-08-03",
           "pulls": [
+            {
+              "number": 114,
+              "title": "Enable HTTP/2 on TLS server blocks and drop the port from domain name aliases in server_name",
+              "url": "https://github.com/5G-MAG/rt-5gms-application-server/pull/114",
+              "draft": true,
+              "author": "jordijoangimenez",
+              "created_at": "2026-12-21",
+              "updated_at": "2026-12-21",
+              "base": "development"
+            },
             {
               "number": 113,
               "title": "docs: apply the 5G-MAG README format",
@@ -3163,9 +3232,19 @@
           "description": "XR/3D Scenes and Test Content",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-15",
+          "pushed_at": "2026-12-21",
           "latest_release": null,
           "pulls": [
+            {
+              "number": 69,
+              "title": "Fix glTF-Validator errors in the furnitures and UseCase_03 scenes",
+              "url": "https://github.com/5G-MAG/rt-xr-content/pull/69",
+              "draft": false,
+              "author": "nlsdvl",
+              "created_at": "2026-12-21",
+              "updated_at": "2026-12-21",
+              "base": "development"
+            },
             {
               "number": 62,
               "title": "lights_texture_based: MPEG_lights_texture_based reference scenes, and the lightTextureBased binding in gltf-mpeg-media",
@@ -3219,6 +3298,37 @@
           ],
           "issues": [
             {
+              "number": 68,
+              "title": "anchorTest_floor_n_a: MPEG_scene_interactivity has actions but no triggers or behaviors",
+              "url": "https://github.com/5G-MAG/rt-xr-content/issues/68",
+              "author": "nlsdvl",
+              "created_at": "2026-12-21",
+              "labels": [
+                "bug",
+                "spec issue"
+              ]
+            },
+            {
+              "number": 67,
+              "title": "furnitures: the interactive scene uses touchscreen input paths that are not OpenXR input paths",
+              "url": "https://github.com/5G-MAG/rt-xr-content/issues/67",
+              "author": "nlsdvl",
+              "created_at": "2026-12-21",
+              "labels": [
+                "bug"
+              ]
+            },
+            {
+              "number": 66,
+              "title": "furnitures: the sofa feet material needs tangents that the mesh does not provide",
+              "url": "https://github.com/5G-MAG/rt-xr-content/issues/66",
+              "author": "nlsdvl",
+              "created_at": "2026-12-21",
+              "labels": [
+                "bug"
+              ]
+            },
+            {
               "number": 64,
               "title": "MPEG_sampler_YCbCr is covered by one configuration only",
               "url": "https://github.com/5G-MAG/rt-xr-content/issues/64",
@@ -3249,16 +3359,6 @@
               "author": "jordijoangimenez",
               "created_at": "2026-12-08",
               "labels": []
-            },
-            {
-              "number": 44,
-              "title": "Add a validator for the scenes against ISO/IEC 23090-14",
-              "url": "https://github.com/5G-MAG/rt-xr-content/issues/44",
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-14",
-              "labels": [
-                "enhancement"
-              ]
             },
             {
               "number": 43,
@@ -3387,8 +3487,26 @@
             {
               "name": "development",
               "default": false,
-              "last_commit": "2026-12-15",
-              "last_work_commit": "2026-12-15"
+              "last_commit": "2026-12-21",
+              "last_work_commit": "2026-12-21"
+            },
+            {
+              "name": "feature/gltf-validation",
+              "default": false,
+              "last_commit": "2026-12-21",
+              "last_work_commit": "2026-12-21"
+            },
+            {
+              "name": "feature/hello-xr-all",
+              "default": false,
+              "last_commit": "2026-12-21",
+              "last_work_commit": "2026-12-21"
+            },
+            {
+              "name": "fix/validator-errors",
+              "default": false,
+              "last_commit": "2026-12-21",
+              "last_work_commit": "2026-12-21"
             },
             {
               "name": "feature/lights-texture-based",
@@ -3911,6 +4029,14 @@
           ],
           "issues": [
             {
+              "number": 180,
+              "title": "[glTFast] drop non standard user input in interactivity triggers",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/180",
+              "author": "nlsdvl",
+              "created_at": "2026-12-21",
+              "labels": []
+            },
+            {
               "number": 178,
               "title": "Switch to Unity OpenXR: Spatial Entities for cross platform anchoring capability",
               "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/178",
@@ -4160,16 +4286,6 @@
               "created_at": "2026-10-12",
               "labels": [
                 "enhancement"
-              ]
-            },
-            {
-              "number": 106,
-              "title": "[rt-xr-gITFast] User input trigger does not map OpenXR input paths",
-              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/106",
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-12",
-              "labels": [
-                "bug"
               ]
             },
             {
@@ -4439,6 +4555,16 @@
             }
           ],
           "issues": [
+            {
+              "number": 10,
+              "title": "MPEG_scene_interactivity: HapticActionNode accepts only the snake_case names",
+              "url": "https://github.com/5G-MAG/glTF-Validator/issues/10",
+              "author": "nlsdvl",
+              "created_at": "2026-12-21",
+              "labels": [
+                "bug"
+              ]
+            },
             {
               "number": 8,
               "title": "MPEG_texture_video: the format and the accessor type must agree",
