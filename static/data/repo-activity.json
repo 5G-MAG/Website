@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 04:29 UTC",
+  "updated_at": "2026-12-23 03:45 UTC",
   "projects": [
     {
       "name": "5G Media Streaming (5GMS)",
@@ -904,16 +904,6 @@
               ]
             },
             {
-              "number": 65,
-              "title": "Support media delivery session identification",
-              "url": "https://github.com/5G-MAG/rt-5gms-media-session-handler/issues/65",
-              "author": "ErikGaida",
-              "created_at": "2026-10-24",
-              "labels": [
-                "3GPP Rel-18"
-              ]
-            },
-            {
               "number": 61,
               "title": "Advanced Media Delivery (AMD) - In-band reporting of CMCD - Configuration of Media Session Handler",
               "url": "https://github.com/5G-MAG/rt-5gms-media-session-handler/issues/61",
@@ -1358,7 +1348,7 @@
           "description": "5G Core Service Consumers",
           "auxiliary": true,
           "private": false,
-          "pushed_at": "2026-12-11",
+          "pushed_at": "2026-12-23",
           "latest_release": "2026-12-07",
           "pulls": [],
           "issues": [
@@ -1381,13 +1371,19 @@
               "last_work_commit": "2026-12-07"
             },
             {
-              "name": "development",
+              "name": "feature/mbs-broadcast-rel19",
               "default": false,
-              "last_commit": "2026-12-07",
-              "last_work_commit": "2026-12-07"
+              "last_commit": "2026-12-23",
+              "last_work_commit": "2026-12-23"
             },
             {
-              "name": "feature/mbs-broadcast-rel19",
+              "name": "feature/mbs-multicast",
+              "default": false,
+              "last_commit": "2026-12-22",
+              "last_work_commit": "2026-12-22"
+            },
+            {
+              "name": "development",
               "default": false,
               "last_commit": "2026-12-07",
               "last_work_commit": "2026-12-07"
@@ -1397,12 +1393,6 @@
               "default": false,
               "last_commit": "2026-12-01",
               "last_work_commit": "2026-12-01"
-            },
-            {
-              "name": "feature/mbs-multicast",
-              "default": false,
-              "last_commit": "2026-11-30",
-              "last_work_commit": "2026-11-30"
             },
             {
               "name": "delete_feature_mbs-compliance-fixes",
@@ -1626,7 +1616,7 @@
           "description": "FLUTE Protocol and Profiles",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-07",
+          "pushed_at": "2026-12-23",
           "latest_release": "2026-12-07",
           "pulls": [
             {
@@ -1774,13 +1764,13 @@
               "last_work_commit": "2026-12-07"
             },
             {
-              "name": "development",
+              "name": "feature/mbs-broadcast-rel19",
               "default": false,
-              "last_commit": "2026-12-07",
-              "last_work_commit": "2026-12-07"
+              "last_commit": "2026-12-23",
+              "last_work_commit": "2026-12-23"
             },
             {
-              "name": "feature/mbs-broadcast-rel19",
+              "name": "development",
               "default": false,
               "last_commit": "2026-12-07",
               "last_work_commit": "2026-12-07"
@@ -3232,17 +3222,17 @@
           "description": "XR/3D Scenes and Test Content",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-21",
+          "pushed_at": "2026-12-22",
           "latest_release": null,
           "pulls": [
             {
-              "number": 69,
-              "title": "Fix glTF-Validator errors in the furnitures and UseCase_03 scenes",
-              "url": "https://github.com/5G-MAG/rt-xr-content/pull/69",
-              "draft": false,
+              "number": 74,
+              "title": "hello_xr variants: inputs, triggers, anchors, haptics, audio and YCbCr video",
+              "url": "https://github.com/5G-MAG/rt-xr-content/pull/74",
+              "draft": true,
               "author": "nlsdvl",
-              "created_at": "2026-12-21",
-              "updated_at": "2026-12-21",
+              "created_at": "2026-12-22",
+              "updated_at": "2026-12-22",
               "base": "development"
             },
             {
@@ -3252,7 +3242,7 @@
               "draft": true,
               "author": "nlsdvl",
               "created_at": "2026-12-15",
-              "updated_at": "2026-12-15",
+              "updated_at": "2026-12-22",
               "base": "feature/viewport-recommended"
             },
             {
@@ -3262,7 +3252,7 @@
               "draft": true,
               "author": "nlsdvl",
               "created_at": "2026-12-14",
-              "updated_at": "2026-12-15",
+              "updated_at": "2026-12-22",
               "base": "development"
             },
             {
@@ -3272,7 +3262,7 @@
               "draft": true,
               "author": "nlsdvl",
               "created_at": "2026-12-11",
-              "updated_at": "2026-12-15",
+              "updated_at": "2026-12-22",
               "base": "feature/lights-punctual"
             },
             {
@@ -3282,7 +3272,7 @@
               "draft": true,
               "author": "nlsdvl",
               "created_at": "2026-12-11",
-              "updated_at": "2026-12-11",
+              "updated_at": "2026-12-22",
               "base": "feature/animation-timing"
             },
             {
@@ -3292,7 +3282,7 @@
               "draft": true,
               "author": "nlsdvl",
               "created_at": "2026-12-11",
-              "updated_at": "2026-12-15",
+              "updated_at": "2026-12-22",
               "base": "development"
             }
           ],
@@ -3306,26 +3296,6 @@
               "labels": [
                 "bug",
                 "spec issue"
-              ]
-            },
-            {
-              "number": 67,
-              "title": "furnitures: the interactive scene uses touchscreen input paths that are not OpenXR input paths",
-              "url": "https://github.com/5G-MAG/rt-xr-content/issues/67",
-              "author": "nlsdvl",
-              "created_at": "2026-12-21",
-              "labels": [
-                "bug"
-              ]
-            },
-            {
-              "number": 66,
-              "title": "furnitures: the sofa feet material needs tangents that the mesh does not provide",
-              "url": "https://github.com/5G-MAG/rt-xr-content/issues/66",
-              "author": "nlsdvl",
-              "created_at": "2026-12-21",
-              "labels": [
-                "bug"
               ]
             },
             {
@@ -3376,16 +3346,6 @@
               "url": "https://github.com/5G-MAG/rt-xr-content/issues/42",
               "author": "jordijoangimenez",
               "created_at": "2026-10-13",
-              "labels": [
-                "bug"
-              ]
-            },
-            {
-              "number": 40,
-              "title": "The UseCase_03 user input trigger uses a path that is not an OpenXR input path",
-              "url": "https://github.com/5G-MAG/rt-xr-content/issues/40",
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-12",
               "labels": [
                 "bug"
               ]
@@ -3481,14 +3441,26 @@
             {
               "name": "main",
               "default": true,
-              "last_commit": "2026-12-11",
-              "last_work_commit": "2026-12-11"
+              "last_commit": "2026-12-22",
+              "last_work_commit": "2026-12-22"
+            },
+            {
+              "name": "ci/draft-full-validation",
+              "default": false,
+              "last_commit": "2026-12-22",
+              "last_work_commit": "2026-12-22"
             },
             {
               "name": "development",
               "default": false,
-              "last_commit": "2026-12-21",
-              "last_work_commit": "2026-12-21"
+              "last_commit": "2026-12-22",
+              "last_work_commit": "2026-12-22"
+            },
+            {
+              "name": "v1.2.0",
+              "default": false,
+              "last_commit": "2026-12-22",
+              "last_work_commit": "2026-12-22"
             },
             {
               "name": "feature/gltf-validation",
@@ -3498,6 +3470,12 @@
             },
             {
               "name": "feature/hello-xr-all",
+              "default": false,
+              "last_commit": "2026-12-21",
+              "last_work_commit": "2026-12-21"
+            },
+            {
+              "name": "feature/hello-xr-variants",
               "default": false,
               "last_commit": "2026-12-21",
               "last_work_commit": "2026-12-21"
@@ -3582,7 +3560,7 @@
           "description": "glTF Extensions",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-16",
+          "pushed_at": "2026-12-22",
           "latest_release": null,
           "pulls": [
             {
@@ -3613,6 +3591,12 @@
               "default": true,
               "last_commit": "2026-12-16",
               "last_work_commit": "2026-12-16"
+            },
+            {
+              "name": "rt-xr/main",
+              "default": false,
+              "last_commit": "2026-12-22",
+              "last_work_commit": "2026-12-22"
             },
             {
               "name": "fix/lights-texture-based-environment",
@@ -3652,12 +3636,6 @@
             },
             {
               "name": "rt-xr/fix-anchor-placement-all-platforms",
-              "default": false,
-              "last_commit": "2026-12-04",
-              "last_work_commit": "2026-12-04"
-            },
-            {
-              "name": "rt-xr/main",
               "default": false,
               "last_commit": "2026-12-04",
               "last_work_commit": "2026-12-04"
@@ -4013,21 +3991,29 @@
           "description": "XR Unity Player",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-18",
+          "pushed_at": "2026-12-22",
           "latest_release": "2026-12-07",
           "pulls": [
             {
-              "number": 162,
-              "title": "docs: extension status lists the new reference content and the animation timing gaps",
-              "url": "https://github.com/5G-MAG/rt-xr-unity-player/pull/162",
-              "draft": true,
+              "number": 183,
+              "title": "development → main (v1.2.0)",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/pull/183",
+              "draft": false,
               "author": "nlsdvl",
-              "created_at": "2026-12-11",
-              "updated_at": "2026-12-11",
-              "base": "development"
+              "created_at": "2026-12-22",
+              "updated_at": "2026-12-22",
+              "base": "main"
             }
           ],
           "issues": [
+            {
+              "number": 181,
+              "title": "apply feedback from MPEG group on known discrepancies",
+              "url": "https://github.com/5G-MAG/rt-xr-unity-player/issues/181",
+              "author": "nlsdvl",
+              "created_at": "2026-12-22",
+              "labels": []
+            },
             {
               "number": 180,
               "title": "[glTFast] drop non standard user input in interactivity triggers",
@@ -4409,8 +4395,14 @@
             {
               "name": "development",
               "default": false,
-              "last_commit": "2026-12-18",
-              "last_work_commit": "2026-12-18"
+              "last_commit": "2026-12-22",
+              "last_work_commit": "2026-12-22"
+            },
+            {
+              "name": "docs/extension-status",
+              "default": false,
+              "last_commit": "2026-12-22",
+              "last_work_commit": "2026-12-22"
             },
             {
               "name": "fix/headset-floor-facing",
@@ -4542,18 +4534,7 @@
           "private": false,
           "pushed_at": "2026-12-18",
           "latest_release": null,
-          "pulls": [
-            {
-              "number": 9,
-              "title": "MPEG extensions: fixes and missing checks on top of MPEGGroup#1",
-              "url": "https://github.com/5G-MAG/glTF-Validator/pull/9",
-              "draft": false,
-              "author": "jordijoangimenez",
-              "created_at": "2026-10-20",
-              "updated_at": "2026-10-23",
-              "base": "development"
-            }
-          ],
+          "pulls": [],
           "issues": [
             {
               "number": 10,
@@ -4669,7 +4650,7 @@
           "description": "5G-MAG's fork of Open5GS",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-18",
+          "pushed_at": "2026-12-23",
           "latest_release": "2026-12-07",
           "pulls": [
             {
@@ -4679,7 +4660,7 @@
               "draft": false,
               "author": "jsroldan",
               "created_at": "2026-12-18",
-              "updated_at": "2026-12-18",
+              "updated_at": "2026-12-22",
               "base": "feature/mbs-multicast"
             },
             {
@@ -4689,7 +4670,7 @@
               "draft": false,
               "author": "phine-lukas",
               "created_at": "2026-12-01",
-              "updated_at": "2026-12-17",
+              "updated_at": "2026-12-22",
               "base": "feature/mbs-multicast"
             }
           ],
@@ -4939,6 +4920,18 @@
               "last_work_commit": "2025-08-13"
             },
             {
+              "name": "feature/mbs-broadcast-rel19",
+              "default": false,
+              "last_commit": "2026-12-23",
+              "last_work_commit": "2026-12-23"
+            },
+            {
+              "name": "feature/mbs-multicast",
+              "default": false,
+              "last_commit": "2026-12-23",
+              "last_work_commit": "2026-12-23"
+            },
+            {
               "name": "5mbs-development-jsr",
               "default": false,
               "last_commit": "2026-12-18",
@@ -4949,18 +4942,6 @@
               "default": false,
               "last_commit": "2026-12-11",
               "last_work_commit": "2026-12-11"
-            },
-            {
-              "name": "feature/mbs-broadcast-rel19",
-              "default": false,
-              "last_commit": "2026-12-08",
-              "last_work_commit": "2026-12-08"
-            },
-            {
-              "name": "feature/mbs-multicast",
-              "default": false,
-              "last_commit": "2026-12-08",
-              "last_work_commit": "2026-12-08"
             },
             {
               "name": "feature/release-19-uplift",
@@ -5000,7 +4981,7 @@
           "description": "FLUTE Protocol and Profiles",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-07",
+          "pushed_at": "2026-12-23",
           "latest_release": "2026-12-07",
           "pulls": [
             {
@@ -5148,13 +5129,13 @@
               "last_work_commit": "2026-12-07"
             },
             {
-              "name": "development",
+              "name": "feature/mbs-broadcast-rel19",
               "default": false,
-              "last_commit": "2026-12-07",
-              "last_work_commit": "2026-12-07"
+              "last_commit": "2026-12-23",
+              "last_work_commit": "2026-12-23"
             },
             {
-              "name": "feature/mbs-broadcast-rel19",
+              "name": "development",
               "default": false,
               "last_commit": "2026-12-07",
               "last_work_commit": "2026-12-07"
@@ -5185,7 +5166,7 @@
           "description": "MBS Function (MBSF)",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-11",
+          "pushed_at": "2026-12-23",
           "latest_release": "2026-12-07",
           "pulls": [],
           "issues": [
@@ -5356,22 +5337,22 @@
               "last_work_commit": "2026-12-07"
             },
             {
-              "name": "development",
-              "default": false,
-              "last_commit": "2026-12-07",
-              "last_work_commit": "2026-12-07"
-            },
-            {
               "name": "feature/mbs-broadcast-rel19",
               "default": false,
-              "last_commit": "2026-12-04",
-              "last_work_commit": "2026-12-04"
+              "last_commit": "2026-12-23",
+              "last_work_commit": "2026-12-23"
             },
             {
               "name": "feature/mbs-multicast",
               "default": false,
-              "last_commit": "2026-11-25",
-              "last_work_commit": "2026-11-25"
+              "last_commit": "2026-12-22",
+              "last_work_commit": "2026-12-22"
+            },
+            {
+              "name": "development",
+              "default": false,
+              "last_commit": "2026-12-07",
+              "last_work_commit": "2026-12-07"
             },
             {
               "name": "delete_fix_wraps-development-branches",
@@ -5387,7 +5368,7 @@
           "description": "MBS Transport Function (MBSTF)",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-11",
+          "pushed_at": "2026-12-23",
           "latest_release": "2026-12-07",
           "pulls": [
             {
@@ -5467,8 +5448,14 @@
             {
               "name": "feature/mbs-broadcast-rel19",
               "default": false,
-              "last_commit": "2026-12-04",
-              "last_work_commit": "2026-12-04"
+              "last_commit": "2026-12-23",
+              "last_work_commit": "2026-12-23"
+            },
+            {
+              "name": "feature/mbs-multicast",
+              "default": false,
+              "last_commit": "2026-12-22",
+              "last_work_commit": "2026-12-22"
             },
             {
               "name": "development",
@@ -5478,12 +5465,6 @@
             },
             {
               "name": "delete_fix_wraps-development-branches",
-              "default": false,
-              "last_commit": "2026-11-20",
-              "last_work_commit": "2026-11-20"
-            },
-            {
-              "name": "feature/mbs-multicast",
               "default": false,
               "last_commit": "2026-11-20",
               "last_work_commit": "2026-11-20"
@@ -5520,7 +5501,7 @@
           "description": "5G Core Service Consumers",
           "auxiliary": true,
           "private": false,
-          "pushed_at": "2026-12-11",
+          "pushed_at": "2026-12-23",
           "latest_release": "2026-12-07",
           "pulls": [],
           "issues": [
@@ -5543,13 +5524,19 @@
               "last_work_commit": "2026-12-07"
             },
             {
-              "name": "development",
+              "name": "feature/mbs-broadcast-rel19",
               "default": false,
-              "last_commit": "2026-12-07",
-              "last_work_commit": "2026-12-07"
+              "last_commit": "2026-12-23",
+              "last_work_commit": "2026-12-23"
             },
             {
-              "name": "feature/mbs-broadcast-rel19",
+              "name": "feature/mbs-multicast",
+              "default": false,
+              "last_commit": "2026-12-22",
+              "last_work_commit": "2026-12-22"
+            },
+            {
+              "name": "development",
               "default": false,
               "last_commit": "2026-12-07",
               "last_work_commit": "2026-12-07"
@@ -5559,12 +5546,6 @@
               "default": false,
               "last_commit": "2026-12-01",
               "last_work_commit": "2026-12-01"
-            },
-            {
-              "name": "feature/mbs-multicast",
-              "default": false,
-              "last_commit": "2026-11-30",
-              "last_work_commit": "2026-11-30"
             },
             {
               "name": "delete_feature_mbs-compliance-fixes",
@@ -6768,7 +6749,7 @@
           "description": "FLUTE Protocol and Profiles",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-07",
+          "pushed_at": "2026-12-23",
           "latest_release": "2026-12-07",
           "pulls": [
             {
@@ -6916,13 +6897,13 @@
               "last_work_commit": "2026-12-07"
             },
             {
-              "name": "development",
+              "name": "feature/mbs-broadcast-rel19",
               "default": false,
-              "last_commit": "2026-12-07",
-              "last_work_commit": "2026-12-07"
+              "last_commit": "2026-12-23",
+              "last_work_commit": "2026-12-23"
             },
             {
-              "name": "feature/mbs-broadcast-rel19",
+              "name": "development",
               "default": false,
               "last_commit": "2026-12-07",
               "last_work_commit": "2026-12-07"
@@ -6964,7 +6945,7 @@
           "description": "5G-MAG's fork of Open5GS",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-18",
+          "pushed_at": "2026-12-23",
           "latest_release": "2026-12-07",
           "pulls": [
             {
@@ -6974,7 +6955,7 @@
               "draft": false,
               "author": "jsroldan",
               "created_at": "2026-12-18",
-              "updated_at": "2026-12-18",
+              "updated_at": "2026-12-22",
               "base": "feature/mbs-multicast"
             },
             {
@@ -6984,7 +6965,7 @@
               "draft": false,
               "author": "phine-lukas",
               "created_at": "2026-12-01",
-              "updated_at": "2026-12-17",
+              "updated_at": "2026-12-22",
               "base": "feature/mbs-multicast"
             }
           ],
@@ -7234,6 +7215,18 @@
               "last_work_commit": "2025-08-13"
             },
             {
+              "name": "feature/mbs-broadcast-rel19",
+              "default": false,
+              "last_commit": "2026-12-23",
+              "last_work_commit": "2026-12-23"
+            },
+            {
+              "name": "feature/mbs-multicast",
+              "default": false,
+              "last_commit": "2026-12-23",
+              "last_work_commit": "2026-12-23"
+            },
+            {
               "name": "5mbs-development-jsr",
               "default": false,
               "last_commit": "2026-12-18",
@@ -7244,18 +7237,6 @@
               "default": false,
               "last_commit": "2026-12-11",
               "last_work_commit": "2026-12-11"
-            },
-            {
-              "name": "feature/mbs-broadcast-rel19",
-              "default": false,
-              "last_commit": "2026-12-08",
-              "last_work_commit": "2026-12-08"
-            },
-            {
-              "name": "feature/mbs-multicast",
-              "default": false,
-              "last_commit": "2026-12-08",
-              "last_work_commit": "2026-12-08"
             },
             {
               "name": "feature/release-19-uplift",
@@ -7552,7 +7533,7 @@
           "description": "5G Core Service Consumers",
           "auxiliary": true,
           "private": false,
-          "pushed_at": "2026-12-11",
+          "pushed_at": "2026-12-23",
           "latest_release": "2026-12-07",
           "pulls": [],
           "issues": [
@@ -7575,13 +7556,19 @@
               "last_work_commit": "2026-12-07"
             },
             {
-              "name": "development",
+              "name": "feature/mbs-broadcast-rel19",
               "default": false,
-              "last_commit": "2026-12-07",
-              "last_work_commit": "2026-12-07"
+              "last_commit": "2026-12-23",
+              "last_work_commit": "2026-12-23"
             },
             {
-              "name": "feature/mbs-broadcast-rel19",
+              "name": "feature/mbs-multicast",
+              "default": false,
+              "last_commit": "2026-12-22",
+              "last_work_commit": "2026-12-22"
+            },
+            {
+              "name": "development",
               "default": false,
               "last_commit": "2026-12-07",
               "last_work_commit": "2026-12-07"
@@ -7591,12 +7578,6 @@
               "default": false,
               "last_commit": "2026-12-01",
               "last_work_commit": "2026-12-01"
-            },
-            {
-              "name": "feature/mbs-multicast",
-              "default": false,
-              "last_commit": "2026-11-30",
-              "last_work_commit": "2026-11-30"
             },
             {
               "name": "delete_feature_mbs-compliance-fixes",
