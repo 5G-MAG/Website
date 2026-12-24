@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 03:45 UTC",
+  "updated_at": "2026-12-24 03:48 UTC",
   "projects": [
     {
       "name": "5G Media Streaming (5GMS)",
@@ -195,7 +195,7 @@
           "description": "5GMS Application Function (AF)",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-21",
+          "pushed_at": "2026-12-23",
           "latest_release": "2026-08-03",
           "pulls": [
             {
@@ -215,7 +215,7 @@
               "draft": true,
               "author": "jordijoangimenez",
               "created_at": "2026-12-21",
-              "updated_at": "2026-12-21",
+              "updated_at": "2026-12-23",
               "base": "development"
             },
             {
@@ -235,7 +235,7 @@
               "draft": true,
               "author": "jordijoangimenez",
               "created_at": "2026-12-21",
-              "updated_at": "2026-12-21",
+              "updated_at": "2026-12-23",
               "base": "development"
             }
           ],
@@ -466,6 +466,12 @@
               "last_work_commit": "2026-08-03"
             },
             {
+              "name": "fix/m1-and-m5-answers-and-crashes",
+              "default": false,
+              "last_commit": "2026-12-23",
+              "last_work_commit": "2026-12-23"
+            },
+            {
               "name": "fix/cache-purge-crash",
               "default": false,
               "last_commit": "2026-12-21",
@@ -662,7 +668,7 @@
           "description": "5GMS Application Server (AS)",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-11-19",
+          "pushed_at": "2026-12-23",
           "latest_release": "2026-08-03",
           "pulls": [
             {
@@ -826,8 +832,8 @@
             {
               "name": "feature/release-19-uplift",
               "default": false,
-              "last_commit": "2026-11-19",
-              "last_work_commit": "2026-11-19"
+              "last_commit": "2026-12-23",
+              "last_work_commit": "2026-12-23"
             },
             {
               "name": "fix/apply-new-format",
@@ -879,7 +885,7 @@
           "description": "5GMS Media Session Handler",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-02",
+          "pushed_at": "2026-12-23",
           "latest_release": "2026-05-26",
           "pulls": [],
           "issues": [
@@ -1003,8 +1009,8 @@
             {
               "name": "feature/release-19-uplift",
               "default": false,
-              "last_commit": "2026-12-01",
-              "last_work_commit": "2026-12-01"
+              "last_commit": "2026-12-23",
+              "last_work_commit": "2026-12-23"
             },
             {
               "name": "feature/release-19-uplift-library",
@@ -1026,7 +1032,7 @@
           "description": "5GMS Media Stream Handler",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-02",
+          "pushed_at": "2026-12-23",
           "latest_release": "2026-05-26",
           "pulls": [],
           "issues": [
@@ -1270,8 +1276,8 @@
             {
               "name": "feature/release-19-uplift",
               "default": false,
-              "last_commit": "2026-12-01",
-              "last_work_commit": "2026-12-01"
+              "last_commit": "2026-12-23",
+              "last_work_commit": "2026-12-23"
             },
             {
               "name": "feature/release-19-uplift-library",
@@ -1379,8 +1385,8 @@
             {
               "name": "feature/mbs-multicast",
               "default": false,
-              "last_commit": "2026-12-22",
-              "last_work_commit": "2026-12-22"
+              "last_commit": "2026-12-23",
+              "last_work_commit": "2026-12-23"
             },
             {
               "name": "development",
@@ -1426,7 +1432,7 @@
           "description": "5GMS Common Android Library",
           "auxiliary": true,
           "private": false,
-          "pushed_at": "2026-11-24",
+          "pushed_at": "2026-12-23",
           "latest_release": "2026-05-26",
           "pulls": [],
           "issues": [],
@@ -1436,6 +1442,12 @@
               "default": true,
               "last_commit": "2026-05-26",
               "last_work_commit": "2026-05-26"
+            },
+            {
+              "name": "feature/release-19-uplift",
+              "default": false,
+              "last_commit": "2026-12-23",
+              "last_work_commit": "2026-12-23"
             },
             {
               "name": "development",
@@ -1454,12 +1466,6 @@
               "default": false,
               "last_commit": "2026-11-20",
               "last_work_commit": "2026-11-20"
-            },
-            {
-              "name": "feature/release-19-uplift",
-              "default": false,
-              "last_commit": "2026-11-19",
-              "last_work_commit": "2026-11-19"
             },
             {
               "name": "feature/Rel-18-media-delivery-session-identification",
@@ -3232,7 +3238,7 @@
               "draft": true,
               "author": "nlsdvl",
               "created_at": "2026-12-22",
-              "updated_at": "2026-12-22",
+              "updated_at": "2026-12-23",
               "base": "development"
             },
             {
@@ -4650,7 +4656,7 @@
           "description": "5G-MAG's fork of Open5GS",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-23",
+          "pushed_at": "2026-12-24",
           "latest_release": "2026-12-07",
           "pulls": [
             {
@@ -4660,7 +4666,7 @@
               "draft": false,
               "author": "jsroldan",
               "created_at": "2026-12-18",
-              "updated_at": "2026-12-22",
+              "updated_at": "2026-12-23",
               "base": "feature/mbs-multicast"
             },
             {
@@ -4670,7 +4676,7 @@
               "draft": false,
               "author": "phine-lukas",
               "created_at": "2026-12-01",
-              "updated_at": "2026-12-22",
+              "updated_at": "2026-12-23",
               "base": "feature/mbs-multicast"
             }
           ],
@@ -5345,8 +5351,8 @@
             {
               "name": "feature/mbs-multicast",
               "default": false,
-              "last_commit": "2026-12-22",
-              "last_work_commit": "2026-12-22"
+              "last_commit": "2026-12-23",
+              "last_work_commit": "2026-12-23"
             },
             {
               "name": "development",
@@ -5532,8 +5538,8 @@
             {
               "name": "feature/mbs-multicast",
               "default": false,
-              "last_commit": "2026-12-22",
-              "last_work_commit": "2026-12-22"
+              "last_commit": "2026-12-23",
+              "last_work_commit": "2026-12-23"
             },
             {
               "name": "development",
@@ -6945,7 +6951,7 @@
           "description": "5G-MAG's fork of Open5GS",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-23",
+          "pushed_at": "2026-12-24",
           "latest_release": "2026-12-07",
           "pulls": [
             {
@@ -6955,7 +6961,7 @@
               "draft": false,
               "author": "jsroldan",
               "created_at": "2026-12-18",
-              "updated_at": "2026-12-22",
+              "updated_at": "2026-12-23",
               "base": "feature/mbs-multicast"
             },
             {
@@ -6965,7 +6971,7 @@
               "draft": false,
               "author": "phine-lukas",
               "created_at": "2026-12-01",
-              "updated_at": "2026-12-22",
+              "updated_at": "2026-12-23",
               "base": "feature/mbs-multicast"
             }
           ],
@@ -7564,8 +7570,8 @@
             {
               "name": "feature/mbs-multicast",
               "default": false,
-              "last_commit": "2026-12-22",
-              "last_work_commit": "2026-12-22"
+              "last_commit": "2026-12-23",
+              "last_work_commit": "2026-12-23"
             },
             {
               "name": "development",
