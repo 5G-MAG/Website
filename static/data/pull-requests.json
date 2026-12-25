@@ -1,11 +1,24 @@
 {
-  "updated_at": "2026-12-24 03:47 UTC",
+  "updated_at": "2026-12-25 03:31 UTC",
   "projects": [
     {
       "name": "5G Media Streaming (5GMS)",
       "doc_url": "/reference-tools/5gms/",
       "tagline": "Driving collaboration between mobile networks and media applications",
       "pulls": [
+        {
+          "repo": "rt-media-application-function",
+          "branch": null,
+          "number": 3,
+          "title": "Development",
+          "url": "https://github.com/5G-MAG/rt-media-application-function/pull/3",
+          "draft": true,
+          "author_login": "ErikGaida",
+          "author_avatar": "https://avatars.githubusercontent.com/u/144566652?v=4",
+          "created_at": "2026-12-24",
+          "last_comment_by": null,
+          "last_comment_date": null
+        },
         {
           "repo": "rt-5gms-application-function",
           "branch": null,
@@ -143,6 +156,58 @@
       "doc_url": "/reference-tools/5g-broadcast/",
       "tagline": "The 3GPP-based broadcast delivery system bridging OTT streaming and broadcasting",
       "pulls": [
+        {
+          "repo": "rt-mbms-modem",
+          "branch": null,
+          "number": 57,
+          "title": "Remove the Doxygen deploy to gh-pages",
+          "url": "https://github.com/5G-MAG/rt-mbms-modem/pull/57",
+          "draft": false,
+          "author_login": "jordijoangimenez",
+          "author_avatar": "https://avatars.githubusercontent.com/u/87380947?v=4",
+          "created_at": "2026-12-24",
+          "last_comment_by": null,
+          "last_comment_date": null
+        },
+        {
+          "repo": "rt-libflute",
+          "branch": null,
+          "number": 119,
+          "title": "Remove the Doxygen deploy to gh-pages",
+          "url": "https://github.com/5G-MAG/rt-libflute/pull/119",
+          "draft": false,
+          "author_login": "jordijoangimenez",
+          "author_avatar": "https://avatars.githubusercontent.com/u/87380947?v=4",
+          "created_at": "2026-12-24",
+          "last_comment_by": null,
+          "last_comment_date": null
+        },
+        {
+          "repo": "rt-mbms-client",
+          "branch": null,
+          "number": 4,
+          "title": "Remove the Doxygen deploy to gh-pages",
+          "url": "https://github.com/5G-MAG/rt-mbms-client/pull/4",
+          "draft": false,
+          "author_login": "jordijoangimenez",
+          "author_avatar": "https://avatars.githubusercontent.com/u/87380947?v=4",
+          "created_at": "2026-12-24",
+          "last_comment_by": null,
+          "last_comment_date": null
+        },
+        {
+          "repo": "rt-mbms-mw",
+          "branch": "development",
+          "number": 49,
+          "title": "Remove the Doxygen deploy to gh-pages",
+          "url": "https://github.com/5G-MAG/rt-mbms-mw/pull/49",
+          "draft": false,
+          "author_login": "jordijoangimenez",
+          "author_avatar": "https://avatars.githubusercontent.com/u/87380947?v=4",
+          "created_at": "2026-12-24",
+          "last_comment_by": null,
+          "last_comment_date": null
+        },
         {
           "repo": "rt-mbms-modem",
           "branch": null,
@@ -516,41 +581,15 @@
       "tagline": "Multicast and Broadcast delivery for 5G-NR-based terrestrial and non-terrestrial networks",
       "pulls": [
         {
-          "repo": "rt-mbs-examples",
+          "repo": "rt-libflute",
           "branch": null,
-          "number": 51,
-          "title": "Guide and tests of the Rel-18 MBS functions of the core, gNB and UE",
-          "url": "https://github.com/5G-MAG/rt-mbs-examples/pull/51",
+          "number": 119,
+          "title": "Remove the Doxygen deploy to gh-pages",
+          "url": "https://github.com/5G-MAG/rt-libflute/pull/119",
           "draft": false,
-          "author_login": "jsroldan",
-          "author_avatar": "https://avatars.githubusercontent.com/u/93767149?v=4",
-          "created_at": "2026-12-18",
-          "last_comment_by": null,
-          "last_comment_date": null
-        },
-        {
-          "repo": "srsRAN_4G_mbs",
-          "branch": null,
-          "number": 20,
-          "title": "5G MBS broadcast and multicast, Rel-18",
-          "url": "https://github.com/5G-MAG/srsRAN_4G_mbs/pull/20",
-          "draft": false,
-          "author_login": "jsroldan",
-          "author_avatar": "https://avatars.githubusercontent.com/u/93767149?v=4",
-          "created_at": "2026-12-18",
-          "last_comment_by": null,
-          "last_comment_date": null
-        },
-        {
-          "repo": "ocudu",
-          "branch": null,
-          "number": 25,
-          "title": "5G MBS broadcast and multicast, Rel-18",
-          "url": "https://github.com/5G-MAG/ocudu/pull/25",
-          "draft": false,
-          "author_login": "jsroldan",
-          "author_avatar": "https://avatars.githubusercontent.com/u/93767149?v=4",
-          "created_at": "2026-12-18",
+          "author_login": "jordijoangimenez",
+          "author_avatar": "https://avatars.githubusercontent.com/u/87380947?v=4",
+          "created_at": "2026-12-24",
           "last_comment_by": null,
           "last_comment_date": null
         },
@@ -613,6 +652,32 @@
       "doc_url": "/reference-tools/data-collection/",
       "tagline": "User data collection and reporting, and exposure of network events to consumers",
       "pulls": [
+        {
+          "repo": "rt-data-collection-application-function",
+          "branch": null,
+          "number": 42,
+          "title": "Fix late event notifications and add tests for missing repPeriod",
+          "url": "https://github.com/5G-MAG/rt-data-collection-application-function/pull/42",
+          "draft": false,
+          "author_login": "ErikGaida",
+          "author_avatar": "https://avatars.githubusercontent.com/u/144566652?v=4",
+          "created_at": "2026-12-24",
+          "last_comment_by": null,
+          "last_comment_date": null
+        },
+        {
+          "repo": "rt-data-collection-application-function",
+          "branch": null,
+          "number": 39,
+          "title": "Uplift the Data Collection AF to Release 19 (TSG113-Rel19)",
+          "url": "https://github.com/5G-MAG/rt-data-collection-application-function/pull/39",
+          "draft": false,
+          "author_login": "ErikGaida",
+          "author_avatar": "https://avatars.githubusercontent.com/u/144566652?v=4",
+          "created_at": "2026-12-24",
+          "last_comment_by": null,
+          "last_comment_date": null
+        },
         {
           "repo": "rt-data-collection-application-function",
           "branch": null,
@@ -920,6 +985,19 @@
       "doc_url": "/reference-tools/content-delivery/",
       "tagline": "Content delivery origin, packaging, protocols and related tools",
       "pulls": [
+        {
+          "repo": "rt-libflute",
+          "branch": null,
+          "number": 119,
+          "title": "Remove the Doxygen deploy to gh-pages",
+          "url": "https://github.com/5G-MAG/rt-libflute/pull/119",
+          "draft": false,
+          "author_login": "jordijoangimenez",
+          "author_avatar": "https://avatars.githubusercontent.com/u/87380947?v=4",
+          "created_at": "2026-12-24",
+          "last_comment_by": null,
+          "last_comment_date": null
+        },
         {
           "repo": "rt-libflute",
           "branch": null,

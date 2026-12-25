@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "rule": "No release: Under Development. A release, and a non-housekeeping commit on development, a release, or an open pull request updated in the last 365 days: Actively Maintained. Otherwise Stable.",
   "repos": {
     "6G-Testbed": {
@@ -48,7 +48,7 @@
       "status": "Actively Maintained",
       "latest_release": "2026-12-07",
       "last_work_commit": "2026-12-18",
-      "open_pulls_last_year": 2
+      "open_pulls_last_year": 0
     },
     "rt-3gpp-swap": {
       "status": "Under Development",
@@ -174,7 +174,7 @@
       "status": "Actively Maintained",
       "latest_release": "2025-05-13",
       "last_work_commit": "2026-11-26",
-      "open_pulls_last_year": 0
+      "open_pulls_last_year": 2
     },
     "rt-dvb-i-android-application": {
       "status": "Under Development",
@@ -210,7 +210,7 @@
       "status": "Actively Maintained",
       "latest_release": "2026-12-07",
       "last_work_commit": "2026-12-07",
-      "open_pulls_last_year": 3
+      "open_pulls_last_year": 4
     },
     "rt-mbms-application": {
       "status": "Under Development",
@@ -252,13 +252,13 @@
       "status": "Actively Maintained",
       "latest_release": "2022-06-30",
       "last_work_commit": "2025-10-31",
-      "open_pulls_last_year": 3
+      "open_pulls_last_year": 4
     },
     "rt-mbms-mw": {
-      "status": "Stable",
+      "status": "Actively Maintained",
       "latest_release": "2022-12-08",
       "last_work_commit": "2025-10-31",
-      "open_pulls_last_year": 0
+      "open_pulls_last_year": 1
     },
     "rt-mbms-mw-android": {
       "status": "Stable",
@@ -300,7 +300,7 @@
       "status": "Actively Maintained",
       "latest_release": "2026-12-07",
       "last_work_commit": "2026-12-07",
-      "open_pulls_last_year": 1
+      "open_pulls_last_year": 0
     },
     "rt-mbs-function": {
       "status": "Actively Maintained",

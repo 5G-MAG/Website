@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "repos": {
     "6G-Testbed": {
       "description": "6G AI Traffic Characterization Testbed",
@@ -24,7 +24,7 @@
       "private": true,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-23",
+      "pushed_at": "2026-12-24",
       "url": "https://github.com/5G-MAG/Standards2Deployments"
     },
     "cmcd-toolkit": {
@@ -87,7 +87,7 @@
       "private": true,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-23",
+      "pushed_at": "2026-12-24",
       "url": "https://github.com/5G-MAG/ocudu"
     },
     "open5gs": {
@@ -102,7 +102,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-24",
+      "pushed_at": "2026-12-25",
       "url": "https://github.com/5G-MAG/open5gs"
     },
     "rt-3gpp-swap": {
@@ -131,7 +131,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-23",
+      "pushed_at": "2026-12-25",
       "url": "https://github.com/5G-MAG/rt-5gc-service-consumers"
     },
     "rt-5gms-application": {
@@ -187,7 +187,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-23",
+      "pushed_at": "2026-12-24",
       "url": "https://github.com/5G-MAG/rt-5gms-application-server"
     },
     "rt-5gms-common-android-library": {
@@ -201,7 +201,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-23",
+      "pushed_at": "2026-12-24",
       "url": "https://github.com/5G-MAG/rt-5gms-common-android-library"
     },
     "rt-5gms-examples": {
@@ -229,7 +229,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-23",
+      "pushed_at": "2026-12-24",
       "url": "https://github.com/5G-MAG/rt-5gms-media-session-handler"
     },
     "rt-5gms-media-stream-handler": {
@@ -243,7 +243,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-23",
+      "pushed_at": "2026-12-24",
       "url": "https://github.com/5G-MAG/rt-5gms-media-stream-handler"
     },
     "rt-ai-ml-evaluation-framework": {
@@ -393,7 +393,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-11-26",
+      "pushed_at": "2026-12-24",
       "url": "https://github.com/5G-MAG/rt-data-collection-application-function"
     },
     "rt-dvb-i-android-application": {
@@ -469,7 +469,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-23",
+      "pushed_at": "2026-12-25",
       "url": "https://github.com/5G-MAG/rt-libflute"
     },
     "rt-mbms-application": {
@@ -526,7 +526,7 @@
       "private": true,
       "archived": false,
       "default_branch": "development",
-      "pushed_at": "2026-11-25",
+      "pushed_at": "2026-12-24",
       "url": "https://github.com/5G-MAG/rt-mbms-client"
     },
     "rt-mbms-examples": {
@@ -568,7 +568,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-12-24",
       "url": "https://github.com/5G-MAG/rt-mbms-modem"
     },
     "rt-mbms-mw": {
@@ -582,7 +582,7 @@
       "private": false,
       "archived": false,
       "default_branch": "development",
-      "pushed_at": "2025-10-31",
+      "pushed_at": "2026-12-24",
       "url": "https://github.com/5G-MAG/rt-mbms-mw"
     },
     "rt-mbms-mw-android": {
@@ -654,7 +654,7 @@
       "private": true,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-23",
+      "pushed_at": "2026-12-25",
       "url": "https://github.com/5G-MAG/rt-mbs-application-provider"
     },
     "rt-mbs-client": {
@@ -668,7 +668,7 @@
       "private": true,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-23",
+      "pushed_at": "2026-12-24",
       "url": "https://github.com/5G-MAG/rt-mbs-client"
     },
     "rt-mbs-examples": {
@@ -682,7 +682,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-24",
       "url": "https://github.com/5G-MAG/rt-mbs-examples"
     },
     "rt-mbs-function": {
@@ -696,7 +696,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-23",
+      "pushed_at": "2026-12-25",
       "url": "https://github.com/5G-MAG/rt-mbs-function"
     },
     "rt-mbs-transport-function": {
@@ -710,7 +710,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-23",
+      "pushed_at": "2026-12-25",
       "url": "https://github.com/5G-MAG/rt-mbs-transport-function"
     },
     "rt-media-android-application": {
@@ -736,7 +736,7 @@
       "private": true,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-23",
+      "pushed_at": "2026-12-24",
       "url": "https://github.com/5G-MAG/rt-media-application-function"
     },
     "rt-media-application-provider": {
@@ -748,7 +748,7 @@
       "private": true,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-23",
+      "pushed_at": "2026-12-24",
       "url": "https://github.com/5G-MAG/rt-media-application-provider"
     },
     "rt-media-origin": {
@@ -762,7 +762,7 @@
       "private": true,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-11",
+      "pushed_at": "2026-12-24",
       "url": "https://github.com/5G-MAG/rt-media-origin"
     },
     "rt-pws-cbc": {
@@ -984,7 +984,7 @@
       "private": true,
       "archived": false,
       "default_branch": "5mbs",
-      "pushed_at": "2026-12-23",
+      "pushed_at": "2026-12-24",
       "url": "https://github.com/5G-MAG/srsRAN_4G_mbs"
     },
     "srsRAN_Project_mbs": {
