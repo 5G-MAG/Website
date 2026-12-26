@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 03:31 UTC",
+  "updated_at": "2026-12-26 03:30 UTC",
   "projects": [
     {
       "name": "5G Media Streaming (5GMS)",
@@ -668,7 +668,7 @@
           "description": "5GMS Application Server (AS)",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-24",
+          "pushed_at": "2026-12-25",
           "latest_release": "2026-08-03",
           "pulls": [
             {
@@ -832,8 +832,8 @@
             {
               "name": "feature/release-19-uplift",
               "default": false,
-              "last_commit": "2026-12-24",
-              "last_work_commit": "2026-12-24"
+              "last_commit": "2026-12-25",
+              "last_work_commit": "2026-12-25"
             },
             {
               "name": "fix/apply-new-format",
@@ -885,7 +885,7 @@
           "description": "5GMS Media Session Handler",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-24",
+          "pushed_at": "2026-12-25",
           "latest_release": "2026-05-26",
           "pulls": [],
           "issues": [
@@ -1009,8 +1009,8 @@
             {
               "name": "feature/release-19-uplift",
               "default": false,
-              "last_commit": "2026-12-24",
-              "last_work_commit": "2026-12-24"
+              "last_commit": "2026-12-25",
+              "last_work_commit": "2026-12-25"
             },
             {
               "name": "feature/release-19-uplift-library",
@@ -1032,7 +1032,7 @@
           "description": "5GMS Media Stream Handler",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-24",
+          "pushed_at": "2026-12-25",
           "latest_release": "2026-05-26",
           "pulls": [],
           "issues": [
@@ -1276,8 +1276,8 @@
             {
               "name": "feature/release-19-uplift",
               "default": false,
-              "last_commit": "2026-12-24",
-              "last_work_commit": "2026-12-24"
+              "last_commit": "2026-12-25",
+              "last_work_commit": "2026-12-25"
             },
             {
               "name": "feature/release-19-uplift-library",
@@ -1432,7 +1432,7 @@
           "description": "5GMS Common Android Library",
           "auxiliary": true,
           "private": false,
-          "pushed_at": "2026-12-24",
+          "pushed_at": "2026-12-25",
           "latest_release": "2026-05-26",
           "pulls": [],
           "issues": [],
@@ -1446,8 +1446,8 @@
             {
               "name": "feature/release-19-uplift",
               "default": false,
-              "last_commit": "2026-12-24",
-              "last_work_commit": "2026-12-24"
+              "last_commit": "2026-12-25",
+              "last_work_commit": "2026-12-25"
             },
             {
               "name": "development",
@@ -4943,8 +4943,8 @@
             {
               "name": "feature/mbs-multicast",
               "default": false,
-              "last_commit": "2026-12-24",
-              "last_work_commit": "2026-12-24"
+              "last_commit": "2026-12-25",
+              "last_work_commit": "2026-12-25"
             },
             {
               "name": "delete_5mbs-development-jsr",
@@ -5364,8 +5364,8 @@
             {
               "name": "feature/mbs-broadcast-rel19",
               "default": false,
-              "last_commit": "2026-12-24",
-              "last_work_commit": "2026-12-24"
+              "last_commit": "2026-12-25",
+              "last_work_commit": "2026-12-25"
             },
             {
               "name": "feature/mbs-multicast",
@@ -7288,8 +7288,8 @@
             {
               "name": "feature/mbs-multicast",
               "default": false,
-              "last_commit": "2026-12-24",
-              "last_work_commit": "2026-12-24"
+              "last_commit": "2026-12-25",
+              "last_work_commit": "2026-12-25"
             },
             {
               "name": "delete_5mbs-development-jsr",

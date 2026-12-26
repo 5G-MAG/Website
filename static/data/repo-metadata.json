@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-26",
   "repos": {
     "6G-Testbed": {
       "description": "6G AI Traffic Characterization Testbed",
@@ -187,7 +187,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-24",
+      "pushed_at": "2026-12-25",
       "url": "https://github.com/5G-MAG/rt-5gms-application-server"
     },
     "rt-5gms-common-android-library": {
@@ -201,7 +201,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-24",
+      "pushed_at": "2026-12-25",
       "url": "https://github.com/5G-MAG/rt-5gms-common-android-library"
     },
     "rt-5gms-examples": {
@@ -229,7 +229,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-24",
+      "pushed_at": "2026-12-25",
       "url": "https://github.com/5G-MAG/rt-5gms-media-session-handler"
     },
     "rt-5gms-media-stream-handler": {
@@ -243,7 +243,7 @@
       "private": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-24",
+      "pushed_at": "2026-12-25",
       "url": "https://github.com/5G-MAG/rt-5gms-media-stream-handler"
     },
     "rt-ai-ml-evaluation-framework": {
@@ -668,7 +668,7 @@
       "private": true,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-24",
+      "pushed_at": "2026-12-25",
       "url": "https://github.com/5G-MAG/rt-mbs-client"
     },
     "rt-mbs-examples": {
@@ -736,7 +736,7 @@
       "private": true,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-24",
+      "pushed_at": "2026-12-25",
       "url": "https://github.com/5G-MAG/rt-media-application-function"
     },
     "rt-media-application-provider": {
@@ -748,7 +748,7 @@
       "private": true,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-24",
+      "pushed_at": "2026-12-25",
       "url": "https://github.com/5G-MAG/rt-media-application-provider"
     },
     "rt-media-origin": {
@@ -762,7 +762,7 @@
       "private": true,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-24",
+      "pushed_at": "2026-12-25",
       "url": "https://github.com/5G-MAG/rt-media-origin"
     },
     "rt-pws-cbc": {
@@ -984,7 +984,7 @@
       "private": true,
       "archived": false,
       "default_branch": "5mbs",
-      "pushed_at": "2026-12-24",
+      "pushed_at": "2026-12-25",
       "url": "https://github.com/5G-MAG/srsRAN_4G_mbs"
     },
     "srsRAN_Project_mbs": {
