@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 05:02 UTC",
+  "updated_at": "2026-12-30 03:51 UTC",
   "projects": [
     {
       "name": "5G Media Streaming (5GMS)",
@@ -253,16 +253,6 @@
               ]
             },
             {
-              "number": 204,
-              "title": "Add DCAF handler for Consumption Reporting",
-              "url": "https://github.com/5G-MAG/rt-5gms-application-function/issues/204",
-              "author": "ErikGaida",
-              "created_at": "2026-10-06",
-              "labels": [
-                "feature"
-              ]
-            },
-            {
               "number": 176,
               "title": "Advanced Media Delivery (AMD) - In-band reporting of CMCD information - CMCD configuration on 5GMSd AS",
               "url": "https://github.com/5G-MAG/rt-5gms-application-function/issues/176",
@@ -337,14 +327,6 @@
               "labels": [
                 "enhancement"
               ]
-            },
-            {
-              "number": 110,
-              "title": "5GMS AF: Integrate and initialise Data Collection AF library",
-              "url": "https://github.com/5G-MAG/rt-5gms-application-function/issues/110",
-              "author": "rjb1000",
-              "created_at": "2023-12-20",
-              "labels": []
             },
             {
               "number": 109,
@@ -668,7 +650,7 @@
           "description": "5GMS Application Server (AS)",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-28",
+          "pushed_at": "2026-12-29",
           "latest_release": "2026-08-03",
           "pulls": [
             {
@@ -832,8 +814,8 @@
             {
               "name": "feature/release-19-uplift",
               "default": false,
-              "last_commit": "2026-12-28",
-              "last_work_commit": "2026-12-28"
+              "last_commit": "2026-12-29",
+              "last_work_commit": "2026-12-29"
             },
             {
               "name": "fix/apply-new-format",
@@ -885,7 +867,7 @@
           "description": "5GMS Media Session Handler",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-28",
+          "pushed_at": "2026-12-29",
           "latest_release": "2026-05-26",
           "pulls": [],
           "issues": [
@@ -1009,8 +991,8 @@
             {
               "name": "feature/release-19-uplift",
               "default": false,
-              "last_commit": "2026-12-28",
-              "last_work_commit": "2026-12-28"
+              "last_commit": "2026-12-29",
+              "last_work_commit": "2026-12-29"
             },
             {
               "name": "feature/release-19-uplift-library",
@@ -1354,7 +1336,7 @@
           "description": "5G Core Service Consumers",
           "auxiliary": true,
           "private": false,
-          "pushed_at": "2026-12-28",
+          "pushed_at": "2026-12-29",
           "latest_release": "2026-12-07",
           "pulls": [],
           "issues": [
@@ -1377,6 +1359,12 @@
               "last_work_commit": "2026-12-07"
             },
             {
+              "name": "feature/mbs-broadcast-rel19",
+              "default": false,
+              "last_commit": "2026-12-29",
+              "last_work_commit": "2026-12-29"
+            },
+            {
               "name": "feature/release-19-uplift",
               "default": false,
               "last_commit": "2026-12-28",
@@ -1387,12 +1375,6 @@
               "default": false,
               "last_commit": "2026-12-27",
               "last_work_commit": "2026-12-27"
-            },
-            {
-              "name": "feature/mbs-broadcast-rel19",
-              "default": false,
-              "last_commit": "2026-12-24",
-              "last_work_commit": "2026-12-24"
             },
             {
               "name": "development",
@@ -1493,7 +1475,7 @@
           "description": "5GMS Tools and Examples",
           "auxiliary": true,
           "private": false,
-          "pushed_at": "2026-12-28",
+          "pushed_at": "2026-12-29",
           "latest_release": "2026-08-03",
           "pulls": [
             {
@@ -1551,8 +1533,8 @@
             {
               "name": "feature/release-19-uplift",
               "default": false,
-              "last_commit": "2026-12-28",
-              "last_work_commit": "2026-12-28"
+              "last_commit": "2026-12-29",
+              "last_work_commit": "2026-12-29"
             },
             {
               "name": "feature/cmmf-dev/cmmf-recipe",
@@ -1622,7 +1604,7 @@
           "description": "FLUTE Protocol and Profiles",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-27",
+          "pushed_at": "2026-12-29",
           "latest_release": "2026-12-07",
           "pulls": [
             {
@@ -1782,8 +1764,8 @@
             {
               "name": "feature/mbs-broadcast-rel19",
               "default": false,
-              "last_commit": "2026-12-25",
-              "last_work_commit": "2026-12-25"
+              "last_commit": "2026-12-29",
+              "last_work_commit": "2026-12-29"
             },
             {
               "name": "fix/remove-doxygen-gh-pages-deploy",
@@ -4686,7 +4668,7 @@
           "description": "5G-MAG's fork of Open5GS",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-28",
+          "pushed_at": "2026-12-29",
           "latest_release": "2026-12-07",
           "pulls": [],
           "issues": [
@@ -4937,14 +4919,14 @@
             {
               "name": "feature/mbs-broadcast-rel19",
               "default": false,
-              "last_commit": "2026-12-28",
-              "last_work_commit": "2026-12-28"
+              "last_commit": "2026-12-29",
+              "last_work_commit": "2026-12-29"
             },
             {
               "name": "feature/mbs-multicast",
               "default": false,
-              "last_commit": "2026-12-28",
-              "last_work_commit": "2026-12-28"
+              "last_commit": "2026-12-29",
+              "last_work_commit": "2026-12-29"
             },
             {
               "name": "delete_5mbs-development-jsr",
@@ -4996,7 +4978,7 @@
           "description": "FLUTE Protocol and Profiles",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-27",
+          "pushed_at": "2026-12-29",
           "latest_release": "2026-12-07",
           "pulls": [
             {
@@ -5156,8 +5138,8 @@
             {
               "name": "feature/mbs-broadcast-rel19",
               "default": false,
-              "last_commit": "2026-12-25",
-              "last_work_commit": "2026-12-25"
+              "last_commit": "2026-12-29",
+              "last_work_commit": "2026-12-29"
             },
             {
               "name": "fix/remove-doxygen-gh-pages-deploy",
@@ -5191,7 +5173,7 @@
           "description": "MBS Function (MBSF)",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-28",
+          "pushed_at": "2026-12-29",
           "latest_release": "2026-12-07",
           "pulls": [],
           "issues": [
@@ -5364,8 +5346,8 @@
             {
               "name": "feature/mbs-broadcast-rel19",
               "default": false,
-              "last_commit": "2026-12-28",
-              "last_work_commit": "2026-12-28"
+              "last_commit": "2026-12-29",
+              "last_work_commit": "2026-12-29"
             },
             {
               "name": "feature/mbs-multicast",
@@ -5393,7 +5375,7 @@
           "description": "MBS Transport Function (MBSTF)",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-28",
+          "pushed_at": "2026-12-29",
           "latest_release": "2026-12-07",
           "pulls": [
             {
@@ -5473,8 +5455,8 @@
             {
               "name": "feature/mbs-broadcast-rel19",
               "default": false,
-              "last_commit": "2026-12-28",
-              "last_work_commit": "2026-12-28"
+              "last_commit": "2026-12-29",
+              "last_work_commit": "2026-12-29"
             },
             {
               "name": "feature/mbs-multicast",
@@ -5526,7 +5508,7 @@
           "description": "5G Core Service Consumers",
           "auxiliary": true,
           "private": false,
-          "pushed_at": "2026-12-28",
+          "pushed_at": "2026-12-29",
           "latest_release": "2026-12-07",
           "pulls": [],
           "issues": [
@@ -5549,6 +5531,12 @@
               "last_work_commit": "2026-12-07"
             },
             {
+              "name": "feature/mbs-broadcast-rel19",
+              "default": false,
+              "last_commit": "2026-12-29",
+              "last_work_commit": "2026-12-29"
+            },
+            {
               "name": "feature/release-19-uplift",
               "default": false,
               "last_commit": "2026-12-28",
@@ -5559,12 +5547,6 @@
               "default": false,
               "last_commit": "2026-12-27",
               "last_work_commit": "2026-12-27"
-            },
-            {
-              "name": "feature/mbs-broadcast-rel19",
-              "default": false,
-              "last_commit": "2026-12-24",
-              "last_work_commit": "2026-12-24"
             },
             {
               "name": "development",
@@ -5720,9 +5702,19 @@
           "description": "Generic 3GPP Data Collection AF",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-24",
+          "pushed_at": "2026-12-29",
           "latest_release": "2025-05-13",
           "pulls": [
+            {
+              "number": 43,
+              "title": "Update Open5GS to 2.8.0",
+              "url": "https://github.com/5G-MAG/rt-data-collection-application-function/pull/43",
+              "draft": false,
+              "author": "ErikGaida",
+              "created_at": "2026-12-29",
+              "updated_at": "2026-12-29",
+              "base": "feature/release-19"
+            },
             {
               "number": 42,
               "title": "Fix late event notifications and add tests for missing repPeriod",
@@ -5828,6 +5820,12 @@
               "default": true,
               "last_commit": "2025-05-13",
               "last_work_commit": "2025-05-13"
+            },
+            {
+              "name": "feature/open5gs-2.8",
+              "default": false,
+              "last_commit": "2026-12-29",
+              "last_work_commit": "2026-12-29"
             },
             {
               "name": "bugfix/40-notification-window",
@@ -6825,7 +6823,7 @@
           "description": "FLUTE Protocol and Profiles",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-27",
+          "pushed_at": "2026-12-29",
           "latest_release": "2026-12-07",
           "pulls": [
             {
@@ -6985,8 +6983,8 @@
             {
               "name": "feature/mbs-broadcast-rel19",
               "default": false,
-              "last_commit": "2026-12-25",
-              "last_work_commit": "2026-12-25"
+              "last_commit": "2026-12-29",
+              "last_work_commit": "2026-12-29"
             },
             {
               "name": "fix/remove-doxygen-gh-pages-deploy",
@@ -7031,7 +7029,7 @@
           "description": "5G-MAG's fork of Open5GS",
           "auxiliary": false,
           "private": false,
-          "pushed_at": "2026-12-28",
+          "pushed_at": "2026-12-29",
           "latest_release": "2026-12-07",
           "pulls": [],
           "issues": [
@@ -7282,14 +7280,14 @@
             {
               "name": "feature/mbs-broadcast-rel19",
               "default": false,
-              "last_commit": "2026-12-28",
-              "last_work_commit": "2026-12-28"
+              "last_commit": "2026-12-29",
+              "last_work_commit": "2026-12-29"
             },
             {
               "name": "feature/mbs-multicast",
               "default": false,
-              "last_commit": "2026-12-28",
-              "last_work_commit": "2026-12-28"
+              "last_commit": "2026-12-29",
+              "last_work_commit": "2026-12-29"
             },
             {
               "name": "delete_5mbs-development-jsr",
@@ -7598,7 +7596,7 @@
           "description": "5G Core Service Consumers",
           "auxiliary": true,
           "private": false,
-          "pushed_at": "2026-12-28",
+          "pushed_at": "2026-12-29",
           "latest_release": "2026-12-07",
           "pulls": [],
           "issues": [
@@ -7621,6 +7619,12 @@
               "last_work_commit": "2026-12-07"
             },
             {
+              "name": "feature/mbs-broadcast-rel19",
+              "default": false,
+              "last_commit": "2026-12-29",
+              "last_work_commit": "2026-12-29"
+            },
+            {
               "name": "feature/release-19-uplift",
               "default": false,
               "last_commit": "2026-12-28",
@@ -7631,12 +7635,6 @@
               "default": false,
               "last_commit": "2026-12-27",
               "last_work_commit": "2026-12-27"
-            },
-            {
-              "name": "feature/mbs-broadcast-rel19",
-              "default": false,
-              "last_commit": "2026-12-24",
-              "last_work_commit": "2026-12-24"
             },
             {
               "name": "development",
