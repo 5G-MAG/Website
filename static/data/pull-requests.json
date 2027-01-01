@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 03:58 UTC",
+  "updated_at": "2027-01-01 04:11 UTC",
   "projects": [
     {
       "name": "5G Media Streaming (5GMS)",
@@ -593,6 +593,32 @@
       "doc_url": "/reference-tools/5g-mbs/",
       "tagline": "Multicast and Broadcast delivery for 5G-NR-based terrestrial and non-terrestrial networks",
       "pulls": [
+        {
+          "repo": "srsRAN_4G_mbs",
+          "branch": null,
+          "number": 21,
+          "title": "5G MBS, Rel-18: complete the MBS functions of the UE",
+          "url": "https://github.com/5G-MAG/srsRAN_4G_mbs/pull/21",
+          "draft": false,
+          "author_login": "jsroldan",
+          "author_avatar": "https://avatars.githubusercontent.com/u/93767149?v=4",
+          "created_at": "2026-12-31",
+          "last_comment_by": null,
+          "last_comment_date": null
+        },
+        {
+          "repo": "ocudu",
+          "branch": null,
+          "number": 26,
+          "title": "5G MBS, Rel-18: complete the MBS functions of the gNB",
+          "url": "https://github.com/5G-MAG/ocudu/pull/26",
+          "draft": false,
+          "author_login": "jsroldan",
+          "author_avatar": "https://avatars.githubusercontent.com/u/93767149?v=4",
+          "created_at": "2026-12-31",
+          "last_comment_by": null,
+          "last_comment_date": null
+        },
         {
           "repo": "rt-libflute",
           "branch": null,
