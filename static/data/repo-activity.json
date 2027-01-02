@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 04:12 UTC",
+  "updated_at": "2027-01-02 03:47 UTC",
   "projects": [
     {
       "name": "5G Media Streaming (5GMS)",
@@ -4930,8 +4930,8 @@
             {
               "name": "feature/mbs-broadcast-rel19",
               "default": false,
-              "last_commit": "2026-12-31",
-              "last_work_commit": "2026-12-31"
+              "last_commit": "2027-01-01",
+              "last_work_commit": "2027-01-01"
             },
             {
               "name": "feature/mbs-complete-jsr",
@@ -7308,8 +7308,8 @@
             {
               "name": "feature/mbs-broadcast-rel19",
               "default": false,
-              "last_commit": "2026-12-31",
-              "last_work_commit": "2026-12-31"
+              "last_commit": "2027-01-01",
+              "last_work_commit": "2027-01-01"
             },
             {
               "name": "feature/mbs-complete-jsr",
